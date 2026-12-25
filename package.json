@@ -1,0 +1,25 @@
+{
+  "name": "journey-keeps",
+  "version": "2.1.0",
+  "private": true,
+  "description": "JourneyKeeps · 旅途拾光 — 本地火车票与登机牌纪念创作工作台",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node scripts/check-syntax.cjs",
+    "build:data": "node scripts/build-aviation-data.cjs",
+    "build:aircraft-docs": "node scripts/build-aircraft-docs.cjs",
+    "fetch:aircraft": "node scripts/fetch-aircraft-images.cjs",
+    "test": "node scripts/test-aviation.cjs",
+    "render:aviation": "node scripts/render-aviation.cjs",
+    "render:aircraft": "node scripts/render-aircraft-contact-sheet.cjs",
+    "render:references": "node scripts/render-reference-contacts.cjs",
+    "render:comparisons": "node scripts/render-boarding-comparisons.cjs",
+    "research:boarding": "node scripts/research-boarding-pass-sources.cjs",
+    "audit:boarding": "node scripts/audit-boarding-pass-references.cjs",
+    "audit:boarding:live": "node scripts/audit-boarding-pass-references.cjs --live"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.0.9",
+    "jsdom": "^26.1.0"
+  }
+}

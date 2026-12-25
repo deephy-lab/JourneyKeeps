@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="260" viewBox="0 0 680 260" fill="none" role="img" aria-labelledby="journey-title journey-description">
+  <title id="journey-title">驶向落日的列车</title>
+  <desc id="journey-description">白色流线型动车沿着弯曲的铁轨穿过绿色山野，远方是橙色落日与安静的群山。</desc>
+  <defs>
+    <clipPath id="journey-scene">
+      <path d="M19 159C22 112 80 83 139 84C197 85 225 31 301 37C371 42 409 12 477 18C565 26 619 71 650 127C674 171 656 214 608 238C555 264 453 253 383 251H137C60 251 15 219 19 159Z"/>
+    </clipPath>
+    <linearGradient id="journey-ground" x1="340" y1="178" x2="340" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e8eadc"/>
+      <stop offset="1" stop-color="#f5f3ea"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#journey-scene)">
+    <path fill="#f5f3ea" d="M0 0h680v260H0z"/>
+    <circle cx="530" cy="73" r="34" fill="#df8957"/>
+    <path d="M411 55h44m-33 8h49M130 60h39m-22 8h35" stroke="#d8d8c9" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="m7 147 82-56 44 24 80-60 78 66 38-32 66 36 65-51 50 35 39-12 91 56 49 13v94H0Z" fill="#d8e1d2"/>
+    <path d="m185 95 28-40 78 66-67-30-16 12-11-13-12 5Z" fill="#e6eadd"/>
+    <path d="m359 118 36 7 65-51-38 52-28 7-35-15Z" fill="#e6eadd"/>
+    <path d="M0 160c53-7 82-40 124-34 45 6 61 47 116 38 59-9 76-49 133-43 50 5 77 34 123 27 42-7 68-44 110-25 34 15 55 42 87 48v99H0Z" fill="#a9c0a6"/>
+    <path d="M5 186c78-26 133-10 190 10 86 30 126-46 226-42 63 2 113 35 162 20 34-10 60-13 103 1v94H0Z" fill="url(#journey-ground)"/>
+    <path d="M503 181c61-9 101-21 177-3v59c-44 8-81-3-126-8-27-4-70 2-114 13l63-61Z" fill="#cbd8bc"/>
+    <path d="M680 204c-70-22-124-12-158 3" stroke="#a1b393" stroke-width="1.1"/>
+    <path d="M32 244c117-53 229-65 357-71 73-4 127-7 181-13" stroke="#dddccb" stroke-width="19"/>
+    <g stroke="#a3ab97" stroke-width="1.25" stroke-linecap="round">
+      <path d="m31 239 10 14m12-24 10 15m13-24 9 16m14-24 8 17m14-24 7 17m15-23 6 18m16-23 5 18m17-23 4 19m18-23 3 19m19-22 2 19m20-22 1 19m20-21v19m20-21v19m20-21v19m20-20v18m20-19v17m20-18v17m20-18v16m20-17v15m20-16v14m20-15v13m20-14v12m20-13v11m20-13v11m20-13v11m20-13v11m20-13v11"/>
+    </g>
+    <path d="M23 242c119-53 235-67 365-73 73-4 127-7 182-13M33 252c117-53 225-69 355-75 73-4 128-7 183-13" stroke="#738774" stroke-width="1.5"/>
+    <path d="M162 190c121-15 279-15 409-27" stroke="#244c40" stroke-opacity=".14" stroke-width="9" stroke-linecap="round"/>
+    <g>
+      <path d="m170 157 321-25c28-2 43 1 60 10l28 16c7 4 8 10-3 12l-405 24c-5 0-9-3-9-8v-19c0-5 3-9 8-10Z" fill="#fffef8" stroke="#bcc8b7" stroke-width="1"/>
+      <path d="m163 180 411-25 6 4c6 4 6 8-4 9l-405 25c-5 0-9-3-9-8l1-5Z" fill="#e3e8de"/>
+      <path d="m163 176 371-24 33 9" stroke="#245849" stroke-width="2.8"/>
+      <path d="m494 137 16-1c18 0 29 5 42 12l8 5-29-2-37-14Z" fill="#245849"/>
+      <path d="m515 138 24 11 13 1c-13-8-23-11-37-12Z" fill="#6f9486"/>
+      <g fill="#245849">
+        <path d="m182 160 15-1v9l-15 1v-9Zm21-2 15-1v9l-15 1v-9Zm21-1 15-1v9l-15 1v-9Zm37-3 15-1v9l-15 1v-9Zm21-1 15-1v9l-15 1v-9Zm21-2 15-1v9l-15 1v-9Zm37-3 15-1v9l-15 1v-9Zm21-1 15-1v9l-15 1v-9Zm21-2 15-1v9l-15 1v-9Zm37-3 15-1v9l-15 1v-9Zm21-1 15-1v9l-15 1v-9Zm21-2 15-1v9l-15 1v-9Z"/>
+      </g>
+      <path d="m250 152 1 36m79-42 1 36m78-42 1 37m78-43 1 39" stroke="#b6c3b3" stroke-width="1.2"/>
+      <path d="m171 164 6-.5v18l-6 .5v-18Zm70-5 6-.5v18l-6 .5v-18Zm79-6 6-.5v18l-6 .5v-18Zm79-6 6-.5v18l-6 .5v-18Zm79-6 6-.5v18l-6 .5v-18Z" stroke="#b6c3b3" stroke-width=".8"/>
+      <path d="m567 158 8 3" stroke="#df8957" stroke-width="2" stroke-linecap="round"/>
+      <path d="m361 142-10-8 14-1 7 7m-17-8 18-1" stroke="#738774" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g fill="#245849">
+      <path d="m97 148 12-26 13 26h-25Zm4-16 8-21 9 21h-17Z"/>
+      <path d="m117 161 10-22 11 22h-21Zm4-15 6-18 7 18h-13Z" fill="#698e73"/>
+      <path d="m594 149 13-31 15 31h-28Zm5-19 8-22 10 22h-18Z"/>
+      <path d="m621 162 10-23 12 23h-22Zm4-15 6-18 8 18h-14Z" fill="#698e73"/>
+    </g>
+    <path d="M109 147v17m18-6v13m480-23v14m24-1v12" stroke="#496d54" stroke-width="2" stroke-linecap="round"/>
+    <path d="m78 204 1-7m-1 7-5-3m86 10 1-8m-1 8 5-4m414 19 2-9m-2 9-5-4m48 0 1-7" stroke="#8ca77c" stroke-width="1.5" stroke-linecap="round"/>
+    <g fill="#df8957">
+      <circle cx="74" cy="198" r="2"/>
+      <circle cx="579" cy="218" r="2"/>
+      <circle cx="626" cy="217" r="1.7"/>
+    </g>
+    <path d="m303 62 5 3 5-3m11 6 4 2 4-2" stroke="#738774" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

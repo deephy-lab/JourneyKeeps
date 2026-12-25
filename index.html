@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>旅途拾光 JourneyKeeps · 把旅途留在票里</title>
+<meta name="description" content="旅途拾光 JourneyKeeps：把旅途信息制作成可收藏、下载或打印的火车票与登机牌纪念票。">
+<script defer src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<style>
+  :root {
+    --brand: #228BE6;
+    --brand-10: rgba(34,139,230,0.10);
+    --orange: #FD7E14;
+    --orange-10: rgba(253,126,20,0.10);
+    --yellow: #FAB005;
+    --yellow-15: rgba(250,176,5,0.15);
+    --text: #000;
+    --gray-1: #F8F9FA;
+    --gray-2: #E9ECEF;
+    --gray-3: #DEE2E6;
+    --gray-5: #ADB5BD;
+    --gray-6: #868E96;
+    --gray-7: #495057;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.10);
+    --radius: 8px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: var(--gray-1); }
+  body {
+    font-family: 'Inter', "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 100vh;
+  }
+  a { color: var(--brand); text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+  /* ============= 顶部品牌栏（不含外部链接） ============= */
+  .topbar {
+    max-width: 1100px; margin: 0 auto; padding: 24px 20px 8px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand { color: var(--brand); font-size: 20px; font-weight: 700; letter-spacing: 0.2px; }
+
+  /* ============= 页面容器 ============= */
+  .page { max-width: 1100px; margin: 0 auto; padding: 12px 20px 40px; display: flex; flex-direction: column; gap: 16px; }
+
+  /* ============= 通用卡片 ============= */
+  .card {
+    background: #fff; border-radius: var(--radius);
+    box-shadow: var(--card-shadow); padding: 20px;
+  }
+  .card-hd {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .card-title { font-size: 16px; font-weight: 600; }
+
+  /* ============= 按钮 ============= */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+         height: 36px; padding: 0 16px; border-radius: var(--radius); font-size: 14px; font-weight: 500;
+         transition: background-color .12s, border-color .12s, color .12s, opacity .12s; }
+  .btn:disabled { opacity: .55; cursor: not-allowed; }
+  .btn-sm { height: 30px; padding: 0 12px; font-size: 13px; }
+  .btn-primary { background: var(--brand); color: #fff; }
+  .btn-primary:hover:not(:disabled) { background: #1c7ad6; }
+  .btn-primary-lg { height: 44px; font-size: 15px; font-weight: 600; border-radius: var(--radius); }
+  .btn-secondary { background: var(--gray-2); color: var(--gray-5); }
+  .btn-secondary:hover:not(:disabled) { background: #dde1e5; color: var(--gray-7); }
+  .btn-light-brand { background: var(--brand-10); color: var(--brand); }
+  .btn-light-brand:hover:not(:disabled) { background: rgba(34,139,230,0.18); }
+  .btn-light-orange { background: var(--orange-10); color: var(--orange); }
+  .btn-light-orange:hover:not(:disabled) { background: rgba(253,126,20,0.18); }
+  .btn-ghost { color: var(--gray-7); padding: 0 8px; height: 32px; border-radius: 6px; }
+  .btn-ghost:hover { background: var(--gray-2); }
+
+  /* ============= 标签/Tab ============= */
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--gray-3); margin-bottom: 20px; }
+  .tab, .air-tab {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 10px 14px; font-size: 14px; color: var(--gray-6);
+    border-bottom: 2px solid transparent; border-radius: 8px 8px 0 0;
+    margin-bottom: -1px; transition: color .12s, border-color .12s;
+  }
+  .tab:hover, .air-tab:hover { color: var(--gray-7); }
+  .tab.active, .air-tab.active { color: var(--text); border-bottom-color: var(--brand); }
+  .tab svg, .air-tab svg { width: 16px; height: 16px; }
+  .air-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--gray-3); margin-bottom: 20px; }
+  .tabs .tab, .air-tabs .air-tab {
+    flex: 1; justify-content: center; min-width: 0; padding: 10px 6px;
+    font-size: 13px; white-space: nowrap;
+  }
+  .tabs .tab svg, .air-tabs .air-tab svg { width: 14px; height: 14px; flex: none; }
+
+  /* ============= 表单 ============= */
+  .form-grid { display: grid; gap: 14px 16px; }
+  .g-2 { grid-template-columns: 1fr 1fr; }
+  .g-3 { grid-template-columns: 1fr 1fr 1fr; }
+  .field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .field-label { font-size: 14px; font-weight: 500; }
+  .field-input {
+    height: 38px; padding: 0 12px;
+    border: 1px solid var(--gray-3); border-radius: 6px;
+    font-size: 14px; font-family: inherit; background: #fff; outline: none; color: inherit;
+    transition: border-color .12s, box-shadow .12s; width: 100%;
+  }
+  .field-input:focus { border-color: var(--brand); box-shadow: 0 0 0 3px rgba(34,139,230,0.12); }
+  .field-input::placeholder { color: #aab1b9; }
+  select.field-input { appearance: none; background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23868E96' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>");
+    background-repeat: no-repeat; background-position: right 10px center; padding-right: 30px;
+  }
+
+  /* ============= 提示/警告条 ============= */
+  .alert { display: flex; gap: 12px; padding: 14px 16px; border-radius: var(--radius); font-size: 13.5px; line-height: 1.55; }
+  .alert-icon { flex: none; width: 18px; height: 18px; margin-top: 1px; }
+  .alert-body { flex: 1; }
+  .alert-title { font-weight: 600; margin-bottom: 2px; }
+  .alert-warn { background: var(--yellow-15); color: #b88704; }
+  .alert-info { background: var(--brand-10); color: var(--brand); }
+
+  /* ============= 车票预览 ============= */
+  .preview-card .card-hd { margin-bottom: 12px; }
+  .preview-center-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--gray-2); color: var(--gray-7);
+    padding: 5px 12px; border-radius: 16px; font-size: 13px; font-weight: 500;
+    border: 1px solid transparent;
+  }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 500; }
+  .badge-gray { background: var(--gray-2); color: var(--gray-7); }
+  .badge-orange { background: var(--orange-10); color: var(--orange); }
+  .badge-brand { background: var(--brand-10); color: var(--brand); }
+
+  .preview-wrap { background: var(--gray-1); border-radius: var(--radius); padding: 24px; text-align: center; }
+  .preview-wrap canvas { width: 100%; height: auto; max-width: 900px; border-radius: 6px;
+                         box-shadow: 0 4px 18px rgba(0,0,0,0.18); display: block; margin: 0 auto; }
+
+  /* ============= 批量导出数据 ============= */
+  .ticket-list { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .ticket-item { border: 1px solid var(--gray-3); border-radius: var(--radius); padding: 10px;
+                 background: #fff; display: flex; flex-direction: column; gap: 8px; transition: border-color .12s, box-shadow .12s; }
+  .ticket-item.editing { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(34,139,230,0.18); }
+  .ticket-item canvas { width: 100%; height: auto; display: block; border-radius: 4px; }
+  .ti-info { min-width: 0; }
+  .ti-title { font-size: 13.5px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ti-sub { font-size: 12px; color: var(--gray-6); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ti-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+  /* ============= 空状态 ============= */
+  .empty {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 40px 20px; color: var(--gray-6); text-align: center;
+  }
+  .empty-icon { width: 56px; height: 56px; border-radius: 12px; background: var(--gray-2);
+                display: flex; align-items: center; justify-content: center; color: var(--gray-5); margin-bottom: 12px; }
+  .empty-icon svg { width: 28px; height: 28px; }
+  .empty-title { font-size: 15px; color: var(--gray-7); font-weight: 500; margin-bottom: 4px; }
+  .empty-desc { font-size: 13px; color: var(--gray-6); }
+
+  /* ============= 操作区域按钮 ============= */
+  .ops-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; margin-bottom: 14px;
+  }
+  .ops-grid .btn-primary-lg { width: 100%; }
+  .ops-grid .btn-secondary { width: 100%; }
+
+  /* ============= 使用说明 ============= */
+  .help-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px;
+  }
+  .help-item-title { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+  .help-item-desc { font-size: 13px; color: var(--gray-6); line-height: 1.6; }
+
+  /* ============= 批量识别表格 ============= */
+  .ocr-tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+  .ocr-tools .field-input { flex: 1; min-width: 200px; height: 36px; padding: 6px 10px; font-size: 13px; }
+  .progress { font-size: 13px; color: var(--gray-7); margin: 8px 0 12px; min-height: 18px; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--gray-3); border-radius: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th, td { border-bottom: 1px solid var(--gray-2); padding: 8px 8px; text-align: left; vertical-align: middle; }
+  th { background: var(--gray-1); color: var(--gray-7); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: none; }
+  td .field-input { height: 30px; padding: 4px 8px; font-size: 12.5px; border-radius: 4px; border-color: transparent; background: var(--gray-1); }
+  td .field-input:hover { border-color: var(--gray-3); }
+  td .field-input:focus { border-color: var(--brand); background: #fff; }
+  td.file-cell { max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--gray-7); }
+  td.status-ok { color: #2b8a3e; font-weight: 500; }
+  td.status-warn { color: var(--orange); font-weight: 500; }
+
+  /* ============= JSON 区 ============= */
+  textarea.field-input { height: auto; min-height: 200px; padding: 10px 12px; line-height: 1.5; resize: vertical; font-family: 'JetBrains Mono','Consolas',monospace; font-size: 13px; }
+
+  /* ============= 状态文字 ============= */
+  .status-line { font-size: 13px; color: var(--brand); margin-top: 10px; min-height: 18px; }
+  .hint-line { font-size: 13px; color: var(--gray-6); margin-top: 10px; }
+
+  /* ============= 列表项控件 ============= */
+  .select-pill {
+    height: 30px; padding: 0 10px; border-radius: 14px;
+    border: 1px solid var(--gray-3); background: #fff; font-size: 13px; color: var(--gray-7);
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+
+  /* ============= Hidden ============= */
+  #printArea { display: none; }
+  [hidden] { display: none !important; }
+
+  /* ============= RailMemo / AirMemo 模式切换 ============= */
+  .mode-bar {
+    max-width: 1100px; margin: 0 auto; padding: 0 20px 8px;
+  }
+  .mode-switch {
+    width: fit-content; display: inline-flex; gap: 4px; padding: 4px;
+    border: 1px solid var(--gray-3); border-radius: 12px; background: #fff;
+    box-shadow: var(--card-shadow);
+  }
+  .mode-btn {
+    min-width: 132px; height: 38px; padding: 0 18px; border-radius: 9px;
+    color: var(--gray-6); font-size: 14px; font-weight: 600;
+    transition: background-color .15s, color .15s, box-shadow .15s;
+  }
+  .mode-btn:hover { color: var(--gray-7); background: var(--gray-1); }
+  .mode-btn.active {
+    background: var(--brand); color: #fff;
+    box-shadow: 0 4px 12px rgba(34,139,230,.24);
+  }
+  .mode-btn[data-mode="air"].active {
+    background: #0b3b68; box-shadow: 0 4px 12px rgba(11,59,104,.24);
+  }
+
+  /* ============= AirMemo ============= */
+  .air-hero {
+    position: relative; overflow: hidden; padding: 24px 26px;
+    color: #fff; border-radius: 12px;
+    background: linear-gradient(120deg, #092f54 0%, #0f5d8f 62%, #65b9d8 100%);
+    box-shadow: 0 8px 28px rgba(9,47,84,.18);
+  }
+  .air-hero::after {
+    content: ""; position: absolute; width: 420px; height: 120px; right: -70px; top: 12px;
+    border: 1px solid rgba(255,255,255,.28); border-radius: 50%; transform: rotate(-12deg);
+  }
+  .rail-hero {
+    background: linear-gradient(120deg, #26394d 0%, #526a80 58%, #d79aa6 100%);
+    box-shadow: 0 8px 28px rgba(38,57,77,.18);
+  }
+  .rail-hero::before {
+    content: ""; position: absolute; width: 310px; height: 310px; right: 76px; top: -178px;
+    border: 38px solid rgba(255,255,255,.075); border-radius: 50%;
+  }
+  .air-kicker { font-size: 12px; letter-spacing: 2.2px; opacity: .72; font-weight: 700; }
+  .air-hero-title { font-size: 28px; line-height: 1.2; font-weight: 700; margin-top: 5px; }
+  .air-hero-desc { margin-top: 7px; font-size: 13px; opacity: .82; max-width: 650px; }
+  .air-layout {
+    display: grid; grid-template-columns: minmax(320px, .82fr) minmax(0, 1.6fr);
+    gap: 16px; align-items: start;
+  }
+  .air-form-stack { display: flex; flex-direction: column; gap: 14px; }
+  .side-ops .ops-grid { grid-template-columns: 1fr; margin-bottom: 14px; }
+  .side-ops .btn { width: 100%; }
+  .side-ops .alert { padding: 12px 14px; }
+  .air-preview-card { position: sticky; top: 16px; }
+  .air-preview-wrap {
+    padding: 22px; border-radius: 10px;
+    background:
+      radial-gradient(circle at 16px 16px, rgba(15,75,118,.05) 1px, transparent 1px) 0 0 / 18px 18px,
+      #f4f7fa;
+  }
+  .air-preview-wrap canvas {
+    width: 100%; height: auto; display: block; border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(5,34,58,.18);
+  }
+  .air-actions { display: grid; grid-template-columns: 1.5fr 1fr; gap: 10px; margin-top: 14px; }
+  .air-primary { background: #0b3b68; color: #fff; }
+  .air-primary:hover { background: #082f54; }
+  .train-template-list {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
+    max-height: 780px; overflow-y: auto; padding: 2px 4px 4px 2px;
+    scrollbar-width: thin; scrollbar-color: #b8c8d3 transparent;
+  }
+  .train-template-tools {
+    display: flex; align-items: center; gap: 10px; margin: -2px 0 12px;
+  }
+  .train-template-search {
+    min-width: 0; flex: 1; height: 38px; padding: 0 12px;
+    border: 1px solid var(--gray-2); border-radius: 8px; background: #f9fbfc;
+    color: var(--gray-9); font: inherit; outline: none;
+  }
+  .train-template-search:focus {
+    border-color: var(--brand); box-shadow: 0 0 0 3px rgba(34,139,230,.1); background: #fff;
+  }
+  .train-template-result {
+    flex: none; font-size: 12px; color: var(--gray-6); white-space: nowrap;
+  }
+  .train-template-item {
+    position: relative; min-width: 0; padding: 10px;
+    border: 1px solid var(--gray-2); border-radius: 10px; background: #fff;
+    text-align: left; transition: border-color .15s, box-shadow .15s, transform .15s;
+  }
+  .train-template-item:hover {
+    border-color: rgba(34,139,230,.45); transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(34,139,230,.08);
+  }
+  .train-template-item.active {
+    border-color: var(--brand); box-shadow: 0 0 0 2px rgba(34,139,230,.13);
+  }
+  .train-template-item.active::after {
+    content: "✓"; position: absolute; top: 8px; right: 8px;
+    width: 21px; height: 21px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--brand); color: #fff; font-size: 12px; font-weight: 700;
+  }
+  .train-template-visual {
+    height: 72px; overflow: hidden; border-radius: 7px;
+    background: linear-gradient(180deg, #eef3f6, #dfe7eb);
+    margin-bottom: 9px;
+  }
+  .train-template-visual canvas { width: 100%; height: 100%; display: block; }
+  .train-template-name { font-size: 13px; font-weight: 700; color: #1d2b38; }
+  .train-template-code { margin-top: 2px; font-size: 11px; color: var(--gray-6); }
+  .train-template-empty {
+    grid-column: 1 / -1; padding: 28px 14px; border: 1px dashed var(--gray-3);
+    border-radius: 10px; text-align: center; color: var(--gray-6); background: #fafcfd;
+  }
+  .train-template-note { margin-top: 12px; text-align: center; }
+  .air-safety-note {
+    margin-top: 14px; padding: 12px 14px; border-radius: 8px;
+    background: rgba(11,59,104,.07); color: #31556f; font-size: 12.5px; line-height: 1.55;
+  }
+  .rail-preview-wrap { padding: 18px; }
+  .rail-preview-wrap canvas { border-radius: 10px; }
+  .workflow-list-card { margin-top: 0; }
+  .workflow-list-card .ticket-list { grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); }
+  .air-ticket-item canvas { aspect-ratio: 9 / 4; object-fit: contain; background: var(--gray-1); }
+  .air-batch-table td .field-input { min-width: 74px; }
+  .air-batch-table td:first-child .field-input { min-width: 112px; }
+
+  @page { size: A4 portrait; margin: 12mm; }
+  @media print {
+    body * { visibility: hidden; }
+    #printArea, #printArea * { visibility: visible; }
+    #printArea { display: block; position: absolute; left: 0; top: 0; width: 100%; }
+    #printArea img { width: auto; height: auto; max-width: 100%; max-height: 260mm; object-fit: contain; display: block; margin: 0 auto; break-inside: avoid; page-break-inside: avoid; page-break-after: always; }
+  }
+
+  @media (max-width: 720px) {
+    .g-3 { grid-template-columns: 1fr 1fr; }
+    .ops-grid { grid-template-columns: 1fr; }
+    .help-grid { grid-template-columns: 1fr; }
+    .page { padding: 12px; }
+    .mode-bar { padding: 0 12px 6px; }
+    .mode-switch { width: 100%; }
+    .mode-btn { flex: 1; min-width: 0; padding: 0 10px; }
+    .air-layout { grid-template-columns: 1fr; }
+    .air-preview-card { position: static; }
+    .train-template-list { grid-template-columns: 1fr 1fr; }
+    .air-hero { padding: 20px; }
+    .air-hero-title { font-size: 24px; }
+  }
+</style>
+<link rel="stylesheet" href="assets/studio.css">
+<meta name="theme-color" content="#245849">
+<meta name="description" content="旅途拾光 JourneyKeeps，用火车票与纪念登机牌收藏每一段旅程。实时预览、旅行灵感、车型图鉴与本地票夹。">
+</head>
+<body>
+
+<!-- 顶部品牌（不含外部链接） -->
+<a class="skip-link" href="#railPage">跳到创作区</a>
+<header class="topbar">
+  <a class="brand-lockup" href="#" aria-label="旅途拾光首页"><span class="brand-mark" data-icon="train"></span><span><strong>旅途拾光<span class="brand-en">JourneyKeeps</span></strong><small>每一程，都值得珍藏。</small></span></a>
+  <nav class="main-nav" aria-label="主导航"><button class="nav-link active" data-nav="studio">创作工作台</button><button class="nav-link" data-nav="templates">灵感与模板</button><button class="nav-link" data-nav="collection">我的票夹 <span id="navCount">0</span></button></nav>
+  <div class="header-tools"><span class="saved-indicator" id="saveIndicator"><i></i>本地自动保存</span><button class="icon-button" id="helpButton" aria-label="使用指南" data-icon="help"></button></div>
+  <span id="appBrand" hidden>RailMemo</span><span id="appSubtitle" hidden></span>
+</header>
+<section class="journey-hero" aria-labelledby="heroTitle">
+  <div class="hero-copy"><div class="eyebrow"><span></span> YOUR JOURNEY, ON PAPER</div><h1 id="heroTitle">把走过的路，<br>留成一张<span>纪念。</span></h1><p>一张小小的票，装得下沿途的风景，也装得下当时的自己。</p><button class="text-button" id="heroSurprise">下一站，交给灵感 <span data-icon="arrow-right"></span></button></div>
+  <div class="hero-art"><img src="assets/journey-landscape.svg" alt="夕阳下，白色列车穿行于绿色山野之间"><span class="hero-caption">COLLECT MOMENTS, NOT MILES.</span></div>
+  <div class="postmark" aria-hidden="true"><span>旅 途 纪 念</span><strong>Bon voyage</strong><span>RAIL & AIR</span></div>
+</section>
+<div class="workspace-bar"><div class="mode-switch" role="tablist" aria-label="票面生成模式">
+<button class="mode-btn active" id="modeRail" type="button" role="tab" aria-selected="true" aria-controls="railPage" data-mode="rail"><span data-icon="train"></span> 铁路纪念票</button>
+<button class="mode-btn" id="modeAir" type="button" role="tab" aria-selected="false" aria-controls="airPage" data-mode="air"><span data-icon="plane"></span> 航空纪念票</button>
+</div><div class="workspace-trail"><span class="step-number">1</span> 填写旅程 <i></i><span class="step-number">2</span> 挑选票面 <i></i><span class="step-number">3</span> 收藏出发</div></div>
+<main>
+<div class="page" id="railPage" role="tabpanel" aria-labelledby="modeRail">
+
+
+  <div class="air-layout">
+    <div class="air-form-stack">
+      <!-- ========== 左侧：车票信息 ========== -->
+      <section class="card" id="formCard">
+    <div class="card-hd">
+      <div class="card-title"><span class="section-index">01</span> 编辑旅程</div>
+      <button class="btn btn-light-brand btn-sm" id="btnQuickFill">填入示例</button>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="form" role="tab">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        表单填写
+      </button>
+      <button class="tab" data-tab="json" role="tab">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        数据导入
+      </button>
+      <button class="tab" data-tab="ocr" role="tab">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        批量识别
+      </button>
+    </div>
+
+    <!-- 表单填写 -->
+    <div class="tab-pane" id="tab-form" role="tabpanel" aria-label="填写铁路旅程">
+<div class="form-section-label"><span class="tiny-dot"></span> 旅程信息 <button class="inline-action" id="swapRail" title="交换出发站和到达站" aria-label="交换出发站和到达站">交换 <span data-icon="swap"></span></button></div>
+<div class="form-grid g-2">
+<div class="field"><label class="field-label" for="fromStation">出发站</label><input class="field-input" id="fromStation" placeholder="从哪里出发" list="stationSuggestions" maxlength="16"></div>
+<div class="field"><label class="field-label" for="toStation">到达站</label><input class="field-input" id="toStation" placeholder="想去的地方" list="stationSuggestions" maxlength="16"></div>
+<div class="field"><label class="field-label" for="date">出发日期</label><input class="field-input" id="date" type="date"></div><div class="field"><label class="field-label" for="time">出发时间</label><input class="field-input" id="time" type="time"></div>
+<div class="field"><label class="field-label" for="trainNo">车次</label><input class="field-input" id="trainNo" placeholder="如 G1" maxlength="12"></div>
+<div class="field"><label class="field-label" for="seatClass">席别</label><select class="field-input" id="seatClass"><option>商务座</option><option>一等座</option><option selected>二等座</option><option>特等座</option><option>硬座</option><option>软座</option><option>硬卧</option><option>软卧</option><option>无座</option></select></div>
+</div><div class="form-section-label second"><span class="tiny-dot"></span> 乘车信息</div>
+<div class="form-grid g-2"><div class="field"><label class="field-label" for="coach">车厢</label><input class="field-input" id="coach" placeholder="03" maxlength="3"></div><div class="field"><label class="field-label" for="seat">座位号</label><input class="field-input" id="seat" placeholder="12F" maxlength="8"></div><div class="field"><label class="field-label" for="name">乘客姓名</label><input class="field-input" id="name" placeholder="旅行者" maxlength="20"></div><div class="field"><label class="field-label" for="price">票价 / 元</label><input class="field-input" id="price" type="number" step="0.01" min="0"></div></div>
+<details class="extra-fields"><summary>更多票面细节 <span>英文站名、票号等</span></summary><div class="form-grid g-2"><div class="field"><label class="field-label" for="fromPinyin">出发站英文</label><input class="field-input" id="fromPinyin" maxlength="36"></div><div class="field"><label class="field-label" for="toPinyin">到达站英文</label><input class="field-input" id="toPinyin" maxlength="36"></div><div class="field"><label class="field-label" for="ticketNo">票号</label><input class="field-input" id="ticketNo" placeholder="留空自动生成" maxlength="24"></div><div class="field"><label class="field-label" for="idNo">证件号（可留空）</label><input class="field-input" id="idNo" maxlength="18"></div></div></details>
+<input type="hidden" id="topRight"><input type="hidden" id="sellPlace"><input type="hidden" id="showNet" value="1"><input type="hidden" id="trainTemplate" value="cr400bfz">
+<p class="form-footnote"><span data-icon="shield"></span>仅作旅途纪念，不可用于乘车或报销。</p>
+</div>
+
+    <!-- JSON 编辑 -->
+    <div class="tab-pane" id="tab-json" style="display:none;">
+      <textarea class="field-input" id="jsonArea" placeholder='粘贴车票 JSON 数组，字段名与表单一致。点击"应用"即可加入批量导出。'></textarea>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
+        <button class="btn btn-primary" id="btnApplyJSON">应用</button>
+        <button class="btn btn-light-brand" id="btnCopyJSON">生成 JSON</button>
+        <button class="btn btn-light-orange" id="btnExample">填入示例</button>
+      </div>
+      <p class="hint-line" id="jsonHint" style="margin-top:10px;"></p>
+    </div>
+
+    <!-- 批量识别（OCR） -->
+    <div class="tab-pane" id="tab-ocr" style="display:none;">
+      <p class="hint-line" style="margin-bottom:12px;">
+        支持选择多张车票照片，工具在浏览器本地识别票面信息（图片不上传）。识别结果可在表格中修改，再点击"全部加入"统一管理。
+      </p>
+      <div class="ocr-tools">
+        <input type="file" class="field-input" id="batchFiles" accept="image/*" multiple>
+        <button class="btn btn-primary" id="btnRecognize">开始识别</button>
+      </div>
+      <div class="progress" id="batchProgress"></div>
+      <div class="table-wrap">
+        <table id="resultTable" style="display:none;">
+          <thead><tr>
+            <th>源文件</th><th>日期</th><th>出发站</th><th>到达站</th><th>车次</th>
+            <th>时间</th><th>车号</th><th>座位</th><th>席别</th><th>票价</th><th>状态</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div style="margin-top:12px;display:none;" id="ocrActions">
+        <button class="btn btn-primary" id="btnAddList">全部加入批量导出</button>
+      </div>
+    </div>
+      </section>
+
+      <!-- ========== 左侧：操作区域 ========== -->
+      <section class="card side-ops" id="opsCard">
+    <div class="card-hd">
+      <div class="card-title">操作区域</div>
+    </div>
+    <div class="ops-grid">
+      <button class="btn btn-primary btn-primary-lg" id="btnAddToList">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        加入批量导出
+      </button>
+      <button class="btn btn-secondary" id="btnExportImg">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        导出图片 <span id="btnExportImgCount">(0)</span>
+      </button>
+      <button class="btn btn-secondary" id="btnExportPdf">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        导出PDF <span id="btnExportPdfCount">(0)</span>
+      </button>
+    </div>
+
+    <!-- 蓝色信息条 -->
+    <div class="alert alert-info">
+      <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+      <div class="alert-body">
+        <div class="alert-title">使用说明</div>
+        将当前信息加入批量导出后，可统一导出 PNG/ZIP 或 PDF；所有内容均在本地浏览器中生成。
+      </div>
+    </div>
+    <p class="status-line" id="listStatus"></p>
+      </section>
+    </div>
+
+    <!-- ========== 右侧：车票预览 ========== -->
+    <section class="card air-preview-card" id="previewListCard">
+    <div class="card-hd preview-card">
+      <div class="card-title"><span class="section-index">02</span> 你的专属车票</div><span class="live-badge"><i></i> 实时预览</span>
+    </div>
+    <div class="preview-wrap rail-preview-wrap">
+      <canvas id="ticket" width="1810" height="1140" role="img" aria-label="铁路纪念车票实时预览"></canvas>
+    </div>
+<div class="preview-caption"><span><span data-icon="sparkle"></span><span id="railTemplateCaption">CR450新一代 · CR450AF</span></span><span>1810 × 1140 px · PNG</span></div><p id="previewHint" hidden></p>
+<div class="preview-toolbar"><div class="paper-options" aria-label="预览背景"><button class="paper-swatch active" data-paper="sage" aria-label="鼠尾草绿背景" aria-pressed="true"></button><button class="paper-swatch" data-paper="sand" aria-label="暖沙色背景" aria-pressed="false"></button><button class="paper-swatch" data-paper="blue" aria-label="雾蓝色背景" aria-pressed="false"></button><span>展示底色</span></div><button class="text-button" data-zoom="rail"><span data-icon="expand"></span> 放大欣赏</button></div>
+<div class="primary-actions"><button class="btn btn-primary btn-primary-lg" id="btnRailDownload"><span data-icon="download"></span> 下载纪念票</button><button class="btn btn-outline" id="saveRailProxy"><span data-icon="bookmark"></span> 收藏到票夹</button></div>
+<div class="journey-note"><span data-icon="route"></span><span id="railJourneyLine">此刻出发，把沿途风景收入票夹。</span><span class="small-stamp">拾光 · 已留念</span></div>
+    </section>
+  </div>
+
+  <section class="card" id="trainTemplatesCard">
+    <div class="card-hd">
+      <div class="card-title"><span class="section-index">03</span> 列车图鉴 <span class="section-subtitle">找到与你同行的那一列</span></div>
+      <span class="badge badge-gray" id="trainTemplateCount">0 种模板</span>
+    </div>
+    <div class="train-template-tools">
+      <input class="train-template-search" id="trainTemplateSearch" type="search" placeholder="搜索型号或系列，如 CR450、和谐号" aria-label="搜索火车模板">
+      <span class="train-template-result" id="trainTemplateResult" aria-live="polite"></span>
+    </div>
+    <div class="train-template-list" id="trainTemplateList" role="listbox" aria-label="火车模板"></div>
+    <p class="hint-line train-template-note">点击模板即可替换票面列车元素；模板按参考车型还原车头轮廓、车身比例、涂装与型号标识。</p>
+  </section>
+
+</div>
+
+<!-- ========== AirMemo ========== -->
+<div class="page" id="airPage" role="tabpanel" aria-labelledby="modeAir" hidden>
+
+
+  <div class="air-layout">
+    <div class="air-form-stack">
+      <section class="card">
+      <div class="card-hd">
+        <div class="card-title"><span class="section-index">01</span> 编辑航程</div>
+        <button class="btn btn-light-brand btn-sm" type="button" id="btnAirQuickFill">填入示例</button>
+      </div>
+
+      <div class="air-tabs" role="tablist" aria-label="AirMemo 信息录入方式">
+        <button class="air-tab active" type="button" data-air-tab="form" role="tab" aria-selected="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          表单填写
+        </button>
+        <button class="air-tab" type="button" data-air-tab="json" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          数据导入
+        </button>
+        <button class="air-tab" type="button" data-air-tab="ocr" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          批量识别
+        </button>
+      </div>
+
+      <div class="tab-pane" id="air-tab-form">
+      <div class="air-form-stack">
+        <div class="form-grid g-2">
+          <div class="field">
+            <label class="field-label" for="airAirline">航空公司</label>
+<input type="hidden" id="airAircraft" value="c909"><input type="hidden" id="airPhotoStyle" value="wash">
+            <select class="field-input" id="airAirline">
+              <option value="airchina">中国国际航空 CA</option>
+            </select>
+            <small class="field-note" id="airlineTemplateNote" aria-live="polite">参考票样：中国国际航空横向双联票。</small>
+          </div>
+          <div class="field">
+            <label class="field-label" for="airFlightNo">航班号</label>
+            <input class="field-input" id="airFlightNo" value="CA1501" placeholder="如 CA1501">
+          </div>
+        </div>
+
+        <div class="form-grid g-2">
+          <div class="field"><label class="field-label" for="airFromCity">出发城市</label><input class="field-input" id="airFromCity" value="北京"></div>
+          <div class="field"><label class="field-label" for="airFromCode">出发机场代码</label><input class="field-input" id="airFromCode" value="PEK" maxlength="3"></div>
+          <div class="field"><label class="field-label" for="airToCity">到达城市</label><input class="field-input" id="airToCity" value="上海"></div>
+          <div class="field"><label class="field-label" for="airToCode">到达机场代码</label><input class="field-input" id="airToCode" value="SHA" maxlength="3"></div>
+        </div>
+
+        <div class="form-grid g-2">
+          <div class="field"><label class="field-label" for="airDate">出发日期</label><input class="field-input" id="airDate" type="date"></div>
+          <div class="field"><label class="field-label" for="airDeparture">起飞时间</label><input class="field-input" id="airDeparture" type="time" value="08:30"></div>
+          <div class="field"><label class="field-label" for="airBoarding">登机时间</label><input class="field-input" id="airBoarding" type="time" value="07:50"></div>
+          <div class="field"><label class="field-label" for="airGate">登机口</label><input class="field-input" id="airGate" value="C12"></div>
+        </div>
+
+        <div class="form-grid g-3">
+          <div class="field"><label class="field-label" for="airTerminal">航站楼</label><input class="field-input" id="airTerminal" value="T3"></div>
+          <div class="field"><label class="field-label" for="airSeat">座位</label><input class="field-input" id="airSeat" value="12A"></div>
+          <div class="field"><label class="field-label" for="airCabin">舱位</label>
+            <select class="field-input" id="airCabin">
+              <option>经济舱 ECONOMY</option>
+              <option>超级经济舱 PREMIUM</option>
+              <option>公务舱 BUSINESS</option>
+              <option>头等舱 FIRST</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grid g-2">
+          <div class="field"><label class="field-label" for="airPassenger">乘客姓名</label><input class="field-input" id="airPassenger" value="旅行者"></div>
+          <div class="field"><label class="field-label" for="airMemoNo">纪念编号</label><input class="field-input" id="airMemoNo" value="AM-20260729"></div>
+        </div>
+        <div class="form-grid g-2">
+          <div class="field"><label class="field-label" for="airGroup">登机组 / 区域（选填）</label><input class="field-input" id="airGroup" value="3" placeholder="如 3 / A"></div>
+          <div class="field"><label class="field-label" for="airSequence">登机序号（选填）</label><input class="field-input" id="airSequence" value="018" placeholder="如 018"></div>
+        </div>
+      </div>
+
+      <div class="air-safety-note">
+        AirMemo 只生成纪念票图片。票面固定显示“纪念票 / NOT VALID FOR TRAVEL”，不生成二维码、条形码、证件号或可用于值机的订座记录。
+      </div>
+      </div>
+
+      <div class="tab-pane" id="air-tab-json" style="display:none;">
+        <textarea class="field-input" id="airJsonArea" placeholder="粘贴 AirMemo JSON 对象或数组，点击“应用”即可加入批量导出。"></textarea>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
+          <button class="btn btn-primary" type="button" id="btnAirApplyJSON">应用</button>
+          <button class="btn btn-light-brand" type="button" id="btnAirCopyJSON">生成 JSON</button>
+          <button class="btn btn-light-orange" type="button" id="btnAirExampleJSON">填入示例</button>
+        </div>
+        <p class="hint-line" id="airJsonHint"></p>
+      </div>
+
+      <div class="tab-pane" id="air-tab-ocr" style="display:none;">
+        <p class="hint-line" style="margin-bottom:12px;">支持选择多张机票或登机牌图片，在浏览器本地识别。请核对识别结果后再加入批量导出。</p>
+        <div class="ocr-tools">
+          <input type="file" class="field-input" id="airBatchFiles" accept="image/*" multiple>
+          <button class="btn btn-primary" type="button" id="btnAirRecognize">开始识别</button>
+        </div>
+        <div class="progress" id="airBatchProgress"></div>
+        <div class="table-wrap">
+          <table class="air-batch-table" id="airResultTable" style="display:none;">
+            <thead><tr>
+              <th>源文件</th><th>航司</th><th>航班</th><th>日期</th><th>出发</th><th>到达</th>
+              <th>起飞</th><th>登机口</th><th>座位</th><th>乘客</th><th>状态</th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div style="margin-top:12px;display:none;" id="airOcrActions">
+          <button class="btn btn-primary" type="button" id="btnAirAddRecognized">全部加入批量导出</button>
+        </div>
+      </div>
+      </section>
+
+      <section class="card side-ops" id="airOpsCard">
+        <div class="card-hd">
+          <div class="card-title">操作区域</div>
+        </div>
+        <div class="ops-grid">
+          <button class="btn btn-primary btn-primary-lg air-primary" type="button" id="btnAirAddToList">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            加入批量导出
+          </button>
+          <button class="btn btn-secondary" type="button" id="btnAirExportImg">导出图片 <span id="btnAirExportImgCount">(0)</span></button>
+          <button class="btn btn-secondary" type="button" id="btnAirExportPdf">导出PDF <span id="btnAirExportPdfCount">(0)</span></button>
+        </div>
+        <div class="alert alert-info">
+          <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <div class="alert-body"><div class="alert-title">使用说明</div>将当前信息加入批量导出后，可统一导出 PNG/ZIP 或 PDF；所有内容均在本地浏览器中生成。</div>
+        </div>
+        <p class="status-line" id="airListStatus"></p>
+      </section>
+    </div>
+
+    <section class="card air-preview-card">
+      <div class="card-hd">
+        <div class="card-title"><span class="section-index">02</span> 你的专属登机牌</div>
+        <span class="badge badge-brand" id="airThemeBadge">中国国际航空 · CA</span>
+      </div>
+      <div class="air-preview-wrap">
+        <canvas id="airTicket" width="1800" height="800" role="img" aria-label="航空纪念登机牌实时预览"></canvas>
+      </div>
+      <div class="air-actions">
+        <button class="btn btn-primary-lg air-primary" type="button" id="btnAirDownload">下载当前预览</button>
+        <button class="btn btn-secondary" type="button" id="btnAirReset">恢复默认</button>
+      </div>
+      <p class="hint-line" style="text-align:center;">切换航空公司查看对应票样，选择飞机照片丰富票面；所有内容只在本地浏览器中生成。</p>
+    </section>
+  </div>
+
+  <section class="card aircraft-template-card" id="aircraftTemplatesCard">
+    <div class="card-hd">
+      <div class="card-title"><span class="section-index">03</span> 飞机图鉴 <span class="section-subtitle">选择与你同行的机型</span></div>
+      <span class="badge badge-gray" id="aircraftTemplateCount">0 款机型</span>
+    </div>
+    <div class="template-filters aircraft-maker-filters" role="group" aria-label="按飞机制造商筛选">
+      <button type="button" class="filter-chip active" data-plane-maker="" aria-pressed="true">全部机型</button>
+      <button type="button" class="filter-chip" data-plane-maker="COMAC" aria-pressed="false">中国商飞</button>
+      <button type="button" class="filter-chip" data-plane-maker="Airbus" aria-pressed="false">空客</button>
+      <button type="button" class="filter-chip" data-plane-maker="Boeing" aria-pressed="false">波音</button>
+      <button type="button" class="filter-chip" data-plane-maker="Embraer" aria-pressed="false">巴航工业</button>
+      <button type="button" class="filter-chip" data-plane-maker="Bombardier" aria-pressed="false">庞巴迪</button>
+      <button type="button" class="filter-chip" data-plane-maker="ATR" aria-pressed="false">ATR</button>
+    </div>
+    <div class="train-template-tools aircraft-template-tools">
+      <input class="train-template-search" id="aircraftSearch" type="search" placeholder="搜索制造商、型号或关键词，如空客、A350、宽体" aria-label="搜索飞机型号">
+      <span class="train-template-result" id="aircraftTemplateResult" aria-live="polite"></span>
+    </div>
+    <div class="aircraft-photo-grid" id="aircraftPhotoGrid" role="group" aria-label="飞机照片模板"></div>
+    <p class="aviation-empty" id="aircraftSearchEmpty" hidden>没有找到匹配机型，试试其他名称。</p>
+    <button type="button" class="text-button more-templates" id="moreAircraft" aria-expanded="false">展开全部机型</button>
+    <p class="hint-line aircraft-template-note">点击机型即可替换票面飞机背景；照片保留拍摄时的真实涂装，所选机型仅用于纪念创作，不代表该航班实际执飞信息。</p>
+  </section>
+</div>
+
+</main>
+<footer class="site-footer"><span class="footer-brand">旅途拾光 JourneyKeeps</span><span>每一段旅途都有故事，每一张票都是时间的书签。</span><span>MADE FOR YOUR MEMORIES</span></footer>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden><span data-icon="check"></span><span id="toastMessage"></span><button id="toastUndo" hidden>撤销删除</button></div>
+<dialog id="helpDialog" class="studio-dialog"><button class="icon-button dialog-close" data-close-dialog aria-label="关闭指南" data-icon="close"></button><div class="eyebrow">A LITTLE GUIDE</div><h2>把旅程，变成纪念。</h2><div class="guide-step"><b>01</b><div><h3>写下这一次出发</h3><p>选择铁路或航空，填写路线、日期与乘客。航空模式会根据所选航司自动切换对应的登机牌布局。</p></div></div><div class="guide-step"><b>02</b><div><h3>挑一张喜欢的票面</h3><p>从列车或飞机图鉴选择车型。航空背景提供柔和、较清晰和隐藏三档；两种照片模式都会淡化处理，避免遮挡票面信息。</p></div></div><div class="guide-step"><b>03</b><div><h3>收进口袋，留在心里</h3><p>直接下载 PNG，或收藏到票夹批量导出。票夹与草稿保存在当前浏览器；使用“备份票夹”可保存一份 JSON 文件。</p></div></div><p class="guide-note">照片识别在本地进行；首次使用需联网加载识别组件。生成票面仅供纪念。更换浏览器或清理网站数据后，本地票夹不会保留。</p></dialog>
+<dialog id="zoomDialog" class="zoom-dialog"><div class="zoom-header"><span>每一程，值得放大珍藏。</span><button class="icon-button" data-close-dialog aria-label="关闭大图" data-icon="close"></button></div><img id="zoomImage" alt="纪念票放大预览"></dialog>
+<dialog id="inspirationDialog" class="studio-dialog inspiration-dialog"><button class="icon-button dialog-close" data-close-dialog aria-label="关闭灵感" data-icon="close"></button><div class="eyebrow">A TICKET TO SOMEWHERE</div><p class="inspiration-kicker">你的下一站灵感已送达</p><div id="inspirationCard"></div><p class="guide-note">示例车次、时刻与票价用于纪念创作，不代表实际运行信息。</p><div class="dialog-actions"><button class="btn btn-outline" id="shuffleInspiration"><span data-icon="shuffle"></span> 再抽一站</button><button class="btn btn-primary" id="applyInspiration">用这段旅程创作 <span data-icon="arrow-right"></span></button></div></dialog>
+<datalist id="stationSuggestions"></datalist><div id="printArea"></div>
+
+<script src="assets/js/aviation-data.js"></script>
+<script src="assets/js/aircraft-photos.js"></script>
+<script src="assets/js/boarding-domestic-renderer.js"></script>
+<script src="assets/js/boarding-international-renderer.js"></script>
+<script src="assets/js/boarding-renderer.js"></script>
+<script src="assets/js/studio-layout.js"></script>
+<script src="assets/js/rail-engine.js"></script>
+<script src="assets/js/air-engine.js"></script>
+<script src="assets/js/aviation-library.js"></script>
+<script src="assets/js/studio.js"></script>
+</body>
+</html>

@@ -1,0 +1,624 @@
+[
+  {
+    "id": "lufthansa",
+    "code": "LH",
+    "nameZh": "汉莎航空",
+    "nameEn": "Lufthansa",
+    "region": "international",
+    "area": "欧洲",
+    "primary": "#162747",
+    "secondary": "#ffd329",
+    "accent": "#efbd0b",
+    "soft": "#fff9dd",
+    "sample": "LH582",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_-_boarding_pass_LH_582_Frankfurt-Cairo_2008-07-13.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lufthansa_-_boarding_pass_LH_582_Frankfurt-Cairo_2008-07-13.jpg/960px-Lufthansa_-_boarding_pass_LH_582_Frankfurt-Cairo_2008-07-13.jpg",
+      "localImage": "assets/boarding-pass-references/international/lufthansa.jpg",
+      "date": "2008-07-13",
+      "airport": "法兰克福 FRA → 开罗 CAI",
+      "note": "实物票面和文件说明均为 2008 年 7 月 13 日。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "黄顶边与黄左竖边组成 L 形框，左边印竖排航司名。",
+        "主联最左为竖向 PDF417；中间排乘客、FRA/CAI、航班和座位。",
+        "右联约占 27%，有独立黄标题、乘客行、航段行，以及 Gate / Boarding time / Seat 三格。",
+        "主联原为人物宣传底图，飞机照片可放入此主联底图区，保持右联不遮挡。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 391
+    },
+    "layout": {
+      "header": "band",
+      "stub": "right",
+      "stubWidth": 0.27,
+      "highlights": [
+        "gate",
+        "boarding",
+        "seat"
+      ],
+      "notes": "复原的是 2008 年黄色汉莎票纸，不能按现代深蓝汉莎品牌色做成蓝顶栏。",
+      "style": "lufthansa-yellow-frame",
+      "format": "landscape",
+      "aspectRatio": 2.44,
+      "barcode": "left-vertical",
+      "fieldOrder": [
+        "黄顶边与黄左竖边组成 L 形框，左边印竖排航司名。",
+        "主联最左为竖向 PDF417；中间排乘客、FRA/CAI、航班和座位。",
+        "右联约占 27%，有独立黄标题、乘客行、航段行，以及 Gate / Boarding time / Seat 三格。",
+        "主联原为人物宣传底图，飞机照片可放入此主联底图区，保持右联不遮挡。"
+      ]
+    }
+  },
+  {
+    "id": "british-airways",
+    "code": "BA",
+    "nameZh": "英国航空",
+    "nameEn": "British Airways",
+    "region": "international",
+    "area": "欧洲",
+    "primary": "#192c48",
+    "secondary": "#f6f5ef",
+    "accent": "#243b61",
+    "soft": "#f6f7fa",
+    "sample": "BA217",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:British_Airways_Flight_217_Boarding_Pass.png",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/British_Airways_Flight_217_Boarding_Pass.png/960px-British_Airways_Flight_217_Boarding_Pass.png?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/british-airways.jpg",
+      "date": "2024-12-02（扫描日期）",
+      "airport": "伦敦希思罗 LHR → 华盛顿杜勒斯 IAD",
+      "note": "文件说明为 2024-12-02；票面仅见 31JAN，航班年份未注明，不能把扫描日期当飞行日期。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "白色热敏票，左上为黑色 BRITISH AIRWAYS 标识，顶行有 FASTTRACK。",
+        "竖向条码贴近左缘，乘客行和大号 BA 217 位于其右侧；路线使用城市名。",
+        "中下部一排分别为 Gate / Board at / Close / Seat，横线只分隔信息组。",
+        "右侧保留联约 27%，重复航班与机场码，并将座位和起飞时间做成两个大字段。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 392
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "right",
+      "stubWidth": 0.27,
+      "highlights": [
+        "gate",
+        "boarding",
+        "seat"
+      ],
+      "notes": "保留黑白的疏朗热敏排版和左条码；下载参考已遮住姓名、会员信息及额外个人说明。",
+      "style": "british-minimal-fasttrack",
+      "format": "landscape",
+      "aspectRatio": 2.44,
+      "barcode": "left-vertical",
+      "fieldOrder": [
+        "白色热敏票，左上为黑色 BRITISH AIRWAYS 标识，顶行有 FASTTRACK。",
+        "竖向条码贴近左缘，乘客行和大号 BA 217 位于其右侧；路线使用城市名。",
+        "中下部一排分别为 Gate / Board at / Close / Seat，横线只分隔信息组。",
+        "右侧保留联约 27%，重复航班与机场码，并将座位和起飞时间做成两个大字段。"
+      ]
+    }
+  },
+  {
+    "id": "klm",
+    "code": "KL",
+    "nameZh": "荷兰皇家航空",
+    "nameEn": "KLM Royal Dutch Airlines",
+    "region": "international",
+    "area": "欧洲",
+    "primary": "#121a25",
+    "secondary": "#00a5d6",
+    "accent": "#078dc3",
+    "soft": "#e9f9ff",
+    "sample": "KL887",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_boarding_pass_with_frequent_flyer_number.png",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/KLM_boarding_pass_with_frequent_flyer_number.png/960px-KLM_boarding_pass_with_frequent_flyer_number.png?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/klm.jpg",
+      "date": "2016-12-20（文件日期）",
+      "airport": "阿姆斯特丹 AMS → 香港 HKG",
+      "note": "Commons 文件日期 2016-12-20；票面航班日期在照片中不清晰。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "票首是大号 BOARDING PASS 而非大色带，票纸整体近黑白。",
+        "首个信息行贯穿主票，顺序为 Flight / Start boarding process / Gate / Class / Seat / Zone。",
+        "左缘竖条码，下方路线为 FROM 与 TO 两行，航司全名在中部细行。",
+        "没有可见副联；底部是一整行登机关闭提示，避免人为增加右侧票根。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 415
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "none",
+      "stubWidth": 0,
+      "highlights": [
+        "boarding",
+        "seat"
+      ],
+      "notes": "KLM 蓝色可做细节强调，但真实样本为黑白热敏票，主标题、全幅顶行与无副联结构最重要。",
+      "style": "klm-thermal-columns",
+      "format": "landscape",
+      "aspectRatio": 2.44,
+      "barcode": "left-vertical",
+      "fieldOrder": [
+        "票首是大号 BOARDING PASS 而非大色带，票纸整体近黑白。",
+        "首个信息行贯穿主票，顺序为 Flight / Start boarding process / Gate / Class / Seat / Zone。",
+        "左缘竖条码，下方路线为 FROM 与 TO 两行，航司全名在中部细行。",
+        "没有可见副联；底部是一整行登机关闭提示，避免人为增加右侧票根。"
+      ]
+    }
+  },
+  {
+    "id": "ana",
+    "code": "NH",
+    "nameZh": "全日空",
+    "nameEn": "All Nippon Airways",
+    "region": "international",
+    "area": "亚洲",
+    "primary": "#252525",
+    "secondary": "#f5f5f1",
+    "accent": "#1264ac",
+    "soft": "#f8f8f4",
+    "sample": "NH3231",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:ANA_Boardingpass01.JPG",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/ANA_Boardingpass01.JPG/960px-ANA_Boardingpass01.JPG?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/ana.jpg",
+      "date": "2013-12-10",
+      "airport": "东京成田 NRT → 仙台 SDJ",
+      "note": "票面日期 2013-12-10；文件扫描日期 2013-12-14。保存图裁取三联票中的第一航段。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "黑白长条收据式搭乘券；标题为日文「搭乗券（1）」和英文 Boarding Pass (First sector)。",
+        "内容从上到下依次为 DATE/FLIGHT、航班、出发到达站、DEPARTURE TIME、GATE、SEAT。",
+        "时间、登机口和座位各占一段独立大字区域，日英双语标签使用黑色方块起头。",
+        "原图为三航段纵向相接的长卷；项目保留第一航段，使用竖票，不将它横向压扁。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 2485
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "none",
+      "stubWidth": 0,
+      "highlights": [
+        "departure",
+        "gate",
+        "seat"
+      ],
+      "notes": "真实样本没有蓝色顶栏、左右副联或可见条码；飞机照片应作为下方新增纪念区并标明为项目增强。",
+      "style": "ana-receipt",
+      "format": "receipt",
+      "aspectRatio": 0.386,
+      "barcode": "none",
+      "fieldOrder": [
+        "黑白长条收据式搭乘券；标题为日文「搭乗券（1）」和英文 Boarding Pass (First sector)。",
+        "内容从上到下依次为 DATE/FLIGHT、航班、出发到达站、DEPARTURE TIME、GATE、SEAT。",
+        "时间、登机口和座位各占一段独立大字区域，日英双语标签使用黑色方块起头。",
+        "原图为三航段纵向相接的长卷；项目保留第一航段，使用竖票，不将它横向压扁。"
+      ]
+    }
+  },
+  {
+    "id": "jal",
+    "code": "JL",
+    "nameZh": "日本航空",
+    "nameEn": "Japan Airlines",
+    "region": "international",
+    "area": "亚洲",
+    "primary": "#172c2b",
+    "secondary": "#239b87",
+    "accent": "#c92128",
+    "soft": "#eef8f4",
+    "sample": "JL417",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_boarding_pass.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Japan_Airlines_boarding_pass.jpg/960px-Japan_Airlines_boarding_pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/jal.jpg",
+      "date": "2010-05-30（文件日期）",
+      "airport": "东京成田 NRT → 苏黎世 ZRH",
+      "note": "文件日期 2010-05-30；票面为 26JUL，年份未注明。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "上方通栏为有细水平白线的绿色 Economy 横带。",
+        "主联顶部是 JAPAN AIRLINES 及航班/日期/舱位/登机口一排；座位放在上方独立描边框。",
+        "主联中间按 Boarding Time / From / To 三列排列；下方是较大留白和日英提示。",
+        "右联约 29%，顶部描边框单独显示航班与座位，底部为旧式 JAL 标识。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 424
+    },
+    "layout": {
+      "header": "band",
+      "stub": "right",
+      "stubWidth": 0.29,
+      "highlights": [
+        "flight",
+        "gate",
+        "seat"
+      ],
+      "notes": "复原此绿色 Economy 历史票纸，不套用现代红色品牌页眉；样本上旧禁烟/吸烟框仅提取座位框结构。",
+      "style": "jal-green-economy",
+      "format": "landscape",
+      "aspectRatio": 2.44,
+      "barcode": "none",
+      "fieldOrder": [
+        "上方通栏为有细水平白线的绿色 Economy 横带。",
+        "主联顶部是 JAPAN AIRLINES 及航班/日期/舱位/登机口一排；座位放在上方独立描边框。",
+        "主联中间按 Boarding Time / From / To 三列排列；下方是较大留白和日英提示。",
+        "右联约 29%，顶部描边框单独显示航班与座位，底部为旧式 JAL 标识。"
+      ]
+    }
+  },
+  {
+    "id": "american",
+    "code": "AA",
+    "nameZh": "美国航空",
+    "nameEn": "American Airlines",
+    "region": "international",
+    "area": "美洲",
+    "primary": "#182b33",
+    "secondary": "#93d7ed",
+    "accent": "#4bb4d8",
+    "soft": "#edfaff",
+    "sample": "AA198",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:American_Airlines_boarding_pass_AA_199.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/American_Airlines_boarding_pass_AA_199.jpg/960px-American_Airlines_boarding_pass_AA_199.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/american.jpg",
+      "date": "2013-01-28（文件日期）",
+      "airport": "米兰马尔彭萨 MXP → 纽约肯尼迪 JFK",
+      "note": "文件标题为 AA 199，但票面可读航班是 AA198；文件日期 2013-01-28，票面仅有 27DEC。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "竖式窄票，顶部为黑色 AMERICAN AIRLINES / BOARDING PASS 两行。",
+        "浅蓝横块分出姓名、FROM/TO、航班日期和下部附加信息；白底带淡色交错纹。",
+        "Gate / Boarding Time / Seat 为三格横排，其中 Seat 数字最大。",
+        "下部以大字突出 GROUP，照片可置于票面留白的纪念图片区，不应加不存在的右副联。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 1495
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "none",
+      "stubWidth": 0,
+      "highlights": [
+        "seat",
+        "boarding",
+        "group"
+      ],
+      "notes": "需用竖票构图与分区蓝块，不是蓝色横票；样本标题和实际航班号差异已明确记录。",
+      "style": "american-blue-blocks",
+      "format": "portrait",
+      "aspectRatio": 0.642,
+      "barcode": "none",
+      "fieldOrder": [
+        "竖式窄票，顶部为黑色 AMERICAN AIRLINES / BOARDING PASS 两行。",
+        "浅蓝横块分出姓名、FROM/TO、航班日期和下部附加信息；白底带淡色交错纹。",
+        "Gate / Boarding Time / Seat 为三格横排，其中 Seat 数字最大。",
+        "下部以大字突出 GROUP，照片可置于票面留白的纪念图片区，不应加不存在的右副联。"
+      ]
+    }
+  },
+  {
+    "id": "united",
+    "code": "UA",
+    "nameZh": "美国联合航空",
+    "nameEn": "United Airlines",
+    "region": "international",
+    "area": "美洲",
+    "primary": "#193779",
+    "secondary": "#f8f8f3",
+    "accent": "#3466b0",
+    "soft": "#f2f5fb",
+    "sample": "UA927",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:United_Airlines_-_boarding_pass_UA_927_Frankfurt-San_Francisco_2014-09-09.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/United_Airlines_-_boarding_pass_UA_927_Frankfurt-San_Francisco_2014-09-09.jpg/960px-United_Airlines_-_boarding_pass_UA_927_Frankfurt-San_Francisco_2014-09-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/united.jpg",
+      "date": "2014-09-09",
+      "airport": "法兰克福 FRA → 旧金山 SFO",
+      "note": "文件和票面日期均为 2014-09-09。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "左上蓝色 UNITED 标识、主联右上 INTL，票面白底黑字。",
+        "城市名在第一分隔线之上；两条横虚线夹住主要飞行信息。",
+        "中间大行是机场码路线 / Gate / Board Time / Seat，BOARDING GROUP 在右侧。",
+        "最右窄边为竖条码，底部为记录编码与联盟提示，不使用大色块页眉。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 394
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "right",
+      "stubWidth": 0.27,
+      "highlights": [
+        "gate",
+        "boarding",
+        "seat",
+        "group"
+      ],
+      "notes": "右侧票根保留 Boarding Group 的大数字和竖条码，中间信息由虚线强调。",
+      "style": "united-dashed-band",
+      "format": "landscape",
+      "aspectRatio": 2.44,
+      "barcode": "right-vertical",
+      "fieldOrder": [
+        "左上蓝色 UNITED 标识、主联右上 INTL，票面白底黑字。",
+        "城市名在第一分隔线之上；两条横虚线夹住主要飞行信息。",
+        "中间大行是机场码路线 / Gate / Board Time / Seat，BOARDING GROUP 在右侧。",
+        "最右窄边为竖条码，底部为记录编码与联盟提示，不使用大色块页眉。"
+      ]
+    }
+  },
+  {
+    "id": "delta",
+    "code": "DL",
+    "nameZh": "达美航空",
+    "nameEn": "Delta Air Lines",
+    "region": "international",
+    "area": "美洲",
+    "primary": "#17223b",
+    "secondary": "#f8f6ee",
+    "accent": "#af2431",
+    "soft": "#f9f7f0",
+    "sample": "DL167",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:TSAPrecheckBoardingPass.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/TSAPrecheckBoardingPass.jpg/960px-TSAPrecheckBoardingPass.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/delta.jpg",
+      "date": "2023-02-04",
+      "airport": "西雅图 SEA → 东京羽田 HND",
+      "note": "Commons 拍摄日期 2023-02-04；原图是带 TSA PreCheck 的纸质票面。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "乳白热敏纸，左上 DELTA 标识和 TSA PRECHECK，票面没有彩色顶带。",
+        "主联采用三组窄列：Flight/Class、Origin/Destination、Departs/Board Time。",
+        "主联右上及副联右上都有描边 Seat 框，座位数字和 MAIN 字样非常突出。",
+        "主票中下部 DOCS-OK 大字与登机口提示、副联重复路线，构成明显不同于大机场码展示的密排版。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 384
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "right",
+      "stubWidth": 0.255,
+      "highlights": [
+        "seat",
+        "boarding"
+      ],
+      "notes": "保留热敏票的窄字、座位框与左右重复信息；TSA PreCheck 属于样本特征，不应默认作为用户有效资格声明。",
+      "style": "delta-boxed-seat",
+      "format": "landscape",
+      "aspectRatio": 2.44,
+      "barcode": "lower",
+      "fieldOrder": [
+        "乳白热敏纸，左上 DELTA 标识和 TSA PRECHECK，票面没有彩色顶带。",
+        "主联采用三组窄列：Flight/Class、Origin/Destination、Departs/Board Time。",
+        "主联右上及副联右上都有描边 Seat 框，座位数字和 MAIN 字样非常突出。",
+        "主票中下部 DOCS-OK 大字与登机口提示、副联重复路线，构成明显不同于大机场码展示的密排版。"
+      ]
+    }
+  },
+  {
+    "id": "qantas",
+    "code": "QF",
+    "nameZh": "澳洲航空",
+    "nameEn": "Qantas",
+    "region": "international",
+    "area": "大洋洲",
+    "primary": "#2c3540",
+    "secondary": "#d42c3b",
+    "accent": "#d42c3b",
+    "soft": "#fff3f3",
+    "sample": "QF1515",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:Qantas_boarding_pass.JPG",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Qantas_boarding_pass.JPG/960px-Qantas_boarding_pass.JPG?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/qantas.jpg",
+      "date": "2014-06-28",
+      "airport": "悉尼 SYD → 堪培拉 CBR",
+      "note": "图片拍摄于 2014-06-28；票面为 QF1515 / 28JUN。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "鲜红弧形左侧边条，QANTAS 标识在左上，主体大部分留白。",
+        "主票顶部偏右放横向 PDF417，航班/日期/座位位于其下。",
+        "主联路线 FROM/TO 横向排布，Boarding Time 在底部中央以大数字显示。",
+        "右侧 30% 为独立保留联，重复姓名航班座位路线，第二个横条码位于副联下部。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 393
+    },
+    "layout": {
+      "header": "curve",
+      "stub": "right",
+      "stubWidth": 0.3,
+      "highlights": [
+        "boarding",
+        "seat"
+      ],
+      "notes": "曲边红条和上条码/下时间/右条码的空间关系应保留。",
+      "style": "qantas-red-side",
+      "format": "landscape",
+      "aspectRatio": 2.44,
+      "barcode": "top-and-stub-bottom",
+      "fieldOrder": [
+        "鲜红弧形左侧边条，QANTAS 标识在左上，主体大部分留白。",
+        "主票顶部偏右放横向 PDF417，航班/日期/座位位于其下。",
+        "主联路线 FROM/TO 横向排布，Boarding Time 在底部中央以大数字显示。",
+        "右侧 30% 为独立保留联，重复姓名航班座位路线，第二个横条码位于副联下部。"
+      ]
+    }
+  },
+  {
+    "id": "thai",
+    "code": "TG",
+    "nameZh": "泰国国际航空",
+    "nameEn": "Thai Airways",
+    "region": "international",
+    "area": "亚洲",
+    "primary": "#84236c",
+    "secondary": "#bd0b82",
+    "accent": "#d5a446",
+    "soft": "#fff1fa",
+    "sample": "TG1014",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:Thai_Airways_Boarding_pass_national_flight.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Thai_Airways_Boarding_pass_national_flight.jpg/960px-Thai_Airways_Boarding_pass_national_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/thai.jpg",
+      "date": "约 2009 年",
+      "airport": "曼谷廊曼 DMK → 乌隆他尼 UTH",
+      "note": "文件说明标注 circa 2009；票面为 16FEB，扫描设备元数据为 2015。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "竖式票，紫红大顶栏内有 THAI 标识、ECONOMY 和 Boarding Pass。",
+        "姓名在页眉下一大行；FROM 与 TO 两行使用大字机场名加 IATA 码。",
+        "航班/舱位/日期/序号横排，下排是 Gate / Boarding Time / Seat，座位最大。",
+        "下方留白很大，无可见副联与条码；可在留白处放飞机照片并保留底部细字。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 1398
+    },
+    "layout": {
+      "header": "band",
+      "stub": "none",
+      "stubWidth": 0,
+      "highlights": [
+        "seat",
+        "boarding",
+        "gate"
+      ],
+      "notes": "真实样本是紫红竖票，不应简化成普通左右分栏横票。",
+      "style": "thai-magenta-portrait",
+      "format": "portrait",
+      "aspectRatio": 0.687,
+      "barcode": "none",
+      "fieldOrder": [
+        "竖式票，紫红大顶栏内有 THAI 标识、ECONOMY 和 Boarding Pass。",
+        "姓名在页眉下一大行；FROM 与 TO 两行使用大字机场名加 IATA 码。",
+        "航班/舱位/日期/序号横排，下排是 Gate / Boarding Time / Seat，座位最大。",
+        "下方留白很大，无可见副联与条码；可在留白处放飞机照片并保留底部细字。"
+      ]
+    }
+  },
+  {
+    "id": "air-canada",
+    "code": "AC",
+    "nameZh": "加拿大航空",
+    "nameEn": "Air Canada",
+    "region": "international",
+    "area": "美洲",
+    "primary": "#323333",
+    "secondary": "#b8444e",
+    "accent": "#c6404a",
+    "soft": "#fff4f4",
+    "sample": "AC011",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_Boarding_Pass_20170911.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Air_Canada_Boarding_Pass_20170911.jpg/960px-Air_Canada_Boarding_Pass_20170911.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/air-canada.jpg",
+      "date": "2017-09-11（扫描日期）",
+      "airport": "温哥华 YVR → 台北 TPE",
+      "note": "文件日期为 2017-09-11；票面为 14AUG，年份未注明。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "上沿是一条很窄的暗红横线，左侧红色枫叶，顶栏不占大量高度。",
+        "乘客姓名在顶端；航班/日期/From/Destination 在主联中上部横排，标签为英法双语。",
+        "两条黑线夹住 Boarding Time / Gate / Seat，形成细长强调行。",
+        "右副联顶部为 ZONE，随后是航班目的地座位，航司英文标识位于副联底部；条码在主联下部。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 387
+    },
+    "layout": {
+      "header": "band",
+      "stub": "right",
+      "stubWidth": 0.255,
+      "highlights": [
+        "boarding",
+        "gate",
+        "seat"
+      ],
+      "notes": "红色仅窄顶线，布局核心是英法双语字段和双黑线登机行。",
+      "style": "aircanada-red-rule",
+      "format": "landscape",
+      "aspectRatio": 2.44,
+      "barcode": "bottom-center",
+      "fieldOrder": [
+        "上沿是一条很窄的暗红横线，左侧红色枫叶，顶栏不占大量高度。",
+        "乘客姓名在顶端；航班/日期/From/Destination 在主联中上部横排，标签为英法双语。",
+        "两条黑线夹住 Boarding Time / Gate / Seat，形成细长强调行。",
+        "右副联顶部为 ZONE，随后是航班目的地座位，航司英文标识位于副联底部；条码在主联下部。"
+      ]
+    }
+  },
+  {
+    "id": "saudia",
+    "code": "SV",
+    "nameZh": "沙特阿拉伯航空",
+    "nameEn": "Saudia",
+    "region": "international",
+    "area": "中东",
+    "primary": "#283c35",
+    "secondary": "#eef2ed",
+    "accent": "#587c58",
+    "soft": "#f3f7f1",
+    "sample": "SV834",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:Saudia_boarding_pass.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Saudia_boarding_pass.jpg/960px-Saudia_boarding_pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+      "localImage": "assets/boarding-pass-references/international/saudia.jpg",
+      "date": "2025-07-16",
+      "airport": "吉达 JED → 吉隆坡 KUL",
+      "note": "文件日期 2025-07-16，票面 16JUL 与之对应。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
+      "observations": [
+        "白底黑字，乘客名在左上，航司标识置右上，两者下方一条细横线。",
+        "上半部左侧用 JED → KUL 大字加箭头，下面分别是城市与起飞/到达时间。",
+        "票据/服务信息在上半右侧；最右边是竖条码，没有撕裂副联。",
+        "底部是一整排 Flight / Terminal / Boarding / Gate / Zone / Seat / Class，Zone 用小描边框突出。"
+      ],
+      "verified": true,
+      "retrieved": "2026-10-01",
+      "imageWidth": 960,
+      "imageHeight": 394
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "none",
+      "stubWidth": 0,
+      "highlights": [
+        "boarding",
+        "zone",
+        "seat"
+      ],
+      "notes": "保持无副联和右上标识、底部七列大字段，不强加传统左右联结构。",
+      "style": "saudia-route-arrow",
+      "format": "landscape",
+      "aspectRatio": 2.44,
+      "barcode": "right-vertical",
+      "fieldOrder": [
+        "白底黑字，乘客名在左上，航司标识置右上，两者下方一条细横线。",
+        "上半部左侧用 JED → KUL 大字加箭头，下面分别是城市与起飞/到达时间。",
+        "票据/服务信息在上半右侧；最右边是竖条码，没有撕裂副联。",
+        "底部是一整排 Flight / Terminal / Boarding / Gate / Zone / Seat / Class，Zone 用小描边框突出。"
+      ]
+    }
+  }
+]

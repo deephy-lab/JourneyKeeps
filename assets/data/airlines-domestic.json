@@ -1,0 +1,557 @@
+[
+  {
+    "id": "airchina",
+    "code": "CA",
+    "nameZh": "中国国际航空",
+    "nameEn": "Air China",
+    "region": "domestic",
+    "primary": "#123b78",
+    "secondary": "#bb172a",
+    "accent": "#cba870",
+    "soft": "#eef3fc",
+    "sample": "CA1501",
+    "reference": {
+      "sourceType": "user-provided",
+      "url": "assets/boarding-pass-references/domestic/ca-user-provided.png",
+      "imageUrl": "assets/boarding-pass-references/domestic/ca-user-provided.png",
+      "localImage": "assets/boarding-pass-references/domestic/ca-user-provided.png",
+      "date": "拍摄日期未注明",
+      "airport": "票面显示北京 PEK",
+      "note": "本轮用户提供的国航实物登机牌照片，右下角带 ICAUTO.COM.CN 水印；拍摄日期与签发机场未明。同航司仍可能因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "横向双联实物登机牌，右侧为窄旅客存根，中间用撕票线分隔。",
+        "深蓝色顶部品牌条跨越主联和存根；姓名、航班/日期/舱位在上，出发/到达与登机口、时间、座位组成紧凑网格。",
+        "样本含机器可读区域；纪念模板仅以带文字的灰色斜纹占位，不生成可扫描条码。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "按用户提供照片观察纸票结构；模板不复制姓名、票号或可扫描内容。",
+      "supplementalReferences": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Air_China_boarding_pass_Taipei-Chongqing_face_20170711.jpg",
+          "localImage": "assets/boarding-pass-references/domestic/ca.jpg",
+          "date": "2017-07-11",
+          "note": "台北桃园签发的竖式国航旅客联，仅作为同航司多版式补充样本。"
+        }
+      ]
+    },
+    "layout": {
+      "header": "band",
+      "stub": "right",
+      "stubWidth": 0.24,
+      "color": "#123b78",
+      "highlights": [
+        "gate",
+        "boarding",
+        "seat"
+      ],
+      "notes": "横向双联实物票；右侧窄存根；深蓝通栏品牌条；主联为姓名、航线及登机口/时间/座位网格；条码改为不可扫描的纪念占位。",
+      "format": "landscape",
+      "kind": "grid",
+      "versionLabel": "用户提供国航横向双联实物票样",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "southern",
+    "code": "CZ",
+    "nameZh": "中国南方航空",
+    "nameEn": "China Southern Airlines",
+    "region": "domestic",
+    "primary": "#006bb4",
+    "secondary": "#0c3974",
+    "accent": "#dc3153",
+    "soft": "#edf6ff",
+    "sample": "CZ1501",
+    "reference": {
+      "url": "https://flight-report.com/fr/report/74928/china-southern-cz8099-guangzhou-can-bangkok-bkk/",
+      "imageUrl": "https://static.flight-report.com/media/photos/6249/1760277011ACQP/20250720_0840031.jpg",
+      "localImage": "assets/boarding-pass-references/domestic/cz.jpg",
+      "date": "2025-07-20",
+      "airport": "广州白云 CAN",
+      "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "深蓝品牌页眉、细金色底线，右存根顶部品牌倒置。",
+        "主联左边两列排航班/日期/舱位及目的地/姓名/序号，右边单独红框竖列登机口、登机时间、座位。",
+        "存根约四分之一宽，重复航班和目的地，大号座位号置中；原图姓名和票号已遮挡。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考照片已针对姓名、票号和可扫描区域局部模糊；保留品牌、版式、航线与字段位置。"
+    },
+    "layout": {
+      "header": "band",
+      "stub": "right",
+      "stubWidth": 0.24,
+      "color": "#006bb4",
+      "highlights": [
+        "gate",
+        "boarding"
+      ],
+      "notes": "深蓝品牌页眉、细金色底线，右存根顶部品牌倒置。；主联左边两列排航班/日期/舱位及目的地/姓名/序号，右边单独红框竖列登机口、登机时间、座位。；存根约四分之一宽，重复航班和目的地，大号座位号置中；原图姓名和票号已遮挡。",
+      "kind": "columns",
+      "versionLabel": "广州蓝金票纸 · 2025",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "eastern",
+    "code": "MU",
+    "nameZh": "中国东方航空",
+    "nameEn": "China Eastern Airlines",
+    "region": "domestic",
+    "primary": "#153872",
+    "secondary": "#ba2438",
+    "accent": "#cba967",
+    "soft": "#eef2fc",
+    "sample": "MU1501",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:China_Eastern_-_Boarding_pass_MU219_-_2024-06-02.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/China_Eastern_-_Boarding_pass_MU219_-_2024-06-02.jpg",
+      "localImage": "assets/boarding-pass-references/domestic/mu.jpg",
+      "date": "2024-06-02",
+      "airport": "上海浦东 PVG",
+      "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "蓝色连续页眉，包含中国东方航空、上海航空、公务舱标识。",
+        "左侧窄存根重复航班、日期、目的地、序号及座位，主联居中；右区单独放座位、登机口、登机时间和二维条码。",
+        "登机口和登机时间用细红框强调，底部主联有一维条码。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考照片已针对姓名、票号和可扫描区域局部模糊；保留品牌、版式、航线与字段位置。"
+    },
+    "layout": {
+      "header": "band",
+      "stub": "left",
+      "stubWidth": 0.17,
+      "color": "#153872",
+      "highlights": [
+        "gate",
+        "boarding"
+      ],
+      "notes": "蓝色连续页眉，包含中国东方航空、上海航空、公务舱标识。；左侧窄存根重复航班、日期、目的地、序号及座位，主联居中；右区单独放座位、登机口、登机时间和二维条码。；登机口和登机时间用细红框强调，底部主联有一维条码。",
+      "kind": "columns",
+      "versionLabel": "蓝色公务舱票纸 · 2024",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "hainan",
+    "code": "HU",
+    "nameZh": "海南航空",
+    "nameEn": "Hainan Airlines",
+    "region": "domestic",
+    "primary": "#bf1e28",
+    "secondary": "#e69134",
+    "accent": "#cda25f",
+    "soft": "#fff2e9",
+    "sample": "HU1501",
+    "reference": {
+      "url": "https://onemileatatime.com/review-hainan-airlines-lax/",
+      "imageUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2016/02/Hainan-Airlines-LAX-Lounge-10.jpg",
+      "localImage": "assets/boarding-pass-references/domestic/hu.jpg",
+      "date": "2016-02（报道）",
+      "airport": "洛杉矶 LAX",
+      "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "页眉红到橙金过渡，并带弧形金色分界，白底黑字。",
+        "右侧约三分之一为旅客存根，主联在左。",
+        "登机时间、登机口、座位用细红框强调，主联底部一维条码。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考照片已针对姓名、票号和可扫描区域局部模糊；保留品牌、版式、航线与字段位置。"
+    },
+    "layout": {
+      "header": "gradient",
+      "stub": "right",
+      "stubWidth": 0.29,
+      "color": "#bf1e28",
+      "highlights": [
+        "gate",
+        "boarding",
+        "seat"
+      ],
+      "notes": "页眉红到橙金过渡，并带弧形金色分界，白底黑字。；右侧约三分之一为旅客存根，主联在左。；登机时间、登机口、座位用细红框强调，主联底部一维条码。",
+      "kind": "grid",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "xiamen",
+    "code": "MF",
+    "nameZh": "厦门航空",
+    "nameEn": "XiamenAir",
+    "region": "domestic",
+    "primary": "#0875b2",
+    "secondary": "#125699",
+    "accent": "#c49b43",
+    "soft": "#eaf7fc",
+    "sample": "MF1501",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:Xiamen_Air_MF881_boarding_pass_20131102.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Xiamen_Air_MF881_boarding_pass_20131102.JPG",
+      "localImage": "assets/boarding-pass-references/domestic/mf.jpg",
+      "date": "2013-11-02",
+      "airport": "厦门 XMN",
+      "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "浅蓝色页眉，白鹭品牌在左存根和右主联均出现。",
+        "左存根为纵列字段，主联从姓名、航班/日期/目的地，到登机时间/登机口/座位展开。",
+        "登机时间、登机口、座位字段标签为金色，主联底部有宽一维条码。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考照片已针对姓名、票号和可扫描区域局部模糊；保留品牌、版式、航线与字段位置。"
+    },
+    "layout": {
+      "header": "band",
+      "stub": "left",
+      "stubWidth": 0.27,
+      "color": "#0875b2",
+      "highlights": [
+        "gate",
+        "boarding"
+      ],
+      "notes": "浅蓝色页眉，白鹭品牌在左存根和右主联均出现。；左存根为纵列字段，主联从姓名、航班/日期/目的地，到登机时间/登机口/座位展开。；登机时间、登机口、座位字段标签为金色，主联底部有宽一维条码。",
+      "kind": "grid",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "sichuan",
+    "code": "3U",
+    "nameZh": "四川航空",
+    "nameEn": "Sichuan Airlines",
+    "region": "domestic",
+    "primary": "#c62330",
+    "secondary": "#9c151e",
+    "accent": "#e7aa36",
+    "soft": "#fff0ee",
+    "sample": "3U1501",
+    "reference": {
+      "url": "https://flight-report.com/fr/report/49998/sichuan-airlines-3u8965-chengdu-ctu-shanghai-pvg/",
+      "imageUrl": "https://static.flight-report.com/media/photos/13171/1595152621DSUF/wechatimg155-25259.jpg",
+      "localImage": "assets/boarding-pass-references/domestic/3u.jpg",
+      "date": "2020-07-16",
+      "airport": "成都双流 CTU",
+      "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "浅灰色品牌页眉，左上四川航空标识，右上 ECONOMY CLASS；所选原照片整体颜色较淡。",
+        "主联中部整排细红框，分成登机口、登机时间、座位三个单元，登机口数值尤其醒目。",
+        "右侧窄存根重复航班、日期、座位、序号，底部红色 ETKT 胶囊形块；主联下部一维条码。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考照片已针对姓名、票号和可扫描区域局部模糊；保留品牌、版式、航线与字段位置。"
+    },
+    "layout": {
+      "header": "band",
+      "stub": "right",
+      "stubWidth": 0.19,
+      "color": "#d5d0ce",
+      "highlights": [
+        "gate",
+        "boarding"
+      ],
+      "notes": "浅灰色品牌页眉，左上四川航空标识，右上 ECONOMY CLASS；所选原照片整体颜色较淡。；主联中部整排细红框，分成登机口、登机时间、座位三个单元，登机口数值尤其醒目。；右侧窄存根重复航班、日期、座位、序号，底部红色 ETKT 胶囊形块；主联下部一维条码。",
+      "kind": "grid",
+      "versionLabel": "成都浅灰票纸 · 2020",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "shenzhen",
+    "code": "ZH",
+    "nameZh": "深圳航空",
+    "nameEn": "Shenzhen Airlines",
+    "region": "domestic",
+    "primary": "#c82b2d",
+    "secondary": "#be923d",
+    "accent": "#dfb65c",
+    "soft": "#fff3ed",
+    "sample": "ZH1501",
+    "reference": {
+      "url": "https://flight-report.com/en/report/43575/shenzhen-airlines-zh9096-hong-kong-hkg-wuxi-wux/",
+      "imageUrl": "https://static.flight-report.com/media/photos/4247/1564661048FSVV/img_0126.jpg",
+      "localImage": "assets/boarding-pass-references/domestic/zh.jpg",
+      "date": "2019-07-23",
+      "airport": "香港 HKG（HAS 地服热敏票）",
+      "note": "深航 ZH9096 香港至无锡航班的实物登机牌，由 Hong Kong Airport Services 签发；票面明确印有 SHENZHEN AIRLINES。",
+      "observations": [
+        "横向白色热敏票，左侧为宽主联，右侧约四分之一为旅客存根，中间以竖向撕票线分隔。",
+        "主联顶部依次为 ECONOMY CLASS、SHENZHEN AIRLINES 和 BOARDING PASS；旅客、航班与日期采用等宽打字机式排版。",
+        "右存根顶部为 HAS 地服标志，下面纵向排列旅客、出发到达城市、航班日期时间、舱位、登机口和大号座位；底部为星空联盟标记。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考公开航评中的完整实物照片，模板只复现票联方向与字段骨架，不复制原旅客凭证。",
+      "supplementalReferences": [
+        {
+          "url": "https://flight-report.com/en/report/43576/shenzhen-airlines-zh9095-wuxi-wux-hong-kong-hkg/",
+          "imageUrl": "https://static.flight-report.com/media/photos/4247/1564661228GMYG/img_0220.jpg",
+          "date": "2019-07-23",
+          "note": "返程由无锡机场签发的机场通用票纸，用于说明同一航司随机场改变版式。"
+        },
+        {
+          "url": "https://flight-report.com/fr/report/47426/shenzhen-airlines-zh9055-beijing-pek-osaka-kix/",
+          "imageUrl": "https://static.flight-report.com/media/photos/3556/1579559161YXIN/dsc01888_resultat-85101.jpg",
+          "date": "2019-12-15",
+          "note": "北京首都为深航联营航班签发的国航票纸，只作为地服代签对照。"
+        }
+      ]
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "right",
+      "stubWidth": 0.27,
+      "color": "#252829",
+      "highlights": [
+        "seat"
+      ],
+      "notes": "香港 HAS 地服签发的深航 ZH9096 白色热敏票；主联使用稀疏等宽排版，右存根纵向重复旅客、航段、航班、时间、舱位、登机口与座位。",
+      "kind": "thermal",
+      "brandText": "SHENZHEN AIRLINES",
+      "versionLabel": "香港 HAS 热敏票 · ZH9096",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "spring",
+    "code": "9C",
+    "nameZh": "春秋航空",
+    "nameEn": "Spring Airlines",
+    "region": "domestic",
+    "primary": "#09874b",
+    "secondary": "#006f38",
+    "accent": "#c4d833",
+    "soft": "#eef8ed",
+    "sample": "9C1501",
+    "reference": {
+      "url": "https://flight-report.com/fr/report/69582/spring-airlines-9c8876-macau-mfm-shanghai-pvg/",
+      "imageUrl": "https://static.flight-report.com/media/photos/4394/1725804337KPET/img_0338.jpg",
+      "localImage": "assets/boarding-pass-references/domestic/9c.jpg",
+      "date": "2024-08-05",
+      "airport": "澳门 MFM",
+      "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "深绿色通栏页眉，白色春秋航空中英文字标，右存根重复标志。",
+        "主联上半部两列航班/姓名及日期/目的地，下半部大框均分登机口、座位号、登机时间三个单元。",
+        "右存根约三分之一宽，底部二维条码；主联底部红色 Gate Closes 提示。样本 Spring Plus 圆贴是附加贴纸，非通用底版。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考照片已针对姓名、票号和可扫描区域局部模糊；保留品牌、版式、航线与字段位置。"
+    },
+    "layout": {
+      "header": "band",
+      "stub": "right",
+      "stubWidth": 0.32,
+      "color": "#09874b",
+      "highlights": [
+        "gate",
+        "boarding"
+      ],
+      "notes": "深绿色通栏页眉，白色春秋航空中英文字标，右存根重复标志。；主联上半部两列航班/姓名及日期/目的地，下半部大框均分登机口、座位号、登机时间三个单元。；右存根约三分之一宽，底部二维条码；主联底部红色 Gate Closes 提示。样本 Spring Plus 圆贴是附加贴纸，非通用底版。",
+      "kind": "grid",
+      "versionLabel": "澳门绿色票纸 · 2024",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "juneyao",
+    "code": "HO",
+    "nameZh": "吉祥航空",
+    "nameEn": "Juneyao Air",
+    "region": "domestic",
+    "primary": "#751c45",
+    "secondary": "#aa2d59",
+    "accent": "#caa863",
+    "soft": "#fff1f6",
+    "sample": "HO1501",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:Juneyao_Air_Boarding_Pass_Issued_at_Shanghai_Hongqiao_%282021%29.png",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Juneyao_Air_Boarding_Pass_Issued_at_Shanghai_Hongqiao_%282021%29.png",
+      "localImage": "assets/boarding-pass-references/domestic/ho.png",
+      "date": "2021-04-27",
+      "airport": "上海虹桥 SHA",
+      "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "酒红色页眉，金色吉祥标识，左右两联均显示航司名称。",
+        "右侧宽存根约三成宽；航班号在主联左侧细框，登机口在中间细框。",
+        "金色底栏承载中英文登机提示，主联字段排列紧凑并预留条码区。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考照片已针对姓名、票号和可扫描区域局部模糊；保留品牌、版式、航线与字段位置。"
+    },
+    "layout": {
+      "header": "band",
+      "stub": "right",
+      "stubWidth": 0.31,
+      "color": "#751c45",
+      "highlights": [
+        "gate"
+      ],
+      "notes": "酒红色页眉，金色吉祥标识，左右两联均显示航司名称。；右侧宽存根约三成宽；航班号在主联左侧细框，登机口在中间细框。；金色底栏承载中英文登机提示，主联字段排列紧凑并预留条码区。",
+      "kind": "grid",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "cathay",
+    "code": "CX",
+    "nameZh": "国泰航空",
+    "nameEn": "Cathay Pacific",
+    "region": "regional",
+    "primary": "#006c66",
+    "secondary": "#114a48",
+    "accent": "#a3b9b4",
+    "soft": "#edf5f3",
+    "sample": "CX1501",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:Narita_Airport_Thermal_Paper_Boarding_Pass.png",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Narita_Airport_Thermal_Paper_Boarding_Pass.png",
+      "localImage": "assets/boarding-pass-references/domestic/cx.png",
+      "date": "02-12（年份未注明）",
+      "airport": "东京成田 NRT",
+      "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "热敏白纸、黑灰色文字，左上大字 CATHAY PACIFIC 与翅膀标识，右上 ECONOMY。",
+        "左侧竖向二维条码；主联横向航班/登机时间/登机口，下方航线/日期/出发时间/航站楼。",
+        "右存根较窄，重复航班、时间、登机口、航线与日期；品牌绿色仅宜点缀。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考照片已针对姓名、票号和可扫描区域局部模糊；保留品牌、版式、航线与字段位置。",
+      "supplementalReferences": [
+        {
+          "url": "https://flights.cathaypacific.com/en_HK/travel-information/group-boarding.html",
+          "imageUrl": "https://www.cathaypacific.com/content/dam/focal-point/cx/travel-information/group-boarding/cathay-group-boarding-boarding-pass-graphic_v1.renditionimage.1700.850.jpg",
+          "note": "国泰官网 Group boarding 示例，交叉确认左侧机器读码、中央航班/登机时间/登机口/座位与右旅客联结构；属于官网示意图，不替代成田实物主样本。"
+        }
+      ]
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "right",
+      "stubWidth": 0.27,
+      "color": "#006c66",
+      "highlights": [
+        "boarding",
+        "gate"
+      ],
+      "notes": "热敏白纸、黑灰色文字，左上大字 CATHAY PACIFIC 与翅膀标识，右上 ECONOMY。；左侧竖向二维条码；主联横向航班/登机时间/登机口，下方航线/日期/出发时间/航站楼。；右存根较窄，重复航班、时间、登机口、航线与日期；品牌绿色仅宜点缀。",
+      "kind": "minimal",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "eva",
+    "code": "BR",
+    "nameZh": "长荣航空",
+    "nameEn": "EVA Air",
+    "region": "regional",
+    "primary": "#007c55",
+    "secondary": "#185c45",
+    "accent": "#ef8c24",
+    "soft": "#eff7f1",
+    "sample": "BR1501",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:EVA_AIR_Boarding_Pass_BR186_Economy_Class_20191109.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/EVA_AIR_Boarding_Pass_BR186_Economy_Class_20191109.jpg",
+      "localImage": "assets/boarding-pass-references/domestic/br.jpg",
+      "date": "2019-11-09",
+      "airport": "台北桃园 TPE",
+      "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "无彩色页眉的白底热敏纸；首行 ECONOMY CLASS，下行登机口/登机时间/座位三个大号值。",
+        "航线 TPE–OKA 在主联右半大字显示；底部横向二维条码，EVA AIR 标识在左下。",
+        "右侧存根约三成宽，顶部 ZONE，下面重复旅客和航班字段。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考照片已针对姓名、票号和可扫描区域局部模糊；保留品牌、版式、航线与字段位置。"
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "right",
+      "stubWidth": 0.3,
+      "color": "#007c55",
+      "highlights": [
+        "gate",
+        "boarding",
+        "seat"
+      ],
+      "notes": "无彩色页眉的白底热敏纸；首行 ECONOMY CLASS，下行登机口/登机时间/座位三个大号值。；航线 TPE–OKA 在主联右半大字显示；底部横向二维条码，EVA AIR 标识在左下。；右侧存根约三成宽，顶部 ZONE，下面重复旅客和航班字段。",
+      "kind": "route",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  },
+  {
+    "id": "china-airlines",
+    "code": "CI",
+    "nameZh": "中华航空",
+    "nameEn": "China Airlines",
+    "region": "regional",
+    "primary": "#203e85",
+    "secondary": "#a43a68",
+    "accent": "#d5b1c3",
+    "soft": "#f6f0f6",
+    "sample": "CI1501",
+    "reference": {
+      "url": "https://commons.wikimedia.org/wiki/File:China_Airlines_Tokyo-Taipei_Boarding_Pass_20131122.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/China_Airlines_Tokyo-Taipei_Boarding_Pass_20131122.jpg",
+      "localImage": "assets/boarding-pass-references/domestic/ci.jpg",
+      "date": "2013-11-22",
+      "airport": "东京成田 NRT",
+      "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
+      "observations": [
+        "白底浅粉纹理，左上梅花标识与 CHINA AIRLINES，中上 BOARDING PASS，右联重复品牌。",
+        "主联左侧竖向二维条码，中部姓名/航班/日期/出发到达。",
+        "登机口、登机时间、舱位落在淡粉横条内；右存根大号舱位 Y 与座位、登机顺序。"
+      ],
+      "accessed": "2026-10-01",
+      "processing": "参考照片已针对姓名、票号和可扫描区域局部模糊；保留品牌、版式、航线与字段位置。"
+    },
+    "layout": {
+      "header": "minimal",
+      "stub": "right",
+      "stubWidth": 0.27,
+      "color": "#203e85",
+      "highlights": [
+        "gate",
+        "boarding"
+      ],
+      "notes": "白底浅粉纹理，左上梅花标识与 CHINA AIRLINES，中上 BOARDING PASS，右联重复品牌。；主联左侧竖向二维条码，中部姓名/航班/日期/出发到达。；登机口、登机时间、舱位落在淡粉横条内；右存根大号舱位 Y 与座位、登机顺序。",
+      "kind": "minimal",
+      "canvas": {
+        "width": 1800,
+        "height": 800
+      }
+    }
+  }
+]
