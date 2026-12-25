@@ -16,7 +16,7 @@ function pixelDifference(a,b){
     check('页面初始化无异常',app.errors.length===0);
     check('24家航司、21款飞机数据完整',airlines.length===24&&planes.length===21);
     check('所有航司都有明确的实物来源',airlines.every(t=>t.reference&&(t.reference.url||t.reference.sourceType==='user-provided')&&fs.existsSync(path.join(root,t.reference.localImage))));
-    check('所有飞机本地照片存在',planes.every(p=>p.reference.type==='photo'&&fs.existsSync(path.join(root,p.reference.localImage))));
+    check('所有飞机图稿存在',planes.every(p=>p.art&&fs.existsSync(path.join(root,p.art.localImage))));
     await air.prepare(planes.map(p=>({aircraft:p.id,photoStyle:'photo'})));
     check('21张飞机照片实际解码成功',planes.every(p=>win.MemoAircraftPhotos.status(p.id)==='ready'));
     const openPlanes=planes.filter(p=>win.MemoAircraftPhotos.isOpen(p.id)),defaultPlane=win.MemoAircraftPhotos.defaultId;
@@ -77,7 +77,7 @@ function pixelDifference(a,b){
     check('完整交互无脚本异常',app.errors.length===0);
   }finally{app.close();}
   const bad=createApp();try{
-    const p=bad.win.MemoAircraftPhotos.catalog.find(p=>p.id==='c919'),original=bad.win.MemoAircraftPhotos.displayImage(p);p.art.localImage='assets/images/aircraft/photos/missing-test.jpg';
+    const p=bad.win.MemoAircraftPhotos.catalog.find(p=>p.id==='c919'),original=bad.win.MemoAircraftPhotos.displayImage(p);p.art.localImage='assets/images/aircraft/art/missing-test.jpg';
     await assert.rejects(()=>bad.win.MemoAircraftPhotos.prepare([{aircraft:'c919',photoStyle:'photo'}]),/飞机照片未能加载/);checks.push('照片缺失明确阻止无图导出');
     await bad.win.MemoAircraftPhotos.prepare([{aircraft:'c919',photoStyle:'none'}]);checks.push('纯净票面不依赖失败照片');
     p.art.localImage=original;await bad.win.MemoAircraftPhotos.prepare([{aircraft:'c919',photoStyle:'photo'}]);checks.push('加载失败后可重试恢复');

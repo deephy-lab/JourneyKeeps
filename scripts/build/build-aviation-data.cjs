@@ -7,7 +7,7 @@ const aircraft = read('aircraft-models.json');
 for (const [name, list] of [['airlines', airlines], ['aircraft', aircraft]]) {
   if (new Set(list.map(item => item.id)).size !== list.length) throw new Error('Duplicate IDs: ' + name);
   for (const item of list) {
-    if (item.reference && !fs.existsSync(path.join(root, item.reference.localImage))) throw new Error('Missing image: ' + item.id);
+    if (item.reference && item.reference.localImage && !fs.existsSync(path.join(root, item.reference.localImage))) throw new Error('Missing image: ' + item.id);
     if (item.art && !fs.existsSync(path.join(root, item.art.localImage))) throw new Error('Missing generated image: ' + item.id);
   }
 }

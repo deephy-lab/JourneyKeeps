@@ -8,9 +8,9 @@
   const defaultId = (catalog.find(item => OPEN_AIRCRAFT.includes(item.id)) || catalog[0]).id;
   const normalize = id => isOpen(id) ? String(id).toLowerCase() : defaultId;
   const get = id => catalog.find(item => item.id === normalize(id));
-  // The page shows the AI-generated artwork (`art`) when present; the real photograph under
-  // `reference` is kept locally for provenance and shape checking.
-  const displayImage = item => item.art?.localImage || item.reference.localImage;
+  // The page draws the AI-generated artwork (`art`); the external reference photographs are not
+  // distributed with the project, so `reference` only carries provenance text.
+  const displayImage = item => item.art?.localImage;
   function load(id, retry) {
     id = normalize(id);
     if (retry && cache.get(id)?.state === 'error') cache.delete(id);

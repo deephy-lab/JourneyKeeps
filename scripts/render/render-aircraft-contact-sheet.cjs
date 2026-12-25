@@ -19,8 +19,8 @@ context.fillRect(0, 0, canvas.width, canvas.height);
     const y = Math.floor(index / columns) * cardHeight;
     context.fillStyle = '#fff';
     context.fillRect(x + 10, y + 10, cardWidth - 20, cardHeight - 20);
-    // Show what the gallery displays: the AI-generated artwork when present, else the real photograph.
-    const image = await loadImage(path.join(root, model.art?.localImage || model.reference.localImage));
+    // Show what the gallery displays: the AI-generated artwork.
+    const image = await loadImage(path.join(root, model.art.localImage));
     const box = {x: x + 24, y: y + 24, width: cardWidth - 48, height: 246};
     const scale = Math.min(box.width / image.width, box.height / image.height);
     const width = image.width * scale;

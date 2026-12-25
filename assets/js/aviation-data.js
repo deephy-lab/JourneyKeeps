@@ -1188,7 +1188,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:B-605U@PEK_(20200802164328).jpg",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/B-605U%40PEK_%2820200802164328%29.jpg",
-        "localImage": "assets/images/aircraft/photos/c909.jpg",
         "date": "2026-10-01",
         "photoDate": "2 August 2020, 16:43:28",
         "type": "photo",
@@ -1200,9 +1199,7 @@ window.JourneyAviationData = {
           "短机身与 T 形尾翼",
           "两台发动机安装在后机身两侧",
           "后掠机翼配上翘翼梢"
-        ],
-        "width": 1500,
-        "height": 1000
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1227,7 +1224,7 @@ window.JourneyAviationData = {
           0.66875
         ],
         "prompt": "COMAC ARJ21 / C909 regional jet: short fuselage, T-tail, two engines mounted on the rear fuselage sides, swept wings with upturned wingtips. Livery white with red and blue accents. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1238,7 +1235,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:B-919A@PEK_(20221226151722).jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/B-919A%40PEK_%2820221226151722%29.jpg/960px-B-919A%40PEK_%2820221226151722%29.jpg",
-        "localImage": "assets/images/aircraft/photos/c919.jpg",
         "date": "2026-10-01",
         "photoDate": "26 December 2022, 15:17:22",
         "type": "photo",
@@ -1250,9 +1246,7 @@ window.JourneyAviationData = {
           "单通道窄体机身",
           "翼下两台大涵道比发动机",
           "上翘翼梢与四块主驾驶舱风挡"
-        ],
-        "width": 960,
-        "height": 640
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1277,7 +1271,7 @@ window.JourneyAviationData = {
           0.73125
         ],
         "prompt": "COMAC C919 narrow-body airliner: single-aisle fuselage, two large high-bypass underwing engines, upturned wingtips, four-panel cockpit windshield. Livery white with red and blue accents. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1288,7 +1282,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_(to_VT-ITI)_(28915135713).jpg",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg",
-        "localImage": "assets/images/aircraft/photos/a320neo.jpg",
         "date": "2026-10-01",
         "photoDate": "6 September 2016, 12:35",
         "type": "photo",
@@ -1300,9 +1293,7 @@ window.JourneyAviationData = {
           "较短的 A320 家族机身",
           "大型翼下发动机短舱",
           "高耸的 Sharklet 翼梢小翼"
-        ],
-        "width": 1500,
-        "height": 1000
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1327,7 +1318,7 @@ window.JourneyAviationData = {
           0.75625
         ],
         "prompt": "Airbus A320neo narrow-body airliner: relatively short fuselage, very large underwing engine nacelles, tall sharklet wingtips. Livery deep blue and white. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1338,7 +1329,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:HA-LVA@PEK_(20200403093313).jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/HA-LVA%40PEK_%2820200403093313%29.jpg/960px-HA-LVA%40PEK_%2820200403093313%29.jpg",
-        "localImage": "assets/images/aircraft/photos/a321neo.jpg",
         "date": "2026-10-01",
         "photoDate": "3 April 2020, 09:33:13",
         "type": "photo",
@@ -1350,9 +1340,7 @@ window.JourneyAviationData = {
           "明显长于 A320 的机身",
           "翼下双发动机",
           "Sharklet 翼梢与较长客舱窗列"
-        ],
-        "width": 960,
-        "height": 640
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1377,7 +1365,7 @@ window.JourneyAviationData = {
           0.70625
         ],
         "prompt": "Airbus A321neo narrow-body airliner: noticeably long fuselage, two underwing engines, sharklet wingtips, a long row of cabin windows. Livery vivid pink and light purple. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1388,7 +1376,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A330-300_N830NW_departing_Boston_July_2026_1.jpg",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Delta_Air_Lines_Airbus_A330-300_N830NW_departing_Boston_July_2026_1.jpg",
-        "localImage": "assets/images/aircraft/photos/a330-300.jpg",
         "date": "2026-10-01",
         "photoDate": "19 July 2026, 18:17:39",
         "type": "photo",
@@ -1400,9 +1387,7 @@ window.JourneyAviationData = {
           "宽体长机身",
           "两台翼下发动机",
           "传统向上翼梢小翼；区别于 A330neo 的新翼梢"
-        ],
-        "width": 1600,
-        "height": 901
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1427,7 +1412,7 @@ window.JourneyAviationData = {
           0.68125
         ],
         "prompt": "Airbus A330-300 wide-body airliner: long wide fuselage, two underwing engines, traditional upward-canted wingtip fences. Livery white with dark navy and red accents. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1438,7 +1423,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:EGLF_-_Airbus_A350-941_-_F-WZNW.jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/EGLF_-_Airbus_A350-941_-_F-WZNW.jpg/960px-EGLF_-_Airbus_A350-941_-_F-WZNW.jpg",
-        "localImage": "assets/images/aircraft/photos/a350-900.jpg",
         "date": "2026-10-01",
         "photoDate": "16 July 2014, 14:36:23",
         "type": "photo",
@@ -1450,9 +1434,7 @@ window.JourneyAviationData = {
           "驾驶舱风挡周围的黑色眼罩",
           "弯曲上扬翼梢",
           "宽体双发动机与较圆润机头"
-        ],
-        "width": 960,
-        "height": 640
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1477,7 +1459,7 @@ window.JourneyAviationData = {
           0.7663551401869159
         ],
         "prompt": "Airbus A350-900 wide-body airliner: distinctive black cockpit window mask surrounding the windshield, gracefully curved upward-swept wingtips, rounded nose, two underwing engines. Livery white with a deep maroon tail. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1488,7 +1470,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/A6-EDY_A380_Emirates_31_jan_2013_jfk_%288442269364%29_%28cropped%29.jpg",
-        "localImage": "assets/images/aircraft/photos/a380-800.jpg",
         "date": "2026-10-01",
         "photoDate": "31 January 2013, 18:27",
         "type": "photo",
@@ -1500,9 +1481,7 @@ window.JourneyAviationData = {
           "贯穿机身的双层窗列",
           "四台翼下发动机",
           "粗壮机身与大面积机翼"
-        ],
-        "width": 1500,
-        "height": 1000
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1527,7 +1506,7 @@ window.JourneyAviationData = {
           0.725
         ],
         "prompt": "Airbus A380-800 double-deck four-engine wide-body airliner: two full-length rows of windows along the entire fuselage, four underwing engines, massive broad wings, thick fuselage. Livery white with red and gold accents. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1538,7 +1517,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:Delta_Boeing_737-800_N371DA_departing_Boston_June_2025.jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Delta_Boeing_737-800_N371DA_departing_Boston_June_2025.jpg/960px-Delta_Boeing_737-800_N371DA_departing_Boston_June_2025.jpg",
-        "localImage": "assets/images/aircraft/photos/b737-800.jpg",
         "date": "2026-10-01",
         "photoDate": "20 June 2025, 17:36:22",
         "type": "photo",
@@ -1550,9 +1528,7 @@ window.JourneyAviationData = {
           "窄体单通道机身",
           "两台翼下发动机",
           "上翘翼梢小翼与 737 家族机头"
-        ],
-        "width": 960,
-        "height": 540
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1577,7 +1553,7 @@ window.JourneyAviationData = {
           0.7125
         ],
         "prompt": "Boeing 737-800 narrow-body airliner: classic 737 nose, two underwing engines, blended upturned winglets. Livery white with dark navy and red accents. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1588,7 +1564,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:Frankfurt_Airport_Lufthansa_Boeing_747-430_D-ABVY_(DSC09727).jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Frankfurt_Airport_Lufthansa_Boeing_747-430_D-ABVY_%28DSC09727%29.jpg/960px-Frankfurt_Airport_Lufthansa_Boeing_747-430_D-ABVY_%28DSC09727%29.jpg",
-        "localImage": "assets/images/aircraft/photos/b747-400.jpg",
         "date": "2026-10-01",
         "photoDate": "3 May 2023, 09:28:12",
         "type": "photo",
@@ -1600,9 +1575,7 @@ window.JourneyAviationData = {
           "前段上层客舱形成标志性驼峰",
           "四台翼下发动机",
           "翼端上翘小翼，区别于 747-8 的斜切翼梢"
-        ],
-        "width": 960,
-        "height": 540
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1627,7 +1600,7 @@ window.JourneyAviationData = {
           0.7284768211920529
         ],
         "prompt": "Boeing 747-400 four-engine wide-body airliner: iconic upper-deck hump at the front, four underwing engines, upward-canted winglets on the wingtips. Livery white with a dark navy tail. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1638,7 +1611,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:F-GSQV@PEK_(20191014145913).jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/F-GSQV%40PEK_%2820191014145913%29.jpg/960px-F-GSQV%40PEK_%2820191014145913%29.jpg",
-        "localImage": "assets/images/aircraft/photos/b777-300er.jpg",
         "date": "2026-10-01",
         "photoDate": "14 October 2019, 14:59:13",
         "type": "photo",
@@ -1650,9 +1622,7 @@ window.JourneyAviationData = {
           "修长的宽体机身",
           "两台大直径发动机",
           "每侧三轴六轮主起落架与后掠翼尖"
-        ],
-        "width": 960,
-        "height": 640
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1677,7 +1647,7 @@ window.JourneyAviationData = {
           0.7570093457943925
         ],
         "prompt": "Boeing 777-300ER wide-body airliner: very long wide fuselage, two extremely large-diameter engines, six-wheel main landing gear bogies, swept wingtips. Livery white with blue and red accents. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1688,7 +1658,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:Air_New_Zealand_Boeing_787-9_Dreamliner_landing_at_Perth_Airport.jpg",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Air_New_Zealand_Boeing_787-9_Dreamliner_landing_at_Perth_Airport.jpg",
-        "localImage": "assets/images/aircraft/photos/b787-9.jpg",
         "date": "2026-10-01",
         "photoDate": "16 September 2014",
         "type": "photo",
@@ -1700,9 +1669,7 @@ window.JourneyAviationData = {
           "流畅后掠并上弯的机翼",
           "两台翼下发动机",
           "787 家族圆滑机头与长机身"
-        ],
-        "width": 1024,
-        "height": 682
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1727,7 +1694,7 @@ window.JourneyAviationData = {
           0.7443609022556391
         ],
         "prompt": "Boeing 787-9 Dreamliner wide-body airliner: smooth long fuselage, raked wingtips sweeping upward, two underwing engines, smooth rounded nose. Livery white with a black tail. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1738,7 +1705,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:KLM_Cityhopper_-_Embraer_190LR_-_AN2571563.jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/KLM_Cityhopper_-_Embraer_190LR_-_AN2571563.jpg/960px-KLM_Cityhopper_-_Embraer_190LR_-_AN2571563.jpg",
-        "localImage": "assets/images/aircraft/photos/e190.jpg",
         "date": "2026-10-01",
         "photoDate": "31 December 2014",
         "type": "photo",
@@ -1750,9 +1716,7 @@ window.JourneyAviationData = {
           "细长小型机身",
           "翼下双发动机",
           "传统尾翼与上翘翼梢"
-        ],
-        "width": 960,
-        "height": 640
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1777,7 +1741,7 @@ window.JourneyAviationData = {
           0.7375
         ],
         "prompt": "Embraer E190 regional jet: slim short fuselage, two underwing engines, conventional tail, upturned wingtips. Livery light blue and white. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1788,7 +1752,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://www.airbus.com/en/newsroom/press-releases/2018-07-airbus-introduces-the-a220-100-and-a220-300",
         "imageUrl": "https://mediarenditions.airbus.com/qPjbsNj98brrK3-b-2DK7_22ZH78MVsWrSdND_makpM/resize?src=kpkp%3A%2F%2Fairbus%2F38%2F535%2F535423-4hj3fsdhv6.jpg&w=2560&h=1200&poiX=50&poiY=50&el=true&t=fill-down",
-        "localImage": "assets/images/aircraft/photos/a220-300.jpg",
         "date": "2026-10-02",
         "photoDate": "10 July 2018",
         "type": "photo",
@@ -1800,9 +1763,7 @@ window.JourneyAviationData = {
           "五块驾驶舱风挡与圆润机头",
           "翼下双发动机和上翘翼梢",
           "机身长于 A220-100，保持 A220 家族的小型窄体比例"
-        ],
-        "width": 1800,
-        "height": 844
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1827,7 +1788,7 @@ window.JourneyAviationData = {
           0.725
         ],
         "prompt": "Airbus A220-300 small narrow-body airliner: rounded nose with five cockpit windshield panels, two underwing engines, upturned wingtips, compact narrow-body proportions. Livery white and blue. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1838,7 +1799,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://www.airbus.com/en/newsroom/news/2020-10-easa-approves-increased-take-off-weight-variant-of-the-a330-900",
         "imageUrl": "https://mediarenditions.airbus.com/_DR2598pgdP2oANfw9XNVaPpbEcqHR3fJmNf6ANj4U8/resize?src=kpkp://airbus/38/529/529804-mmlb73r3a6.jpg&w=2560&h=1200&t=fill&f=webp",
-        "localImage": "assets/images/aircraft/photos/a330-900.jpg",
         "date": "2026-10-02",
         "photoDate": "8 October 2020",
         "type": "photo",
@@ -1850,9 +1810,7 @@ window.JourneyAviationData = {
           "A330neo 家族宽体双发机身",
           "新式复合材料翼梢与加长翼展",
           "驾驶舱风挡周围保留 A330 家族轮廓"
-        ],
-        "width": 1800,
-        "height": 844
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1877,7 +1835,7 @@ window.JourneyAviationData = {
           1
         ],
         "prompt": "Airbus A330-900neo wide-body twin-engine airliner: new composite swept wingtips with extended wingspan, A330 family cockpit profile, long wide fuselage, two underwing engines. Livery white and blue. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1888,7 +1846,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:20251024_Airbus_A340-642_of_Lufthansa_(D-AIHW)_on_final_approach_at_HKG.jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20251024_Airbus_A340-642_of_Lufthansa_%28D-AIHW%29_on_final_approach_at_HKG.jpg/1920px-20251024_Airbus_A340-642_of_Lufthansa_%28D-AIHW%29_on_final_approach_at_HKG.jpg",
-        "localImage": "assets/images/aircraft/photos/a340-600.jpg",
         "date": "2026-10-02",
         "photoDate": "24 October 2025, 18:35:56",
         "type": "photo",
@@ -1900,9 +1857,7 @@ window.JourneyAviationData = {
           "修长的宽体机身与四台翼下发动机",
           "机腹中央附加双轮主起落架",
           "传统上翘翼梢小翼"
-        ],
-        "width": 1800,
-        "height": 1199
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1927,7 +1882,7 @@ window.JourneyAviationData = {
           0.7102803738317757
         ],
         "prompt": "Airbus A340-600 four-engine wide-body airliner: extremely long slender wide-body fuselage, four underwing engines, a center main landing gear under the belly, traditional upward-canted winglets. Livery white with a dark navy tail. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1938,7 +1893,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://www.boeing.com/commercial/737max",
         "imageUrl": "https://www.boeing.com/content/theboeingcompany/us/en/commercial/737max/_jcr_content/root/container/section_copy/layout_container/layout_column/gallery/item_1764014556745.coreimg.jpeg/1781558240164/737max-gallery-2-737-8-in-flight.jpeg",
-        "localImage": "assets/images/aircraft/photos/b737-max8.jpg",
         "date": "2026-10-02",
         "photoDate": "accessed 2 October 2026",
         "type": "photo",
@@ -1950,9 +1904,7 @@ window.JourneyAviationData = {
           "737 家族窄体机身与扁平下缘发动机短舱",
           "发动机后缘锯齿形降噪设计",
           "分叉式 Advanced Technology 翼梢"
-        ],
-        "width": 1138,
-        "height": 640
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -1977,7 +1929,7 @@ window.JourneyAviationData = {
           0.75
         ],
         "prompt": "Boeing 737 MAX 8 narrow-body airliner: flat-bottomed engine nacelles with chevron serrated trailing edges, distinctive split \"Advanced Technology\" winglets, classic 737 nose. Livery white with blue and red accents. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -1988,7 +1940,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:Boeing_747-8i_D-ABYK_on_final_approach_to_Boston_2.jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Boeing_747-8i_D-ABYK_on_final_approach_to_Boston_2.jpg/1920px-Boeing_747-8i_D-ABYK_on_final_approach_to_Boston_2.jpg",
-        "localImage": "assets/images/aircraft/photos/b747-8i.jpg",
         "date": "2026-10-02",
         "photoDate": "27 May 2019, 14:58:45",
         "type": "photo",
@@ -2000,9 +1951,7 @@ window.JourneyAviationData = {
           "747 标志性前段双层客舱驼峰",
           "四台翼下发动机与更长机身",
           "斜切上扬翼梢，区别于 747-400 的独立翼梢小翼"
-        ],
-        "width": 1800,
-        "height": 1200
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -2027,7 +1976,7 @@ window.JourneyAviationData = {
           0.6875
         ],
         "prompt": "Boeing 747-8 Intercontinental four-engine wide-body airliner: iconic upper-deck hump stretched longer than earlier 747s, longer fuselage, four underwing engines, raked swept wingtips. Livery white with a dark navy tail. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -2038,7 +1987,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://www.boeing.com/commercial/777x",
         "imageUrl": "https://www.boeing.com/content/theboeingcompany/us/en/commercial/777x/_jcr_content/root/container/section_2061115427/layout_container/layout_column/gallery/item_1.coreimg.jpeg/1782747175631/777x-gallery-1.jpeg",
-        "localImage": "assets/images/aircraft/photos/b777-9.jpg",
         "date": "2026-10-02",
         "photoDate": "accessed 2 October 2026",
         "type": "photo",
@@ -2050,9 +1998,7 @@ window.JourneyAviationData = {
           "超长双发宽体机身",
           "大直径 GE9X 发动机",
           "细长复合材料机翼和可折叠翼尖"
-        ],
-        "width": 960,
-        "height": 540
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -2077,7 +2023,7 @@ window.JourneyAviationData = {
           0.7570093457943925
         ],
         "prompt": "Boeing 777-9 (777X) ultra-long twin-engine wide-body airliner: extremely long wide fuselage, huge GE9X engines with chevron serrated trailing edges, slender long composite wings with folding wingtips. Livery white with dark blue accents. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -2088,7 +2034,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_C-GKQK_Embraer_E195-E2_aircraft_at_Tampa_International_Airport.jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Porter_Airlines_C-GKQK_Embraer_E195-E2_aircraft_at_Tampa_International_Airport.jpg/1920px-Porter_Airlines_C-GKQK_Embraer_E195-E2_aircraft_at_Tampa_International_Airport.jpg",
-        "localImage": "assets/images/aircraft/photos/e195-e2.jpg",
         "date": "2026-10-02",
         "photoDate": "9 November 2023, 09:19:35",
         "type": "photo",
@@ -2100,9 +2045,7 @@ window.JourneyAviationData = {
           "E-Jet E2 家族修长机身与翼下双发动机",
           "发动机尺寸明显大于第一代 E190",
           "平滑后掠翼尖而非传统翼梢小翼"
-        ],
-        "width": 1800,
-        "height": 1200
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -2127,7 +2070,7 @@ window.JourneyAviationData = {
           0.7850467289719626
         ],
         "prompt": "Embraer E195-E2 regional jet: long slender fuselage, noticeably oversized underwing engines, smooth swept wingtips without winglets. Livery dark navy and white. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -2138,7 +2081,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://commons.wikimedia.org/wiki/File:D-ACNA_Lufthansa_CityLine_Bombardier_CRJ-900_FRA.jpg",
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/D-ACNA_Lufthansa_CityLine_Bombardier_CRJ-900_FRA.jpg/1920px-D-ACNA_Lufthansa_CityLine_Bombardier_CRJ-900_FRA.jpg",
-        "localImage": "assets/images/aircraft/photos/crj900.jpg",
         "date": "2026-10-02",
         "photoDate": "26 October 2018",
         "type": "photo",
@@ -2150,9 +2092,7 @@ window.JourneyAviationData = {
           "细长支线机身与 T 形尾翼",
           "两台发动机安装在后机身两侧",
           "较低机翼和上翘翼梢小翼"
-        ],
-        "width": 1800,
-        "height": 840
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -2177,7 +2117,7 @@ window.JourneyAviationData = {
           0.7102803738317757
         ],
         "prompt": "Bombardier CRJ900 regional jet: slender fuselage, T-tail, two engines mounted on the rear fuselage sides, low-mounted wings with upturned winglets. Livery white with dark navy and yellow accents. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     },
     {
@@ -2188,7 +2128,6 @@ window.JourneyAviationData = {
       "reference": {
         "url": "https://www.atr-aircraft.com/regional-mobility/regional-aircraft/atr-72-600/",
         "imageUrl": "https://www.atr-aircraft.com/wp-content/uploads/2020/06/ATR_small_7.jpg",
-        "localImage": "assets/images/aircraft/photos/atr72-600.jpg",
         "date": "2026-10-02",
         "photoDate": "accessed 2 October 2026",
         "type": "photo",
@@ -2200,9 +2139,7 @@ window.JourneyAviationData = {
           "高翼双发涡桨布局",
           "六叶螺旋桨与细长支线机身",
           "T 形尾翼和机身下方主起落架舱"
-        ],
-        "width": 1800,
-        "height": 1010
+        ]
       },
       "artDirection": {
         "aspect": "wide",
@@ -2227,7 +2164,7 @@ window.JourneyAviationData = {
           0.6901408450704225
         ],
         "prompt": "ATR 72-600 turboprop regional airliner: high-mounted straight wings, two turboprop engines with six-blade propellers, T-tail, slender fuselage, main landing gear pods under the fuselage. Livery white and blue. Photorealistic aviation photograph, side view, entire aircraft fully in frame and centered, flying against a vivid deep blue sky with a subtle gradient, bright natural sunlight, crisp detail, realistic proportions. Clean livery, no readable text, no brand logos, no watermark, no people.",
-        "note": "页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。"
+        "note": "页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。"
       }
     }
   ]

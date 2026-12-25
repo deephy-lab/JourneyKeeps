@@ -33,23 +33,23 @@ for (const model of models) {
 fs.writeFileSync(metadataPath, JSON.stringify(existingMetadata, null, 2) + '\n');
 
 const lines = [
-  '# 飞机照片模板与来源',
+  '# 飞机图稿与来源',
   '',
-  `最近更新：2026-10-02。已下载并逐图检查 ${models.length} 个代表性机型。素材来自 Airbus、Boeing、ATR 制造商官网，以及 Wikimedia Commons 中可追溯作者和许可的航空摄影作品；现有部分 Commons 条目还保留了 Airliners.net 原始摄影链接。`,
+  `最近更新：2026-12-25。收录 ${models.length} 个代表性机型，页面图稿为 AI 生成；外形核对依据来自 Airbus、Boeing、ATR 制造商官网，以及 Wikimedia Commons 中可追溯作者和许可的航空摄影作品，来源信息保留在下文。`,
   '',
-  '筛选优先级为：机型身份明确、分辨率足够票面输出、背景简洁、横向构图、机头和尾翼完整。制造商官网素材按私人本地项目用途保存并明确标注来源，不把官网发布误写为开放许可；Commons 素材保留作者与许可链接。',
+  '筛选参考图时优先选择机型身份明确、横向构图、机头和尾翼完整的素材。参考图本身不随仓库分发，这里只保留作者、许可与来源链接；制造商官网素材不视作开放许可，Commons 素材保留作者与许可链接。',
   '',
-  '照片中的涂装属于拍摄时的航空公司，不随登机牌航司选项自动变化。选择机型不表示该航司当前运营此型号。这里保存的是机型摄影素材，不是航司机队数据库。',
+  '参考图中的涂装属于拍摄时的航空公司；页面图稿的涂装为示意配色，不随登机牌航司选项自动变化。选择机型不表示该航司当前运营此型号。',
   '',
-  '本地文件统一等比缩放并转为 JPEG，最长边不超过 1800 像素。票面绘制按每张照片的保守裁切范围移除多余天空或地面，再等比完整显示飞机，不拉伸机身。',
+  '票面绘制按每张图稿标注的飞机位置裁切多余天空，再等比完整显示飞机，不拉伸机身。',
   '',
-  '自 2026-12-25 起，页面图鉴和票面底图改用 AI 生成的机型图稿（`art.localImage`，位于 `assets/images/aircraft/art/`），涂装为示意配色，不对应任何航司。下文的实拍照片仍保存在本地，仅作来源与外形核对，`reference` 字段继续记录作者、许可与来源链接。',
+  '页面图鉴和票面底图使用 AI 生成的机型图稿（`art.localImage`，位于 `assets/images/aircraft/art/`），涂装为示意配色，不对应任何航司。实拍参考图不随仓库分发；`reference` 字段只记录参考图的作者、许可与来源链接，以及用于外形核对的观察特征。',
   '',
   '## 模板目录',
   '',
-  '| ID | 机型 | 制造商 | 类型 | 页面图稿（AI 生成） | 实拍照片（本地保留） |',
-  '| --- | --- | --- | --- | --- | --- |',
-  ...models.map(model => `| \`${model.id}\` | ${model.name} | ${model.maker} | ${model.category} | ${model.art ? `[查看](../${model.art.localImage})` : '—'} | [查看](../${model.reference.localImage}) |`),
+  '| ID | 机型 | 制造商 | 类型 | 页面图稿（AI 生成） |',
+  '| --- | --- | --- | --- | --- |',
+  ...models.map(model => `| \`${model.id}\` | ${model.name} | ${model.maker} | ${model.category} | ${model.art ? `[查看](../${model.art.localImage})` : '—'} |`),
   '',
   '## 图片溯源与辨识特征',
   ''
@@ -62,10 +62,9 @@ for (const model of models) {
     '',
     reference.note,
     '',
-    `- 来源：[${sourceLabel(reference)}](${reference.url}) · [本次下载图片](${reference.imageUrl})`,
+    `- 参考图来源：[${sourceLabel(reference)}](${reference.url}) · [原图链接](${reference.imageUrl})`,
     `- 作者或发布方：${reference.author}；拍摄或发布日期：${reference.photoDate}。`,
     `- 使用条件：${reference.licenseUrl ? `[${reference.license}](${reference.licenseUrl})` : reference.license}。`,
-    `- 本地文件：\`${reference.localImage}\`，${reference.width} × ${reference.height}。`,
     `- 观察特征：${reference.observations.join('；')}。`,
     ...(model.art ? [`- 页面图稿：\`${model.art.localImage}\`，${model.art.width} × ${model.art.height}，${model.art.generator} 生成于 ${model.art.generatedAt}；飞机位于画面高度 ${Math.round(model.art.subject?.[0] * 100)}%–${Math.round(model.art.subject?.[1] * 100)}% 处，提示词见数据文件的 \`art.prompt\`。`] : []),
     ''
@@ -75,15 +74,14 @@ for (const model of models) {
 lines.push(
   '## 使用与更新',
   '',
-  '数据入口为 `assets/data/aircraft-models.json`。`npm run fetch:aircraft` 可重新下载本轮新增的制造商和 Commons 素材并统一编码；`npm run build:aircraft-docs` 会重建本文档并补全来源元数据；`npm run render:aircraft` 生成总览图。',
+  '数据入口为 `assets/data/aircraft-models.json`。`npm run build:aircraft-docs` 会重建本文档；`npm run render:aircraft` 生成页面图稿总览。',
   '',
-  'Airbus 与 Boeing 产品页除提供机型规格外，还提供可直接核验的媒体图片；Embraer E195-E2 官网用于核对当前产品命名，但最终采用背景更干净的 Commons 侧视实拍。CRJ900 现已停产，因此采用可追溯的航空摄影作品。JetPhotos、Airliners.net 等平台适合检索涂装和机型候选，但本轮优先保存能够稳定追溯页面、作者和下载地址的素材。',
+  'Airbus 与 Boeing 产品页提供机型规格与媒体图片；Embraer E195-E2 官网用于核对产品命名，外形核对采用 Commons 侧视实拍；CRJ900 现已停产，采用可追溯的航空摄影作品。',
   '',
   '照片源页存在历史日期、原型机涂装和历史航司涂装，不能据此推断当前航司机队。Boeing 777-9 属 777X 系列，图片为制造商测试机；不表示已由票面所选航司执飞。',
   '',
   `![${models.length} 款机型页面图稿总览（AI 生成）](../assets/images/aircraft/contact-sheet.jpg)`,
   '',
-  `![${models.length} 款机型实拍照片总览（本地保留的来源参考）](../assets/images/aircraft/contact-sheet-photos.jpg)`,
   ''
 );
 fs.writeFileSync(docsPath, lines.join('\n'));

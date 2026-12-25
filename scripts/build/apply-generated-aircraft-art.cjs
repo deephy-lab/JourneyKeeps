@@ -86,7 +86,7 @@ const PROMPTS = {
       // around this band to fit each ticket slot without ever cutting the aircraft.
       subject,
       prompt: `${prompt} ${STYLE}`,
-      note: '页面图鉴与票面底图使用本 AI 生成图；reference 中的实拍照片仍保留在本地，仅作来源与外形核对。涂装为示意配色，不代表任何航司。'
+      note: '页面图鉴与票面底图使用本 AI 生成图；涂装为示意配色，不代表任何航司。'
     };
     console.log(`${model.id.padEnd(10)} ${image.width}x${image.height}  aircraft band ${subject ? subject.map(v => v.toFixed(2)).join('–') : 'not detected'}`);
   }

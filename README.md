@@ -6,7 +6,7 @@ JourneyKeeps combines “journey” and “keepsakes”: a local-first studio fo
 
 “旅途拾光”寓意把旅途中的片段拾起，留成一张张值得珍藏的纪念票。项目原名为“旅笺 RailMemo”，已有收藏和 JSON 备份格式继续兼容。
 
-一个旅行纪念工作台，把旅途信息制作成可收藏、下载或打印的火车票与登机牌，可直接在 GitHub Pages 在线使用，也可在本机运行。页面入口为 `index.html`，原有 `train-ticket-generator.html` 地址会自动跳转到新入口。
+一个旅行纪念工作台，把旅途信息制作成可收藏、下载或打印的火车票与登机牌，可直接在 GitHub Pages 在线使用，也可在本机运行。页面入口为 `index.html`。
 
 生成内容用于个人纪念与创作，不作为实际乘车、登机或报销凭证。
 
@@ -60,7 +60,7 @@ node server.mjs
 
 “飞机照片图鉴”提供 21 款机型图稿，新增 A220-300、A330-900、A340-600、737 MAX 8、747-8、777-9、E195-E2、CRJ900 和 ATR 72-600。图鉴支持制造商和机型特征搜索。图稿与票样都已保存到项目中，预览、导出无需访问图片来源网站。
 
-页面中的飞机图稿和火车票底图已替换为非实拍素材：21 款飞机图为 AI 生成图（`assets/images/aircraft/art/`，由生图工具按机型特征生成，再重编码为 JPEG），火车票底图统一使用 `assets/images/rail/trains/` 提供的 9 张列车图片，23 种车型按列车家族映射到这 9 张图。原来的 21 张飞机实拍照片仍保存在 `assets/images/aircraft/photos/*.jpg`，作为来源参考与备用图，`assets/data/aircraft-models.json` 的 `reference` 字段继续记录其作者、许可与来源链接；`art` 字段记录生成图的来源、提示词和飞机在画面中的位置，票面会围绕该位置裁切天空，使底图适配横票、竖票而不裁到飞机。早期的 23 张列车实拍参考照片不随仓库分发，页面也不再加载。
+页面中的飞机图稿和火车票底图均为非实拍素材：21 款飞机图为 AI 生成图（`assets/images/aircraft/art/`，由生图工具按机型特征生成，再重编码为 JPEG），火车票底图统一使用 `assets/images/rail/trains/` 提供的 9 张列车图片，23 种车型按列车家族映射到这 9 张图。用于核对外形的飞机与列车实拍参考照片不随仓库分发，页面也不再加载；`assets/data/aircraft-models.json` 的 `reference` 字段只保留参考图的作者、许可与来源链接，`art` 字段记录生成图的提示词和飞机在画面中的位置，票面会围绕该位置裁切天空，使底图适配横票、竖票而不裁到飞机。
 
 - 点击机型，将飞机照片作为主联的大幅淡化底图，不再放入独立小图片框。可切换“柔和底图”“较清晰底图”“纯净票面”；前两种模式都会保留白色洗层，确保航程字段可读。
 - 飞机图稿的涂装为示意配色，不对应任何航司；选择航司不会自动更换涂装，也不代表该航班实际使用此机型。C909 图稿按 ARJ21-700 外形绘制。
@@ -104,7 +104,6 @@ node server.mjs
 
 ```text
 index.html                        页面入口
-train-ticket-generator.html       旧入口地址，自动跳转到 index.html
 server.mjs                        本地静态服务
 package.json                      启动与开发命令
 assets/
@@ -127,8 +126,7 @@ assets/
       trains/                     火车票底图：9 张列车图片，按车型家族映射
     aircraft/
       art/                        页面使用的 21 款 AI 生成飞机图稿
-      photos/                     21 款飞机实拍照片（来源参考与备用图）
-      source-metadata.json        实拍照片的作者、许可与来源
+      source-metadata.json        参考图的作者、许可与来源（仅文字记录）
     boarding-passes/              24 家航司票样参考（domestic/、international/）
 docs/                             票样与照片来源说明
   verification/                   已提交的验证记录与总览图
@@ -136,7 +134,7 @@ scripts/
   build/                          数据构建：生成 aviation-data.js、机型文档、图稿编码
   check/                          语法检查与票样来源审计
   render/                         渲染票面预览、联系表与并排对照图
-  research/                       下载飞机照片与登机牌来源候选
+  research/                       下载登机牌来源候选
   test/                           JSDOM + Canvas 测试
 ```
 
