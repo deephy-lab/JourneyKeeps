@@ -4,7 +4,7 @@ const crypto = require('node:crypto');
 const {execFileSync} = require('node:child_process');
 const {loadImage} = require('@napi-rs/canvas');
 
-const root = path.resolve(__dirname, '..');
+const root = path.resolve(__dirname, '..', '..');
 const userAgent = 'JourneyKeeps boarding-pass source audit/1.0';
 const outputRoot = path.join(root, 'research', 'boarding-pass-sources');
 const live = process.argv.includes('--live');

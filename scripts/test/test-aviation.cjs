@@ -77,7 +77,7 @@ function pixelDifference(a,b){
     check('完整交互无脚本异常',app.errors.length===0);
   }finally{app.close();}
   const bad=createApp();try{
-    const p=bad.win.MemoAircraftPhotos.catalog.find(p=>p.id==='c919'),original=bad.win.MemoAircraftPhotos.displayImage(p);p.art.localImage='assets/aircraft-references/missing-test.jpg';
+    const p=bad.win.MemoAircraftPhotos.catalog.find(p=>p.id==='c919'),original=bad.win.MemoAircraftPhotos.displayImage(p);p.art.localImage='assets/images/aircraft/photos/missing-test.jpg';
     await assert.rejects(()=>bad.win.MemoAircraftPhotos.prepare([{aircraft:'c919',photoStyle:'photo'}]),/飞机照片未能加载/);checks.push('照片缺失明确阻止无图导出');
     await bad.win.MemoAircraftPhotos.prepare([{aircraft:'c919',photoStyle:'none'}]);checks.push('纯净票面不依赖失败照片');
     p.art.localImage=original;await bad.win.MemoAircraftPhotos.prepare([{aircraft:'c919',photoStyle:'photo'}]);checks.push('加载失败后可重试恢复');

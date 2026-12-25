@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {createCanvas, loadImage} = require('@napi-rs/canvas');
 
-const root = path.resolve(__dirname, '..');
+const root = path.resolve(__dirname, '..', '..');
 const output = path.join(root, 'checks', '2026-10-01');
 
 async function render(input, fileName) {

@@ -60,7 +60,7 @@ node server.mjs
 
 “飞机照片图鉴”提供 21 款机型图稿，新增 A220-300、A330-900、A340-600、737 MAX 8、747-8、777-9、E195-E2、CRJ900 和 ATR 72-600。图鉴支持制造商和机型特征搜索。图稿与票样都已保存到项目中，预览、导出无需访问图片来源网站。
 
-页面中的飞机图稿和火车票底图已替换为非实拍素材：21 款飞机图为 AI 生成图（`assets/aircraft-references/generated/`，由生图工具按机型特征生成，再重编码为 JPEG），火车票底图统一使用 `images/train/` 提供的 9 张列车图片，23 种车型按列车家族映射到这 9 张图。原来的 21 张飞机实拍照片仍保存在 `assets/aircraft-references/*.jpg`，作为来源参考与备用图，`assets/data/aircraft-models.json` 的 `reference` 字段继续记录其作者、许可与来源链接；`art` 字段记录生成图的来源、提示词和飞机在画面中的位置，票面会围绕该位置裁切天空，使底图适配横票、竖票而不裁到飞机。早期的 23 张列车实拍参考照片不随仓库分发，页面也不再加载。
+页面中的飞机图稿和火车票底图已替换为非实拍素材：21 款飞机图为 AI 生成图（`assets/images/aircraft/art/`，由生图工具按机型特征生成，再重编码为 JPEG），火车票底图统一使用 `assets/images/rail/trains/` 提供的 9 张列车图片，23 种车型按列车家族映射到这 9 张图。原来的 21 张飞机实拍照片仍保存在 `assets/images/aircraft/photos/*.jpg`，作为来源参考与备用图，`assets/data/aircraft-models.json` 的 `reference` 字段继续记录其作者、许可与来源链接；`art` 字段记录生成图的来源、提示词和飞机在画面中的位置，票面会围绕该位置裁切天空，使底图适配横票、竖票而不裁到飞机。早期的 23 张列车实拍参考照片不随仓库分发，页面也不再加载。
 
 - 点击机型，将飞机照片作为主联的大幅淡化底图，不再放入独立小图片框。可切换“柔和底图”“较清晰底图”“纯净票面”；前两种模式都会保留白色洗层，确保航程字段可读。
 - 飞机图稿的涂装为示意配色，不对应任何航司；选择航司不会自动更换涂装，也不代表该航班实际使用此机型。C909 图稿按 ARJ21-700 外形绘制。
@@ -108,33 +108,41 @@ train-ticket-generator.html       旧入口地址，自动跳转到 index.html
 server.mjs                        本地静态服务
 package.json                      启动与开发命令
 assets/
-  studio.css                      工作台样式
-  journey-landscape.svg           原创旅行场景插画
-  aircraft-references/             21 款飞机实拍照片（来源参考与备用图）
-    generated/                     页面使用的 21 款 AI 生成飞机图稿
-  boarding-pass-references/        24 家航司票样参考
-  data/                           航司和飞机来源目录
-  js/
+  css/studio.css                  工作台样式
+  js/                             页面脚本
     studio-layout.js              工作台布局
     studio.js                     工作台交互与收藏管理
     rail-engine.js                火车票生成逻辑
     air-engine.js                 登机牌生成逻辑
-    aviation-data.js               从数据目录生成的浏览器资源
-    aircraft-photos.js             飞机照片加载、缓存与绘制
+    aviation-data.js               由 assets/data 生成的浏览器资源
+    aircraft-photos.js             飞机图片加载、缓存与绘制
     boarding-renderer.js          票面绘制入口
     boarding-domestic-renderer.js  国内及地区航司独立票面
     boarding-international-renderer.js 国际航司独立票面
     aviation-library.js            航司与飞机图鉴交互
-images/train/                    火车票底图：9 张列车图片，按车型家族映射
-CR400BF-Z/                       火车票底纹与二维码图样
+  data/                           航司与机型来源目录（JSON，build:data 的输入）
+  images/
+    journey-landscape.svg         原创旅行场景插画
+    rail/                         火车票底纹、二维码图样
+      trains/                     火车票底图：9 张列车图片，按车型家族映射
+    aircraft/
+      art/                        页面使用的 21 款 AI 生成飞机图稿
+      photos/                     21 款飞机实拍照片（来源参考与备用图）
+      source-metadata.json        实拍照片的作者、许可与来源
+    boarding-passes/              24 家航司票样参考（domestic/、international/）
 docs/                             票样与照片来源说明
-scripts/                          数据构建、检查与预览生成
-checks/                           验证记录与总览图
+  verification/                   已提交的验证记录与总览图
+scripts/
+  build/                          数据构建：生成 aviation-data.js、机型文档、图稿编码
+  check/                          语法检查与票样来源审计
+  render/                         渲染票面预览、联系表与并排对照图
+  research/                       下载飞机照片与登机牌来源候选
+  test/                           JSDOM + Canvas 测试
 ```
 
-以下内容只保留在本机，不纳入仓库：`node_modules/`（开发依赖）、`research/boarding-pass-sources/`（`research:boarding` 下载的搜索候选）、`checks/` 中逐张渲染的票面与截图、`checks/exports/`（导出样例）以及 `deliverables/`（历史交付包）。
+以下内容只保留在本机，不纳入仓库：`node_modules/`（开发依赖）、`research/`（`research:boarding` 下载的搜索候选）、`checks/`（`render:*` 脚本输出的逐张票面、截图与联系表）以及 `tmp-gen/`（图稿原始 PNG）。
 
-修改样式可从 `assets/studio.css` 开始；修改页面布局、交互或票面逻辑时，分别查看对应脚本。
+修改样式可从 `assets/css/studio.css` 开始；修改页面布局、交互或票面逻辑时，分别查看对应脚本。
 
 ## 部署
 
@@ -158,11 +166,11 @@ npm run research:boarding
 npm run audit:boarding
 ```
 
-飞机图稿的生成流程：用生图工具把 PNG 原图写入 `tmp-gen/aircraft/`，执行 `node scripts/encode-generated-images.cjs` 重编码为 JPEG，再执行 `node scripts/apply-generated-aircraft-art.cjs` 把图片尺寸、飞机位置和提示词写入 `aircraft-models.json` 的 `art` 字段，最后 `npm run build:data`。`tmp-gen/` 为中间目录，编码后可删除。
+飞机图稿的生成流程：用生图工具把 PNG 原图写入 `tmp-gen/aircraft/`，执行 `node scripts/build/encode-generated-images.cjs` 重编码为 JPEG，再执行 `node scripts/build/apply-generated-aircraft-art.cjs` 把图片尺寸、飞机位置和提示词写入 `aircraft-models.json` 的 `art` 字段，最后 `npm run build:data`。`tmp-gen/` 为中间目录，编码后可删除。
 
-修改 `assets/data/*.json` 后执行 `build:data`，更新浏览器实际读取的目录。`research:boarding` 下载搜索候选并保留来源页，不会自动把候选升级为主样本；`audit:boarding` 检查 24 份已选来源与本地图片；`render:comparisons` 生成真实参考图和当前模板的并排验收图。`npm test` 使用 JSDOM 与原生 Canvas 检查图像加载、票面生成、筛选、收藏、旧备份兼容和导出；不等同于系统打印验收。渲染预览输出到 `checks/2026-10-01/`。
+修改 `assets/data/*.json` 后执行 `build:data`，更新浏览器实际读取的目录。`research:boarding` 下载搜索候选并保留来源页，不会自动把候选升级为主样本；`audit:boarding` 检查 24 份已选来源与本地图片；`render:comparisons` 生成真实参考图和当前模板的并排验收图。`npm test` 使用 JSDOM 与原生 Canvas 检查图像加载、票面生成、筛选、收藏、旧备份兼容和导出；不等同于系统打印验收。渲染脚本的预览输出到本地 `checks/` 目录（不纳入仓库），已提交的验证记录保存在 `docs/verification/`。
 
-本次航空更新的检查记录见 [2026-10-01 验证说明](checks/2026-10-01/verification.md)，[24 家模板总览](checks/2026-10-01/boarding-templates.png) 与 [真实票样并排对照](checks/2026-10-01/boarding-reference-vs-template.jpg) 可用于快速复核。以下为原 v2.0 的历史验收记录。
+本次航空更新的检查记录见 [2026-10-01 验证说明](docs/verification/2026-10-01/verification.md)，[24 家模板总览](docs/verification/2026-10-01/boarding-templates.png) 与 [真实票样并排对照](docs/verification/2026-10-01/boarding-reference-vs-template.jpg) 可用于快速复核。以下为原 v2.0 的历史验收记录。
 
 ## 本次改版验证（2026-09-25）
 

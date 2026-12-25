@@ -14,17 +14,9 @@ Desktop.ini
 *.p12
 *.pfx
 
-# Local research intermediates and generated previews; the summary records under checks/ remain in the project
-checks/domestic-research/
-checks/international-research/
-checks/exports/
-checks/2026-10-01/boarding-*.png
-!checks/2026-10-01/boarding-templates.png
-checks/2026-10-01/domestic-*.png
+# Local output of the render/research scripts (committed verification records live in docs/verification/)
+checks/
 research/
-
-# Generated masters, scratch browser profiles and earlier delivery bundles
 tmp-*/
 tmp-gen/
-deliverables/
-assets/aircraft-references/contact-sheet*.jpg
+assets/images/aircraft/contact-sheet*.jpg

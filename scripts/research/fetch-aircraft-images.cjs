@@ -2,8 +2,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {createCanvas, loadImage} = require('@napi-rs/canvas');
 
-const root = path.resolve(__dirname, '..');
-const outputDir = path.join(root, 'assets', 'aircraft-references');
+const root = path.resolve(__dirname, '..', '..');
+const outputDir = path.join(root, 'assets', 'images', 'aircraft', 'photos');
 
 const sources = [
   {

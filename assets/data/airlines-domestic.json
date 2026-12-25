@@ -12,9 +12,9 @@
     "sample": "CA1501",
     "reference": {
       "sourceType": "user-provided",
-      "url": "assets/boarding-pass-references/domestic/ca-user-provided.png",
-      "imageUrl": "assets/boarding-pass-references/domestic/ca-user-provided.png",
-      "localImage": "assets/boarding-pass-references/domestic/ca-user-provided.png",
+      "url": "assets/images/boarding-passes/domestic/ca-user-provided.png",
+      "imageUrl": "assets/images/boarding-passes/domestic/ca-user-provided.png",
+      "localImage": "assets/images/boarding-passes/domestic/ca-user-provided.png",
       "date": "拍摄日期未注明",
       "airport": "票面显示北京 PEK",
       "note": "本轮用户提供的国航实物登机牌照片，右下角带 ICAUTO.COM.CN 水印；拍摄日期与签发机场未明。同航司仍可能因机场、地服、票纸和年份出现其他版式。",
@@ -28,7 +28,7 @@
       "supplementalReferences": [
         {
           "url": "https://commons.wikimedia.org/wiki/File:Air_China_boarding_pass_Taipei-Chongqing_face_20170711.jpg",
-          "localImage": "assets/boarding-pass-references/domestic/ca.jpg",
+          "localImage": "assets/images/boarding-passes/domestic/ca.jpg",
           "date": "2017-07-11",
           "note": "台北桃园签发的竖式国航旅客联，仅作为同航司多版式补充样本。"
         }
@@ -68,7 +68,7 @@
     "reference": {
       "url": "https://flight-report.com/fr/report/74928/china-southern-cz8099-guangzhou-can-bangkok-bkk/",
       "imageUrl": "https://static.flight-report.com/media/photos/6249/1760277011ACQP/20250720_0840031.jpg",
-      "localImage": "assets/boarding-pass-references/domestic/cz.jpg",
+      "localImage": "assets/images/boarding-passes/domestic/cz.jpg",
       "date": "2025-07-20",
       "airport": "广州白云 CAN",
       "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
@@ -112,7 +112,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:China_Eastern_-_Boarding_pass_MU219_-_2024-06-02.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/China_Eastern_-_Boarding_pass_MU219_-_2024-06-02.jpg",
-      "localImage": "assets/boarding-pass-references/domestic/mu.jpg",
+      "localImage": "assets/images/boarding-passes/domestic/mu.jpg",
       "date": "2024-06-02",
       "airport": "上海浦东 PVG",
       "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
@@ -156,7 +156,7 @@
     "reference": {
       "url": "https://onemileatatime.com/review-hainan-airlines-lax/",
       "imageUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2016/02/Hainan-Airlines-LAX-Lounge-10.jpg",
-      "localImage": "assets/boarding-pass-references/domestic/hu.jpg",
+      "localImage": "assets/images/boarding-passes/domestic/hu.jpg",
       "date": "2016-02（报道）",
       "airport": "洛杉矶 LAX",
       "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
@@ -200,7 +200,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Xiamen_Air_MF881_boarding_pass_20131102.JPG",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Xiamen_Air_MF881_boarding_pass_20131102.JPG",
-      "localImage": "assets/boarding-pass-references/domestic/mf.jpg",
+      "localImage": "assets/images/boarding-passes/domestic/mf.jpg",
       "date": "2013-11-02",
       "airport": "厦门 XMN",
       "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
@@ -243,7 +243,7 @@
     "reference": {
       "url": "https://flight-report.com/fr/report/49998/sichuan-airlines-3u8965-chengdu-ctu-shanghai-pvg/",
       "imageUrl": "https://static.flight-report.com/media/photos/13171/1595152621DSUF/wechatimg155-25259.jpg",
-      "localImage": "assets/boarding-pass-references/domestic/3u.jpg",
+      "localImage": "assets/images/boarding-passes/domestic/3u.jpg",
       "date": "2020-07-16",
       "airport": "成都双流 CTU",
       "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
@@ -287,7 +287,7 @@
     "reference": {
       "url": "https://flight-report.com/en/report/43575/shenzhen-airlines-zh9096-hong-kong-hkg-wuxi-wux/",
       "imageUrl": "https://static.flight-report.com/media/photos/4247/1564661048FSVV/img_0126.jpg",
-      "localImage": "assets/boarding-pass-references/domestic/zh.jpg",
+      "localImage": "assets/images/boarding-passes/domestic/zh.jpg",
       "date": "2019-07-23",
       "airport": "香港 HKG（HAS 地服热敏票）",
       "note": "深航 ZH9096 香港至无锡航班的实物登机牌，由 Hong Kong Airport Services 签发；票面明确印有 SHENZHEN AIRLINES。",
@@ -345,7 +345,7 @@
     "reference": {
       "url": "https://flight-report.com/fr/report/69582/spring-airlines-9c8876-macau-mfm-shanghai-pvg/",
       "imageUrl": "https://static.flight-report.com/media/photos/4394/1725804337KPET/img_0338.jpg",
-      "localImage": "assets/boarding-pass-references/domestic/9c.jpg",
+      "localImage": "assets/images/boarding-passes/domestic/9c.jpg",
       "date": "2024-08-05",
       "airport": "澳门 MFM",
       "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
@@ -389,7 +389,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Juneyao_Air_Boarding_Pass_Issued_at_Shanghai_Hongqiao_%282021%29.png",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Juneyao_Air_Boarding_Pass_Issued_at_Shanghai_Hongqiao_%282021%29.png",
-      "localImage": "assets/boarding-pass-references/domestic/ho.png",
+      "localImage": "assets/images/boarding-passes/domestic/ho.png",
       "date": "2021-04-27",
       "airport": "上海虹桥 SHA",
       "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
@@ -431,7 +431,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Narita_Airport_Thermal_Paper_Boarding_Pass.png",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Narita_Airport_Thermal_Paper_Boarding_Pass.png",
-      "localImage": "assets/boarding-pass-references/domestic/cx.png",
+      "localImage": "assets/images/boarding-passes/domestic/cx.png",
       "date": "02-12（年份未注明）",
       "airport": "东京成田 NRT",
       "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
@@ -481,7 +481,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:EVA_AIR_Boarding_Pass_BR186_Economy_Class_20191109.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/EVA_AIR_Boarding_Pass_BR186_Economy_Class_20191109.jpg",
-      "localImage": "assets/boarding-pass-references/domestic/br.jpg",
+      "localImage": "assets/images/boarding-passes/domestic/br.jpg",
       "date": "2019-11-09",
       "airport": "台北桃园 TPE",
       "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",
@@ -525,7 +525,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:China_Airlines_Tokyo-Taipei_Boarding_Pass_20131122.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/China_Airlines_Tokyo-Taipei_Boarding_Pass_20131122.jpg",
-      "localImage": "assets/boarding-pass-references/domestic/ci.jpg",
+      "localImage": "assets/images/boarding-passes/domestic/ci.jpg",
       "date": "2013-11-22",
       "airport": "东京成田 NRT",
       "note": "已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。",

@@ -1,17 +1,17 @@
 // Re-encode AI-generated aircraft PNG masters (tmp-gen/aircraft) into the JPEG files the page loads.
-// Usage: node scripts/encode-generated-images.cjs [--src tmp-gen]
-//   aircraft/<id>.png -> assets/aircraft-references/generated/<id>.jpg  (JPEG q90)
+// Usage: node scripts/build/encode-generated-images.cjs [--src tmp-gen]
+//   aircraft/<id>.png -> assets/images/aircraft/art/<id>.jpg  (JPEG q90)
 const fs = require('node:fs');
 const path = require('node:path');
 const { loadImage, createCanvas } = require('@napi-rs/canvas');
 
-const root = path.resolve(__dirname, '..');
+const root = path.resolve(__dirname, '..', '..');
 const args = process.argv.slice(2);
 const srcArg = args.indexOf('--src');
 const src = path.resolve(root, srcArg >= 0 ? args[srcArg + 1] : 'tmp-gen');
 
 const targets = [
-  { group: 'aircraft', outDir: 'assets/aircraft-references/generated', format: 'jpeg', ext: '.jpg', quality: 90 }
+  { group: 'aircraft', outDir: 'assets/images/aircraft/art', format: 'jpeg', ext: '.jpg', quality: 90 }
 ];
 
 (async () => {

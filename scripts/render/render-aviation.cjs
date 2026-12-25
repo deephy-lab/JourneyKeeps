@@ -1,5 +1,5 @@
 const fs=require('node:fs'),path=require('node:path');
-const {createCanvas}=require('@napi-rs/canvas');const {createApp,root}=require('./test-environment.cjs');
+const {createCanvas}=require('@napi-rs/canvas');const {createApp,root}=require('../test/test-environment.cjs');
 (async()=>{const app=createApp();try{
   const {win,canvasFor}=app,air=win.MemoAir,airlines=air.getAirlines(),aircraft=win.MemoAircraftPhotos.catalog;
   const out=path.join(root,'checks','2026-10-01');fs.mkdirSync(out,{recursive:true});await air.prepare(aircraft.map(p=>({aircraft:p.id,photoStyle:'photo'})));

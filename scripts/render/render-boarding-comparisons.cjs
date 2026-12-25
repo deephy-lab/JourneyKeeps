@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {createCanvas, loadImage} = require('@napi-rs/canvas');
-const {createApp, root} = require('./test-environment.cjs');
+const {createApp, root} = require('../test/test-environment.cjs');
 
 const output = path.join(root, 'checks', '2026-10-01');
 

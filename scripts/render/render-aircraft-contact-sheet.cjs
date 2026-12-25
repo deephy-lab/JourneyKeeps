@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {createCanvas, loadImage} = require('@napi-rs/canvas');
 
-const root = path.resolve(__dirname, '..');
+const root = path.resolve(__dirname, '..', '..');
 const models = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'data', 'aircraft-models.json'), 'utf8'));
 const columns = 3;
 const cardWidth = 600;
@@ -33,7 +33,7 @@ context.fillRect(0, 0, canvas.width, canvas.height);
     context.font = '400 15px "Microsoft YaHei", Arial, sans-serif';
     context.fillText(`${model.maker} · ${model.category}`, x + 26, y + 325);
   }
-  fs.writeFileSync(path.join(root, 'assets', 'aircraft-references', 'contact-sheet.jpg'), await canvas.encode('jpeg', 88));
+  fs.writeFileSync(path.join(root, 'assets', 'images', 'aircraft', 'contact-sheet.jpg'), await canvas.encode('jpeg', 88));
   console.log(`Rendered ${models.length} aircraft gallery images.`);
 })().catch(error => {
   console.error(error);

@@ -1,11 +1,11 @@
 // Attach the AI-generated display artwork (`art`) to every aircraft record in assets/data/aircraft-models.json.
 // The real photograph under `reference` (author / license / localImage) is left untouched and stays on disk.
-// Re-run after regenerating images: node scripts/apply-generated-aircraft-art.cjs
+// Re-run after regenerating images: node scripts/build/apply-generated-aircraft-art.cjs
 const fs = require('node:fs');
 const path = require('node:path');
 const { loadImage, createCanvas } = require('@napi-rs/canvas');
 
-const root = path.resolve(__dirname, '..');
+const root = path.resolve(__dirname, '..', '..');
 const dataPath = path.join(root, 'assets', 'data', 'aircraft-models.json');
 const generatedAt = '2026-12-25';
 const generator = 'gpt-image-2.6-sunburst';
@@ -71,7 +71,7 @@ const PROMPTS = {
   for (const model of models) {
     const prompt = PROMPTS[model.id];
     if (!prompt) throw new Error('No prompt recorded for ' + model.id);
-    const localImage = `assets/aircraft-references/generated/${model.id}.jpg`;
+    const localImage = `assets/images/aircraft/art/${model.id}.jpg`;
     const image = await loadImage(path.join(root, localImage));
     const subject = await detectSubjectBand(image);
     // `art` is appended after `reference` and `artDirection`, keeping the real photo provenance first.

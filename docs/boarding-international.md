@@ -4,7 +4,7 @@
 
 纸票由航司、机场、出票系统、舱位及年代共同决定，同一航司并不存在全球永远统一的票纸。本项目对应下面明确标识的实物样本，不声称为各航司现行唯一标准。照片功能属于纪念创作增强；实物中原有的宣传底图区可以替换为机型照片，其余样本新增照片不应被描述为原样本的固有设计。
 
-数据：`assets/data/airlines-international.json`。参考图：`assets/boarding-pass-references/international/`。本地图片已重编码移除元数据，并遮住姓名、记录编码、原条码等；可辨识原始资料通过来源页访问。检索日期：2026-10-01。
+数据：`assets/data/airlines-international.json`。参考图：`assets/images/boarding-passes/international/`。本地图片已重编码移除元数据，并遮住姓名、记录编码、原条码等；可辨识原始资料通过来源页访问。检索日期：2026-10-01。
 
 | 航司 | 样本/日期 | 形态 | 关键识别点 |
 |---|---|---|---|
@@ -24,7 +24,7 @@
 ## 汉莎航空 · Lufthansa (LH)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:Lufthansa_-_boarding_pass_LH_582_Frankfurt-Cairo_2008-07-13.jpg)
-- 本地样本：[lufthansa.jpg](../assets/boarding-pass-references/international/lufthansa.jpg)
+- 本地样本：[lufthansa.jpg](../assets/images/boarding-passes/international/lufthansa.jpg)
 - 样本航段：法兰克福 FRA → 开罗 CAI；2008-07-13。
 - 年代说明：实物票面和文件说明均为 2008 年 7 月 13 日。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -38,7 +38,7 @@
 ## 英国航空 · British Airways (BA)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:British_Airways_Flight_217_Boarding_Pass.png)
-- 本地样本：[british-airways.jpg](../assets/boarding-pass-references/international/british-airways.jpg)
+- 本地样本：[british-airways.jpg](../assets/images/boarding-passes/international/british-airways.jpg)
 - 样本航段：伦敦希思罗 LHR → 华盛顿杜勒斯 IAD；2024-12-02（扫描日期）。
 - 年代说明：文件说明为 2024-12-02；票面仅见 31JAN，航班年份未注明，不能把扫描日期当飞行日期。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -52,7 +52,7 @@
 ## 荷兰皇家航空 · KLM Royal Dutch Airlines (KL)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:KLM_boarding_pass_with_frequent_flyer_number.png)
-- 本地样本：[klm.jpg](../assets/boarding-pass-references/international/klm.jpg)
+- 本地样本：[klm.jpg](../assets/images/boarding-passes/international/klm.jpg)
 - 样本航段：阿姆斯特丹 AMS → 香港 HKG；2016-12-20（文件日期）。
 - 年代说明：Commons 文件日期 2016-12-20；票面航班日期在照片中不清晰。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -66,7 +66,7 @@ KLM 蓝色可做细节强调，但真实样本为黑白热敏票，主标题、�
 ## 全日空 · All Nippon Airways (NH)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:ANA_Boardingpass01.JPG)
-- 本地样本：[ana.jpg](../assets/boarding-pass-references/international/ana.jpg)
+- 本地样本：[ana.jpg](../assets/images/boarding-passes/international/ana.jpg)
 - 样本航段：东京成田 NRT → 仙台 SDJ；2013-12-10。
 - 年代说明：票面日期 2013-12-10；文件扫描日期 2013-12-14。保存图裁取三联票中的第一航段。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -80,7 +80,7 @@ KLM 蓝色可做细节强调，但真实样本为黑白热敏票，主标题、�
 ## 日本航空 · Japan Airlines (JL)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:Japan_Airlines_boarding_pass.jpg)
-- 本地样本：[jal.jpg](../assets/boarding-pass-references/international/jal.jpg)
+- 本地样本：[jal.jpg](../assets/images/boarding-passes/international/jal.jpg)
 - 样本航段：东京成田 NRT → 苏黎世 ZRH；2010-05-30（文件日期）。
 - 年代说明：文件日期 2010-05-30；票面为 26JUL，年份未注明。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -94,7 +94,7 @@ KLM 蓝色可做细节强调，但真实样本为黑白热敏票，主标题、�
 ## 美国航空 · American Airlines (AA)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:American_Airlines_boarding_pass_AA_199.jpg)
-- 本地样本：[american.jpg](../assets/boarding-pass-references/international/american.jpg)
+- 本地样本：[american.jpg](../assets/images/boarding-passes/international/american.jpg)
 - 样本航段：米兰马尔彭萨 MXP → 纽约肯尼迪 JFK；2013-01-28（文件日期）。
 - 年代说明：文件标题为 AA 199，但票面可读航班是 AA198；文件日期 2013-01-28，票面仅有 27DEC。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -108,7 +108,7 @@ KLM 蓝色可做细节强调，但真实样本为黑白热敏票，主标题、�
 ## 美国联合航空 · United Airlines (UA)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:United_Airlines_-_boarding_pass_UA_927_Frankfurt-San_Francisco_2014-09-09.jpg)
-- 本地样本：[united.jpg](../assets/boarding-pass-references/international/united.jpg)
+- 本地样本：[united.jpg](../assets/images/boarding-passes/international/united.jpg)
 - 样本航段：法兰克福 FRA → 旧金山 SFO；2014-09-09。
 - 年代说明：文件和票面日期均为 2014-09-09。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -122,7 +122,7 @@ KLM 蓝色可做细节强调，但真实样本为黑白热敏票，主标题、�
 ## 达美航空 · Delta Air Lines (DL)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:TSAPrecheckBoardingPass.jpg)
-- 本地样本：[delta.jpg](../assets/boarding-pass-references/international/delta.jpg)
+- 本地样本：[delta.jpg](../assets/images/boarding-passes/international/delta.jpg)
 - 样本航段：西雅图 SEA → 东京羽田 HND；2023-02-04。
 - 年代说明：Commons 拍摄日期 2023-02-04；原图是带 TSA PreCheck 的纸质票面。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -136,7 +136,7 @@ KLM 蓝色可做细节强调，但真实样本为黑白热敏票，主标题、�
 ## 澳洲航空 · Qantas (QF)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:Qantas_boarding_pass.JPG)
-- 本地样本：[qantas.jpg](../assets/boarding-pass-references/international/qantas.jpg)
+- 本地样本：[qantas.jpg](../assets/images/boarding-passes/international/qantas.jpg)
 - 样本航段：悉尼 SYD → 堪培拉 CBR；2014-06-28。
 - 年代说明：图片拍摄于 2014-06-28；票面为 QF1515 / 28JUN。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -150,7 +150,7 @@ KLM 蓝色可做细节强调，但真实样本为黑白热敏票，主标题、�
 ## 泰国国际航空 · Thai Airways (TG)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:Thai_Airways_Boarding_pass_national_flight.jpg)
-- 本地样本：[thai.jpg](../assets/boarding-pass-references/international/thai.jpg)
+- 本地样本：[thai.jpg](../assets/images/boarding-passes/international/thai.jpg)
 - 样本航段：曼谷廊曼 DMK → 乌隆他尼 UTH；约 2009 年。
 - 年代说明：文件说明标注 circa 2009；票面为 16FEB，扫描设备元数据为 2015。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -164,7 +164,7 @@ KLM 蓝色可做细节强调，但真实样本为黑白热敏票，主标题、�
 ## 加拿大航空 · Air Canada (AC)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:Air_Canada_Boarding_Pass_20170911.jpg)
-- 本地样本：[air-canada.jpg](../assets/boarding-pass-references/international/air-canada.jpg)
+- 本地样本：[air-canada.jpg](../assets/images/boarding-passes/international/air-canada.jpg)
 - 样本航段：温哥华 YVR → 台北 TPE；2017-09-11（扫描日期）。
 - 年代说明：文件日期为 2017-09-11；票面为 14AUG，年份未注明。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 
@@ -178,7 +178,7 @@ KLM 蓝色可做细节强调，但真实样本为黑白热敏票，主标题、�
 ## 沙特阿拉伯航空 · Saudia (SV)
 
 - 来源：[Commons 实物文件页](https://commons.wikimedia.org/wiki/File:Saudia_boarding_pass.jpg)
-- 本地样本：[saudia.jpg](../assets/boarding-pass-references/international/saudia.jpg)
+- 本地样本：[saudia.jpg](../assets/images/boarding-passes/international/saudia.jpg)
 - 样本航段：吉达 JED → 吉隆坡 KUL；2025-07-16。
 - 年代说明：文件日期 2025-07-16，票面 16JUL 与之对应。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。
 

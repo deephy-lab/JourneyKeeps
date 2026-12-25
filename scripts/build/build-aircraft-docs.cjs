@@ -1,9 +1,9 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const root = path.resolve(__dirname, '..');
+const root = path.resolve(__dirname, '..', '..');
 const modelsPath = path.join(root, 'assets', 'data', 'aircraft-models.json');
-const metadataPath = path.join(root, 'assets', 'aircraft-references', 'source-metadata.json');
+const metadataPath = path.join(root, 'assets', 'images', 'aircraft', 'source-metadata.json');
 const docsPath = path.join(root, 'docs', 'aircraft-models.md');
 const models = JSON.parse(fs.readFileSync(modelsPath, 'utf8'));
 const existingMetadata = fs.existsSync(metadataPath) ? JSON.parse(fs.readFileSync(metadataPath, 'utf8')) : {};
@@ -43,7 +43,7 @@ const lines = [
   '',
   '本地文件统一等比缩放并转为 JPEG，最长边不超过 1800 像素。票面绘制按每张照片的保守裁切范围移除多余天空或地面，再等比完整显示飞机，不拉伸机身。',
   '',
-  '自 2026-12-25 起，页面图鉴和票面底图改用 AI 生成的机型图稿（`art.localImage`，位于 `assets/aircraft-references/generated/`），涂装为示意配色，不对应任何航司。下文的实拍照片仍保存在本地，仅作来源与外形核对，`reference` 字段继续记录作者、许可与来源链接。',
+  '自 2026-12-25 起，页面图鉴和票面底图改用 AI 生成的机型图稿（`art.localImage`，位于 `assets/images/aircraft/art/`），涂装为示意配色，不对应任何航司。下文的实拍照片仍保存在本地，仅作来源与外形核对，`reference` 字段继续记录作者、许可与来源链接。',
   '',
   '## 模板目录',
   '',
@@ -81,9 +81,9 @@ lines.push(
   '',
   '照片源页存在历史日期、原型机涂装和历史航司涂装，不能据此推断当前航司机队。Boeing 777-9 属 777X 系列，图片为制造商测试机；不表示已由票面所选航司执飞。',
   '',
-  `![${models.length} 款机型页面图稿总览（AI 生成）](../assets/aircraft-references/contact-sheet.jpg)`,
+  `![${models.length} 款机型页面图稿总览（AI 生成）](../assets/images/aircraft/contact-sheet.jpg)`,
   '',
-  `![${models.length} 款机型实拍照片总览（本地保留的来源参考）](../assets/aircraft-references/contact-sheet-photos.jpg)`,
+  `![${models.length} 款机型实拍照片总览（本地保留的来源参考）](../assets/images/aircraft/contact-sheet-photos.jpg)`,
   ''
 );
 fs.writeFileSync(docsPath, lines.join('\n'));

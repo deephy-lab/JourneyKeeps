@@ -1,7 +1,7 @@
 const fs=require('node:fs'),path=require('node:path');
 const {JSDOM,VirtualConsole}=require('jsdom');
 const {createCanvas,Image}=require('@napi-rs/canvas');
-const root=path.resolve(__dirname,'..');
+const root=path.resolve(__dirname,'..','..');
 function createApp(seed={}){
   const errors=[],console=new VirtualConsole();console.on('jsdomError',e=>errors.push(e));
   const dom=new JSDOM(fs.readFileSync(path.join(root,'index.html'),'utf8'),{url:'http://localhost:8765/index.html',runScripts:'outside-only',pretendToBeVisual:true,virtualConsole:console});

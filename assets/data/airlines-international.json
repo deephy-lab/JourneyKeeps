@@ -14,7 +14,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_-_boarding_pass_LH_582_Frankfurt-Cairo_2008-07-13.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lufthansa_-_boarding_pass_LH_582_Frankfurt-Cairo_2008-07-13.jpg/960px-Lufthansa_-_boarding_pass_LH_582_Frankfurt-Cairo_2008-07-13.jpg",
-      "localImage": "assets/boarding-pass-references/international/lufthansa.jpg",
+      "localImage": "assets/images/boarding-passes/international/lufthansa.jpg",
       "date": "2008-07-13",
       "airport": "法兰克福 FRA → 开罗 CAI",
       "note": "实物票面和文件说明均为 2008 年 7 月 13 日。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -66,7 +66,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:British_Airways_Flight_217_Boarding_Pass.png",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/British_Airways_Flight_217_Boarding_Pass.png/960px-British_Airways_Flight_217_Boarding_Pass.png?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/british-airways.jpg",
+      "localImage": "assets/images/boarding-passes/international/british-airways.jpg",
       "date": "2024-12-02（扫描日期）",
       "airport": "伦敦希思罗 LHR → 华盛顿杜勒斯 IAD",
       "note": "文件说明为 2024-12-02；票面仅见 31JAN，航班年份未注明，不能把扫描日期当飞行日期。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -118,7 +118,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:KLM_boarding_pass_with_frequent_flyer_number.png",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/KLM_boarding_pass_with_frequent_flyer_number.png/960px-KLM_boarding_pass_with_frequent_flyer_number.png?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/klm.jpg",
+      "localImage": "assets/images/boarding-passes/international/klm.jpg",
       "date": "2016-12-20（文件日期）",
       "airport": "阿姆斯特丹 AMS → 香港 HKG",
       "note": "Commons 文件日期 2016-12-20；票面航班日期在照片中不清晰。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -169,7 +169,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:ANA_Boardingpass01.JPG",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/ANA_Boardingpass01.JPG/960px-ANA_Boardingpass01.JPG?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/ana.jpg",
+      "localImage": "assets/images/boarding-passes/international/ana.jpg",
       "date": "2013-12-10",
       "airport": "东京成田 NRT → 仙台 SDJ",
       "note": "票面日期 2013-12-10；文件扫描日期 2013-12-14。保存图裁取三联票中的第一航段。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -221,7 +221,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_boarding_pass.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Japan_Airlines_boarding_pass.jpg/960px-Japan_Airlines_boarding_pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/jal.jpg",
+      "localImage": "assets/images/boarding-passes/international/jal.jpg",
       "date": "2010-05-30（文件日期）",
       "airport": "东京成田 NRT → 苏黎世 ZRH",
       "note": "文件日期 2010-05-30；票面为 26JUL，年份未注明。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -273,7 +273,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:American_Airlines_boarding_pass_AA_199.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/American_Airlines_boarding_pass_AA_199.jpg/960px-American_Airlines_boarding_pass_AA_199.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/american.jpg",
+      "localImage": "assets/images/boarding-passes/international/american.jpg",
       "date": "2013-01-28（文件日期）",
       "airport": "米兰马尔彭萨 MXP → 纽约肯尼迪 JFK",
       "note": "文件标题为 AA 199，但票面可读航班是 AA198；文件日期 2013-01-28，票面仅有 27DEC。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -325,7 +325,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:United_Airlines_-_boarding_pass_UA_927_Frankfurt-San_Francisco_2014-09-09.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/United_Airlines_-_boarding_pass_UA_927_Frankfurt-San_Francisco_2014-09-09.jpg/960px-United_Airlines_-_boarding_pass_UA_927_Frankfurt-San_Francisco_2014-09-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/united.jpg",
+      "localImage": "assets/images/boarding-passes/international/united.jpg",
       "date": "2014-09-09",
       "airport": "法兰克福 FRA → 旧金山 SFO",
       "note": "文件和票面日期均为 2014-09-09。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -378,7 +378,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:TSAPrecheckBoardingPass.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/TSAPrecheckBoardingPass.jpg/960px-TSAPrecheckBoardingPass.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/delta.jpg",
+      "localImage": "assets/images/boarding-passes/international/delta.jpg",
       "date": "2023-02-04",
       "airport": "西雅图 SEA → 东京羽田 HND",
       "note": "Commons 拍摄日期 2023-02-04；原图是带 TSA PreCheck 的纸质票面。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -429,7 +429,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Qantas_boarding_pass.JPG",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Qantas_boarding_pass.JPG/960px-Qantas_boarding_pass.JPG?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/qantas.jpg",
+      "localImage": "assets/images/boarding-passes/international/qantas.jpg",
       "date": "2014-06-28",
       "airport": "悉尼 SYD → 堪培拉 CBR",
       "note": "图片拍摄于 2014-06-28；票面为 QF1515 / 28JUN。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -480,7 +480,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Thai_Airways_Boarding_pass_national_flight.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Thai_Airways_Boarding_pass_national_flight.jpg/960px-Thai_Airways_Boarding_pass_national_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/thai.jpg",
+      "localImage": "assets/images/boarding-passes/international/thai.jpg",
       "date": "约 2009 年",
       "airport": "曼谷廊曼 DMK → 乌隆他尼 UTH",
       "note": "文件说明标注 circa 2009；票面为 16FEB，扫描设备元数据为 2015。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -532,7 +532,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_Boarding_Pass_20170911.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Air_Canada_Boarding_Pass_20170911.jpg/960px-Air_Canada_Boarding_Pass_20170911.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/air-canada.jpg",
+      "localImage": "assets/images/boarding-passes/international/air-canada.jpg",
       "date": "2017-09-11（扫描日期）",
       "airport": "温哥华 YVR → 台北 TPE",
       "note": "文件日期为 2017-09-11；票面为 14AUG，年份未注明。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",
@@ -584,7 +584,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Saudia_boarding_pass.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Saudia_boarding_pass.jpg/960px-Saudia_boarding_pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
-      "localImage": "assets/boarding-pass-references/international/saudia.jpg",
+      "localImage": "assets/images/boarding-passes/international/saudia.jpg",
       "date": "2025-07-16",
       "airport": "吉达 JED → 吉隆坡 KUL",
       "note": "文件日期 2025-07-16，票面 16JUL 与之对应。 本地参考图片已裁切或遮去可辨识姓名、记录编码和条码；版式骨架保留。",

@@ -4,7 +4,7 @@
 
 国航主样本由用户在本轮提供，其余照片来自 Wikimedia Commons 和 Flight-Report / One Mile at a Time 的公开航评。项目将其用作布局比对，用户可编辑姓名和行程，输出仍为纪念票。模板不复制原始旅客姓名、票号和可扫描内容，参考图也不作为个人资料模板使用。
 
-数据索引：`assets/data/airlines-domestic.json`；照片目录：`assets/boarding-pass-references/domestic/`；总览：`checks/2026-10-01/domestic-reference-contact.jpg`。
+数据索引：`assets/data/airlines-domestic.json`；照片目录：`assets/images/boarding-passes/domestic/`；总览：`docs/verification/2026-10-01/domestic-reference-contact.jpg`。
 
 | 航司 | 票样日期 | 签发机场/版本 | 结构 |
 | --- | --- | --- | --- |
@@ -24,18 +24,18 @@
 ## 中国国际航空 · CA
 
 - 来源：本轮用户提供的国航实物登机牌照片，右下角带 `ICAUTO.COM.CN` 水印；未据此推断拍摄日期或签发机场。
-- 本地：`assets/boarding-pass-references/domestic/ca-user-provided.png`
+- 本地：`assets/images/boarding-passes/domestic/ca-user-provided.png`
 - 样本范围：票面显示北京 PEK 至香港 HKG；拍摄日期和签发机场未明。
 - 布局观察：横向双联实物票，主联在左、窄旅客存根在右，中间以撕票线分隔。
 - 布局观察：深蓝色品牌条横贯顶部；姓名、航班/日期/舱位在上，出发/到达在中，登机口、登机时间、座位以线框强调。
 - 布局观察：原票存在机器可读区；纪念模板改成带 `NOT A BARCODE` 文字的灰色斜纹占位，不复制票号或可扫描信息。
-- 补充样本：[2017 年台北桃园竖式国航旅客联](https://commons.wikimedia.org/wiki/File:Air_China_boarding_pass_Taipei-Chongqing_face_20170711.jpg)，本地保留为 `assets/boarding-pass-references/domestic/ca.jpg`，用于说明同一航司会随机场和年份改变版式，不作为本轮主模板。
+- 补充样本：[2017 年台北桃园竖式国航旅客联](https://commons.wikimedia.org/wiki/File:Air_China_boarding_pass_Taipei-Chongqing_face_20170711.jpg)，本地保留为 `assets/images/boarding-passes/domestic/ca.jpg`，用于说明同一航司会随机场和年份改变版式，不作为本轮主模板。
 
 ## 中国南方航空 · CZ
 
 - 原页：[China Southern Airlines 真实票样](https://flight-report.com/fr/report/74928/china-southern-cz8099-guangzhou-can-bangkok-bkk/)
 - 原图：[下载来源](https://static.flight-report.com/media/photos/6249/1760277011ACQP/20250720_0840031.jpg)
-- 本地：`assets/boarding-pass-references/domestic/cz.jpg`
+- 本地：`assets/images/boarding-passes/domestic/cz.jpg`
 - 样本范围：2025-07-20 / 广州白云 CAN
 - 说明：已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。
 - 布局观察：深蓝品牌页眉、细金色底线，右存根顶部品牌倒置。
@@ -46,7 +46,7 @@
 
 - 原页：[China Eastern Airlines 真实票样](https://commons.wikimedia.org/wiki/File:China_Eastern_-_Boarding_pass_MU219_-_2024-06-02.jpg)
 - 原图：[下载来源](https://upload.wikimedia.org/wikipedia/commons/b/b2/China_Eastern_-_Boarding_pass_MU219_-_2024-06-02.jpg)
-- 本地：`assets/boarding-pass-references/domestic/mu.jpg`
+- 本地：`assets/images/boarding-passes/domestic/mu.jpg`
 - 样本范围：2024-06-02 / 上海浦东 PVG
 - 说明：已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。
 - 布局观察：蓝色连续页眉，包含中国东方航空、上海航空、公务舱标识。
@@ -57,7 +57,7 @@
 
 - 原页：[Hainan Airlines 真实票样](https://onemileatatime.com/review-hainan-airlines-lax/)
 - 原图：[下载来源](https://cdn.onemileatatime.com/wp-content/uploads/2016/02/Hainan-Airlines-LAX-Lounge-10.jpg)
-- 本地：`assets/boarding-pass-references/domestic/hu.jpg`
+- 本地：`assets/images/boarding-passes/domestic/hu.jpg`
 - 样本范围：2016-02（报道） / 洛杉矶 LAX
 - 说明：已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。
 - 布局观察：页眉红到橙金过渡，并带弧形金色分界，白底黑字。
@@ -68,7 +68,7 @@
 
 - 原页：[XiamenAir 真实票样](https://commons.wikimedia.org/wiki/File:Xiamen_Air_MF881_boarding_pass_20131102.JPG)
 - 原图：[下载来源](https://upload.wikimedia.org/wikipedia/commons/3/39/Xiamen_Air_MF881_boarding_pass_20131102.JPG)
-- 本地：`assets/boarding-pass-references/domestic/mf.jpg`
+- 本地：`assets/images/boarding-passes/domestic/mf.jpg`
 - 样本范围：2013-11-02 / 厦门 XMN
 - 说明：已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。
 - 布局观察：浅蓝色页眉，白鹭品牌在左存根和右主联均出现。
@@ -79,7 +79,7 @@
 
 - 原页：[Sichuan Airlines 真实票样](https://flight-report.com/fr/report/49998/sichuan-airlines-3u8965-chengdu-ctu-shanghai-pvg/)
 - 原图：[下载来源](https://static.flight-report.com/media/photos/13171/1595152621DSUF/wechatimg155-25259.jpg)
-- 本地：`assets/boarding-pass-references/domestic/3u.jpg`
+- 本地：`assets/images/boarding-passes/domestic/3u.jpg`
 - 样本范围：2020-07-16 / 成都双流 CTU
 - 说明：已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。
 - 布局观察：浅灰色品牌页眉，左上四川航空标识，右上 ECONOMY CLASS；所选原照片整体颜色较淡。
@@ -90,7 +90,7 @@
 
 - 原页：[Shenzhen Airlines ZH9096 香港至无锡真实票样](https://flight-report.com/en/report/43575/shenzhen-airlines-zh9096-hong-kong-hkg-wuxi-wux/)
 - 原图：[下载来源](https://static.flight-report.com/media/photos/4247/1564661048FSVV/img_0126.jpg)
-- 本地：`assets/boarding-pass-references/domestic/zh.jpg`
+- 本地：`assets/images/boarding-passes/domestic/zh.jpg`
 - 样本范围：2019-07-23 / 香港 HKG（HAS 地服热敏票）
 - 说明：深航 ZH9096 香港至无锡航班实物票，由 Hong Kong Airport Services 签发；票面明确印有 `SHENZHEN AIRLINES`。
 - 布局观察：横向白色热敏票，左侧为宽主联，右侧约四分之一为旅客存根，中间以竖向撕票线分隔。
@@ -102,7 +102,7 @@
 
 - 原页：[Spring Airlines 真实票样](https://flight-report.com/fr/report/69582/spring-airlines-9c8876-macau-mfm-shanghai-pvg/)
 - 原图：[下载来源](https://static.flight-report.com/media/photos/4394/1725804337KPET/img_0338.jpg)
-- 本地：`assets/boarding-pass-references/domestic/9c.jpg`
+- 本地：`assets/images/boarding-passes/domestic/9c.jpg`
 - 样本范围：2024-08-05 / 澳门 MFM
 - 说明：已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。
 - 布局观察：深绿色通栏页眉，白色春秋航空中英文字标，右存根重复标志。
@@ -113,7 +113,7 @@
 
 - 原页：[Juneyao Air 真实票样](https://commons.wikimedia.org/wiki/File:Juneyao_Air_Boarding_Pass_Issued_at_Shanghai_Hongqiao_%282021%29.png)
 - 原图：[下载来源](https://upload.wikimedia.org/wikipedia/commons/4/40/Juneyao_Air_Boarding_Pass_Issued_at_Shanghai_Hongqiao_%282021%29.png)
-- 本地：`assets/boarding-pass-references/domestic/ho.png`
+- 本地：`assets/images/boarding-passes/domestic/ho.png`
 - 样本范围：2021-04-27 / 上海虹桥 SHA
 - 说明：已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。
 - 布局观察：酒红色页眉，金色吉祥标识，左右两联均显示航司名称。
@@ -124,7 +124,7 @@
 
 - 原页：[Cathay Pacific 真实票样](https://commons.wikimedia.org/wiki/File:Narita_Airport_Thermal_Paper_Boarding_Pass.png)
 - 原图：[下载来源](https://upload.wikimedia.org/wikipedia/commons/e/e5/Narita_Airport_Thermal_Paper_Boarding_Pass.png)
-- 本地：`assets/boarding-pass-references/domestic/cx.png`
+- 本地：`assets/images/boarding-passes/domestic/cx.png`
 - 样本范围：02-12（年份未注明） / 东京成田 NRT
 - 说明：已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。
 - 布局观察：热敏白纸、黑灰色文字，左上大字 CATHAY PACIFIC 与翅膀标识，右上 ECONOMY。
@@ -136,7 +136,7 @@
 
 - 原页：[EVA Air 真实票样](https://commons.wikimedia.org/wiki/File:EVA_AIR_Boarding_Pass_BR186_Economy_Class_20191109.jpg)
 - 原图：[下载来源](https://upload.wikimedia.org/wikipedia/commons/8/8c/EVA_AIR_Boarding_Pass_BR186_Economy_Class_20191109.jpg)
-- 本地：`assets/boarding-pass-references/domestic/br.jpg`
+- 本地：`assets/images/boarding-passes/domestic/br.jpg`
 - 样本范围：2019-11-09 / 台北桃园 TPE
 - 说明：已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。
 - 布局观察：无彩色页眉的白底热敏纸；首行 ECONOMY CLASS，下行登机口/登机时间/座位三个大号值。
@@ -147,7 +147,7 @@
 
 - 原页：[China Airlines 真实票样](https://commons.wikimedia.org/wiki/File:China_Airlines_Tokyo-Taipei_Boarding_Pass_20131122.jpg)
 - 原图：[下载来源](https://upload.wikimedia.org/wikipedia/commons/2/27/China_Airlines_Tokyo-Taipei_Boarding_Pass_20131122.jpg)
-- 本地：`assets/boarding-pass-references/domestic/ci.jpg`
+- 本地：`assets/images/boarding-passes/domestic/ci.jpg`
 - 样本范围：2013-11-22 / 东京成田 NRT
 - 说明：已下载并目视核验的历史纸质票样；同航司可因机场、地服、票纸和年份出现其他版式。
 - 布局观察：白底浅粉纹理，左上梅花标识与 CHINA AIRLINES，中上 BOARDING PASS，右联重复品牌。

@@ -145,7 +145,7 @@
     cr200ja: ["CR200J", .53], cr200j: ["CR200J", .53], cr220j: ["CR200J", .53]
   };
   Object.keys(TRAIN_TEMPLATES).forEach(function (key) {
-    TRAIN_TEMPLATES[key].image = "images/train/" + TRAIN_BACKGROUND[key][0] + ".jpeg";
+    TRAIN_TEMPLATES[key].image = "assets/images/rail/trains/" + TRAIN_BACKGROUND[key][0] + ".jpeg";
     TRAIN_TEMPLATES[key].photoY = TRAIN_BACKGROUND[key][1];
   });
   /* 目前仅开放前两款 CR450 车型；其余车型在模板选择器中置灰为“暂不开放”，不能选用，
@@ -214,8 +214,8 @@
   var ticketBackgroundReady = false;
   ticketBackgroundImage.onload = prepareTicketBackground;
   ticketQrImage.onload = refreshTicketAssets;
-  ticketBackgroundImage.src = "./CR400BF-Z/background.png";
-  ticketQrImage.src = "./CR400BF-Z/qrcode.png";
+  ticketBackgroundImage.src = "assets/images/rail/ticket-background.png";
+  ticketQrImage.src = "assets/images/rail/qrcode.png";
 
   function prepareTicketBackground() {
     var bg = ticketBackgroundLayer.getContext("2d");

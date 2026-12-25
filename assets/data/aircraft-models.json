@@ -7,7 +7,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:B-605U@PEK_(20200802164328).jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/B-605U%40PEK_%2820200802164328%29.jpg",
-      "localImage": "assets/aircraft-references/c909.jpg",
+      "localImage": "assets/images/aircraft/photos/c909.jpg",
       "date": "2026-10-01",
       "photoDate": "2 August 2020, 16:43:28",
       "type": "photo",
@@ -38,7 +38,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/c909.jpg",
+      "localImage": "assets/images/aircraft/art/c909.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -57,7 +57,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:B-919A@PEK_(20221226151722).jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/B-919A%40PEK_%2820221226151722%29.jpg/960px-B-919A%40PEK_%2820221226151722%29.jpg",
-      "localImage": "assets/aircraft-references/c919.jpg",
+      "localImage": "assets/images/aircraft/photos/c919.jpg",
       "date": "2026-10-01",
       "photoDate": "26 December 2022, 15:17:22",
       "type": "photo",
@@ -88,7 +88,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/c919.jpg",
+      "localImage": "assets/images/aircraft/art/c919.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -107,7 +107,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_(to_VT-ITI)_(28915135713).jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg",
-      "localImage": "assets/aircraft-references/a320neo.jpg",
+      "localImage": "assets/images/aircraft/photos/a320neo.jpg",
       "date": "2026-10-01",
       "photoDate": "6 September 2016, 12:35",
       "type": "photo",
@@ -138,7 +138,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/a320neo.jpg",
+      "localImage": "assets/images/aircraft/art/a320neo.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -157,7 +157,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:HA-LVA@PEK_(20200403093313).jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/HA-LVA%40PEK_%2820200403093313%29.jpg/960px-HA-LVA%40PEK_%2820200403093313%29.jpg",
-      "localImage": "assets/aircraft-references/a321neo.jpg",
+      "localImage": "assets/images/aircraft/photos/a321neo.jpg",
       "date": "2026-10-01",
       "photoDate": "3 April 2020, 09:33:13",
       "type": "photo",
@@ -188,7 +188,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/a321neo.jpg",
+      "localImage": "assets/images/aircraft/art/a321neo.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -207,7 +207,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A330-300_N830NW_departing_Boston_July_2026_1.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Delta_Air_Lines_Airbus_A330-300_N830NW_departing_Boston_July_2026_1.jpg",
-      "localImage": "assets/aircraft-references/a330-300.jpg",
+      "localImage": "assets/images/aircraft/photos/a330-300.jpg",
       "date": "2026-10-01",
       "photoDate": "19 July 2026, 18:17:39",
       "type": "photo",
@@ -238,7 +238,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/a330-300.jpg",
+      "localImage": "assets/images/aircraft/art/a330-300.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -257,7 +257,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:EGLF_-_Airbus_A350-941_-_F-WZNW.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/EGLF_-_Airbus_A350-941_-_F-WZNW.jpg/960px-EGLF_-_Airbus_A350-941_-_F-WZNW.jpg",
-      "localImage": "assets/aircraft-references/a350-900.jpg",
+      "localImage": "assets/images/aircraft/photos/a350-900.jpg",
       "date": "2026-10-01",
       "photoDate": "16 July 2014, 14:36:23",
       "type": "photo",
@@ -288,7 +288,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/a350-900.jpg",
+      "localImage": "assets/images/aircraft/art/a350-900.jpg",
       "width": 2172,
       "height": 724,
       "subject": [
@@ -307,7 +307,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/A6-EDY_A380_Emirates_31_jan_2013_jfk_%288442269364%29_%28cropped%29.jpg",
-      "localImage": "assets/aircraft-references/a380-800.jpg",
+      "localImage": "assets/images/aircraft/photos/a380-800.jpg",
       "date": "2026-10-01",
       "photoDate": "31 January 2013, 18:27",
       "type": "photo",
@@ -338,7 +338,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/a380-800.jpg",
+      "localImage": "assets/images/aircraft/art/a380-800.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -357,7 +357,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Delta_Boeing_737-800_N371DA_departing_Boston_June_2025.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Delta_Boeing_737-800_N371DA_departing_Boston_June_2025.jpg/960px-Delta_Boeing_737-800_N371DA_departing_Boston_June_2025.jpg",
-      "localImage": "assets/aircraft-references/b737-800.jpg",
+      "localImage": "assets/images/aircraft/photos/b737-800.jpg",
       "date": "2026-10-01",
       "photoDate": "20 June 2025, 17:36:22",
       "type": "photo",
@@ -388,7 +388,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/b737-800.jpg",
+      "localImage": "assets/images/aircraft/art/b737-800.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -407,7 +407,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Frankfurt_Airport_Lufthansa_Boeing_747-430_D-ABVY_(DSC09727).jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Frankfurt_Airport_Lufthansa_Boeing_747-430_D-ABVY_%28DSC09727%29.jpg/960px-Frankfurt_Airport_Lufthansa_Boeing_747-430_D-ABVY_%28DSC09727%29.jpg",
-      "localImage": "assets/aircraft-references/b747-400.jpg",
+      "localImage": "assets/images/aircraft/photos/b747-400.jpg",
       "date": "2026-10-01",
       "photoDate": "3 May 2023, 09:28:12",
       "type": "photo",
@@ -438,7 +438,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/b747-400.jpg",
+      "localImage": "assets/images/aircraft/art/b747-400.jpg",
       "width": 1828,
       "height": 860,
       "subject": [
@@ -457,7 +457,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:F-GSQV@PEK_(20191014145913).jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/F-GSQV%40PEK_%2820191014145913%29.jpg/960px-F-GSQV%40PEK_%2820191014145913%29.jpg",
-      "localImage": "assets/aircraft-references/b777-300er.jpg",
+      "localImage": "assets/images/aircraft/photos/b777-300er.jpg",
       "date": "2026-10-01",
       "photoDate": "14 October 2019, 14:59:13",
       "type": "photo",
@@ -488,7 +488,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/b777-300er.jpg",
+      "localImage": "assets/images/aircraft/art/b777-300er.jpg",
       "width": 2172,
       "height": 724,
       "subject": [
@@ -507,7 +507,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Air_New_Zealand_Boeing_787-9_Dreamliner_landing_at_Perth_Airport.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Air_New_Zealand_Boeing_787-9_Dreamliner_landing_at_Perth_Airport.jpg",
-      "localImage": "assets/aircraft-references/b787-9.jpg",
+      "localImage": "assets/images/aircraft/photos/b787-9.jpg",
       "date": "2026-10-01",
       "photoDate": "16 September 2014",
       "type": "photo",
@@ -538,7 +538,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/b787-9.jpg",
+      "localImage": "assets/images/aircraft/art/b787-9.jpg",
       "width": 1942,
       "height": 809,
       "subject": [
@@ -557,7 +557,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:KLM_Cityhopper_-_Embraer_190LR_-_AN2571563.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/KLM_Cityhopper_-_Embraer_190LR_-_AN2571563.jpg/960px-KLM_Cityhopper_-_Embraer_190LR_-_AN2571563.jpg",
-      "localImage": "assets/aircraft-references/e190.jpg",
+      "localImage": "assets/images/aircraft/photos/e190.jpg",
       "date": "2026-10-01",
       "photoDate": "31 December 2014",
       "type": "photo",
@@ -588,7 +588,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/e190.jpg",
+      "localImage": "assets/images/aircraft/art/e190.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -607,7 +607,7 @@
     "reference": {
       "url": "https://www.airbus.com/en/newsroom/press-releases/2018-07-airbus-introduces-the-a220-100-and-a220-300",
       "imageUrl": "https://mediarenditions.airbus.com/qPjbsNj98brrK3-b-2DK7_22ZH78MVsWrSdND_makpM/resize?src=kpkp%3A%2F%2Fairbus%2F38%2F535%2F535423-4hj3fsdhv6.jpg&w=2560&h=1200&poiX=50&poiY=50&el=true&t=fill-down",
-      "localImage": "assets/aircraft-references/a220-300.jpg",
+      "localImage": "assets/images/aircraft/photos/a220-300.jpg",
       "date": "2026-10-02",
       "photoDate": "10 July 2018",
       "type": "photo",
@@ -638,7 +638,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/a220-300.jpg",
+      "localImage": "assets/images/aircraft/art/a220-300.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -657,7 +657,7 @@
     "reference": {
       "url": "https://www.airbus.com/en/newsroom/news/2020-10-easa-approves-increased-take-off-weight-variant-of-the-a330-900",
       "imageUrl": "https://mediarenditions.airbus.com/_DR2598pgdP2oANfw9XNVaPpbEcqHR3fJmNf6ANj4U8/resize?src=kpkp://airbus/38/529/529804-mmlb73r3a6.jpg&w=2560&h=1200&t=fill&f=webp",
-      "localImage": "assets/aircraft-references/a330-900.jpg",
+      "localImage": "assets/images/aircraft/photos/a330-900.jpg",
       "date": "2026-10-02",
       "photoDate": "8 October 2020",
       "type": "photo",
@@ -688,7 +688,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/a330-900.jpg",
+      "localImage": "assets/images/aircraft/art/a330-900.jpg",
       "width": 2172,
       "height": 724,
       "subject": [
@@ -707,7 +707,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:20251024_Airbus_A340-642_of_Lufthansa_(D-AIHW)_on_final_approach_at_HKG.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20251024_Airbus_A340-642_of_Lufthansa_%28D-AIHW%29_on_final_approach_at_HKG.jpg/1920px-20251024_Airbus_A340-642_of_Lufthansa_%28D-AIHW%29_on_final_approach_at_HKG.jpg",
-      "localImage": "assets/aircraft-references/a340-600.jpg",
+      "localImage": "assets/images/aircraft/photos/a340-600.jpg",
       "date": "2026-10-02",
       "photoDate": "24 October 2025, 18:35:56",
       "type": "photo",
@@ -738,7 +738,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/a340-600.jpg",
+      "localImage": "assets/images/aircraft/art/a340-600.jpg",
       "width": 2172,
       "height": 724,
       "subject": [
@@ -757,7 +757,7 @@
     "reference": {
       "url": "https://www.boeing.com/commercial/737max",
       "imageUrl": "https://www.boeing.com/content/theboeingcompany/us/en/commercial/737max/_jcr_content/root/container/section_copy/layout_container/layout_column/gallery/item_1764014556745.coreimg.jpeg/1781558240164/737max-gallery-2-737-8-in-flight.jpeg",
-      "localImage": "assets/aircraft-references/b737-max8.jpg",
+      "localImage": "assets/images/aircraft/photos/b737-max8.jpg",
       "date": "2026-10-02",
       "photoDate": "accessed 2 October 2026",
       "type": "photo",
@@ -788,7 +788,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/b737-max8.jpg",
+      "localImage": "assets/images/aircraft/art/b737-max8.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -807,7 +807,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Boeing_747-8i_D-ABYK_on_final_approach_to_Boston_2.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Boeing_747-8i_D-ABYK_on_final_approach_to_Boston_2.jpg/1920px-Boeing_747-8i_D-ABYK_on_final_approach_to_Boston_2.jpg",
-      "localImage": "assets/aircraft-references/b747-8i.jpg",
+      "localImage": "assets/images/aircraft/photos/b747-8i.jpg",
       "date": "2026-10-02",
       "photoDate": "27 May 2019, 14:58:45",
       "type": "photo",
@@ -838,7 +838,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/b747-8i.jpg",
+      "localImage": "assets/images/aircraft/art/b747-8i.jpg",
       "width": 1774,
       "height": 887,
       "subject": [
@@ -857,7 +857,7 @@
     "reference": {
       "url": "https://www.boeing.com/commercial/777x",
       "imageUrl": "https://www.boeing.com/content/theboeingcompany/us/en/commercial/777x/_jcr_content/root/container/section_2061115427/layout_container/layout_column/gallery/item_1.coreimg.jpeg/1782747175631/777x-gallery-1.jpeg",
-      "localImage": "assets/aircraft-references/b777-9.jpg",
+      "localImage": "assets/images/aircraft/photos/b777-9.jpg",
       "date": "2026-10-02",
       "photoDate": "accessed 2 October 2026",
       "type": "photo",
@@ -888,7 +888,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/b777-9.jpg",
+      "localImage": "assets/images/aircraft/art/b777-9.jpg",
       "width": 2172,
       "height": 724,
       "subject": [
@@ -907,7 +907,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_C-GKQK_Embraer_E195-E2_aircraft_at_Tampa_International_Airport.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Porter_Airlines_C-GKQK_Embraer_E195-E2_aircraft_at_Tampa_International_Airport.jpg/1920px-Porter_Airlines_C-GKQK_Embraer_E195-E2_aircraft_at_Tampa_International_Airport.jpg",
-      "localImage": "assets/aircraft-references/e195-e2.jpg",
+      "localImage": "assets/images/aircraft/photos/e195-e2.jpg",
       "date": "2026-10-02",
       "photoDate": "9 November 2023, 09:19:35",
       "type": "photo",
@@ -938,7 +938,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/e195-e2.jpg",
+      "localImage": "assets/images/aircraft/art/e195-e2.jpg",
       "width": 2172,
       "height": 724,
       "subject": [
@@ -957,7 +957,7 @@
     "reference": {
       "url": "https://commons.wikimedia.org/wiki/File:D-ACNA_Lufthansa_CityLine_Bombardier_CRJ-900_FRA.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/D-ACNA_Lufthansa_CityLine_Bombardier_CRJ-900_FRA.jpg/1920px-D-ACNA_Lufthansa_CityLine_Bombardier_CRJ-900_FRA.jpg",
-      "localImage": "assets/aircraft-references/crj900.jpg",
+      "localImage": "assets/images/aircraft/photos/crj900.jpg",
       "date": "2026-10-02",
       "photoDate": "26 October 2018",
       "type": "photo",
@@ -988,7 +988,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/crj900.jpg",
+      "localImage": "assets/images/aircraft/art/crj900.jpg",
       "width": 2172,
       "height": 724,
       "subject": [
@@ -1007,7 +1007,7 @@
     "reference": {
       "url": "https://www.atr-aircraft.com/regional-mobility/regional-aircraft/atr-72-600/",
       "imageUrl": "https://www.atr-aircraft.com/wp-content/uploads/2020/06/ATR_small_7.jpg",
-      "localImage": "assets/aircraft-references/atr72-600.jpg",
+      "localImage": "assets/images/aircraft/photos/atr72-600.jpg",
       "date": "2026-10-02",
       "photoDate": "accessed 2 October 2026",
       "type": "photo",
@@ -1038,7 +1038,7 @@
       "type": "ai-generated",
       "generator": "gpt-image-2.6-sunburst",
       "generatedAt": "2026-12-25",
-      "localImage": "assets/aircraft-references/generated/atr72-600.jpg",
+      "localImage": "assets/images/aircraft/art/atr72-600.jpg",
       "width": 1881,
       "height": 836,
       "subject": [
